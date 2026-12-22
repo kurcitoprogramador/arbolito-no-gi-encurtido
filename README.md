@@ -38,17 +38,13 @@ Técnicas sacadas de sparring, con flechas y seguimiento del cuerpo. El verde ha
 
 <table>
 <tr>
-<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#02-duck-under-mat-return"><img src="docs/img/rolas/02-duck-under-mat-return.webp" alt="Duck under + Mat return, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Duck under + Mat return</b></td>
-<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#06-rotacion-espalda"><img src="docs/img/rolas/06-rotacion-espalda.webp" alt="Rolling back take, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Rolling back take</b></td>
-<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#07-single-leg"><img src="docs/img/rolas/07-single-leg.webp" alt="Single leg, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Single leg</b></td>
+<td align="center" colspan="2"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#02-duck-under-mat-return"><img src="docs/img/rolas/02-duck-under-mat-return.webp" alt="Duck under + Mat return, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Duck under + Mat return</b></td>
+<td align="center" colspan="2"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#06-rotacion-espalda"><img src="docs/img/rolas/06-rotacion-espalda.webp" alt="Rolling back take, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Rolling back take</b></td>
+<td align="center" colspan="2"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#07-single-leg"><img src="docs/img/rolas/07-single-leg.webp" alt="Single leg, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Single leg</b></td>
 </tr>
 <tr>
-<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#08-barrido-por-dentro"><img src="docs/img/rolas/08-barrido-por-dentro.webp" alt="Barrido por dentro, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Barrido por dentro</b></td>
-<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#09-rodada"><img src="docs/img/rolas/09-rodada.webp" alt="Barrel roll, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Barrel roll</b></td>
-<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#12-gancho"><img src="docs/img/rolas/12-gancho.webp" alt="Inside trip, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Inside trip</b></td>
-</tr>
-<tr>
-<td align="center" colspan="3"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#13-final"><img src="docs/img/rolas/13-final.webp" alt="Sacrifice throw, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Sacrifice throw</b></td>
+<td align="center" colspan="3"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#08-barrido-por-dentro"><img src="docs/img/rolas/08-barrido-por-dentro.webp" alt="Barrido por dentro, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Barrido por dentro</b></td>
+<td align="center" colspan="3"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#12-gancho-y-derribo"><img src="docs/img/rolas/12-gancho-y-derribo.webp" alt="Inside trip + Sacrifice throw, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Inside trip + Sacrifice throw</b></td>
 </tr>
 </table>
 
