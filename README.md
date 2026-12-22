@@ -12,13 +12,13 @@
 
 </div>
 
-## De qué va esto
+## quesun arbol de decisiones no gi??????????
 
-Seguro te ha pasado: aprendes una técnica en clase, la intentas en el sparring, el otro reacciona distinto y te quedas en blanco. Esta app es para ese momento.
+Seguro te ha pasado: aprendes una técnica en clase, la intentas en el sparring, el otro reacciona distinto y te quedas en blanco. esto es justo para eso, para no pensar. recién me vi un podcast, spanish jiujitsu con un brasileño, donde comentaban que la diferencia entre uno de allá y un gringo, es que el nivel del gringo radica sobretodo en un sistema mas no tanto en la improvisaciónm, y pues, yo tan talentoso no soy, así que me centro sobretodo en hiperalgoritmizar lo que sea hiperalgoritmizable.
 
-Es un árbol. Eliges dónde estás, ves qué puedes hacer, cómo te suele responder el rival y a dónde llegas. En inglés técnico eso se llama *decision graph*: cada posición es un punto y cada acción es una flecha que te lleva a otro.
+Es un árbol. Eliges dónde estás, ves qué puedes hacer, cómo te suele responder el rival y a dónde llegas. *decision graph*: cada posición es un punto y cada acción es una flecha que te lleva a otro.
 
-Está pensada para cinturón blanco, sigue las reglas ADCC y se abre en el navegador. No instalas nada.
+Está pensada para gente con fundamentos a medio pelo (como yo), sigue las reglas ADCC y se abre en el navegador. No instalas nada.,
 
 | Posiciones | Acciones | Videos con apuntes | Fuentes |
 |:---:|:---:|:---:|:---:|
@@ -26,7 +26,7 @@ Está pensada para cinturón blanco, sigue las reglas ADCC y se abre en el naveg
 
 ## Mi juego, en corto
 
-Soy Kurt y este es el árbol con el que entreno. En los muñecos, el claro soy yo y el rojo es el rival.
+Soy Kurt y este es el árbol con el que entreno. En los muñecos, el claro soy yo y el rojo es el rival (votante promedio del psoe).
 
 - **De pie:** busco el *underhook*, cierro el *bodylock* y derribo. Si se abre su espalda, *duck under* y *mat return*.
 - **Mi llave favorita:** el *straight ankle lock*, que tiene su propia pestaña.
@@ -40,7 +40,7 @@ Elige una sumisión y mira el camino completo, desde que están de pie, en una s
 
 <img src="docs/img/arbol.png" alt="Árbol centrado en ashi garami, con el visor 3D y la explicación" width="100%">
 
-### Ponerte a prueba
+### testearte
 
 El test te muestra un movimiento y te pregunta cómo se llama o qué harías ahí. Lo que ya sabes te lo pregunta cada vez menos; lo que fallas vuelve pronto. Eso es *spaced repetition*, repaso espaciado. Hay una categoría sólo para emparejar el nombre en japonés con el inglés. También se fija en qué técnicas confundes entre sí y te las vuelve a poner juntas.
 
@@ -52,7 +52,7 @@ Cuántas veces se intentó cada técnica en ADCC y cuántas salió, siempre con 
 
 <img src="docs/img/estadisticas.png" alt="Gráficos de derribos con mejor tasa de éxito y más intentados en ADCC" width="100%">
 
-### Estudiar con video
+### Estudiar con video por si te gustan mucho los tiktoks, y estás fatal de dopamina.
 
 Cada video trae apuntes en español por minuto. Tocas uno y salta justo a esa parte.
 
@@ -77,7 +77,7 @@ En el tatami se mezclan nombres en inglés y en japonés, y a veces dos personas
 
 Y para ubicarte rápido: *tachi-waza* (立技) es lo que pasa de pie, *ne-waza* (寝技) lo que pasa en el suelo, *ashi-waza* (足技) las técnicas con los pies, *shime-waza* (絞技) las estrangulaciones y *kansetsu-waza* (関節技) las llaves. La lista completa está en el [glosario](docs/glossary.md).
 
-## Los números, sin que te engañen
+## Los números, sin que te engañen, que estoy estudiando para esto, tómame en serio.
 
 Mira esto: en ADCC, el duck under salió el 42.9% de las veces. Igualito que el bodylock. ¿Son igual de buenos? No tan rápido: el duck under se intentó 7 veces y el bodylock, 49. Con 7 intentos, un poco de suerte te cambia todo.
 
@@ -105,7 +105,7 @@ Lo que se saca de ahí:
 
 Ojo: son números de gente de élite. No te dicen cuánto te va a salir a ti el martes en la academia. Si quieres ver cómo funciona por dentro, está [explicado aquí](docs/metodos-estadisticos.md).
 
-## Si quieres correrla en tu compu
+## Si quieres correrla tú mismo:
 
 Necesitas una versión reciente de [Node.js](https://nodejs.org) (la probé con la 24).
 
