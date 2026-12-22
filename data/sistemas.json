@@ -1,0 +1,992 @@
+{
+ "single_alto": {
+  "titulo": "High single leg con la cabeza en el cuello",
+  "lectura": "Es un single leg alto: de pie, con una pierna capturada y tu cabeza por dentro, empujando hacia arriba contra su cuello o mandíbula. Coincide con el single que Danaher usa como base de su sistema de pie. Sus fuentes públicas piden cabeza arriba y empujando; no dicen exactamente \"en el cuello\".",
+  "pasos": [
+   {
+    "titulo": "Gana el control de la cabeza",
+    "texto": "Pon una mano en su nuca y la otra por dentro de su codo. Quita la mano que busque tu nuca. Quieres controlar su cabeza sin que él controle la tuya.",
+    "error": "Quedarse con el mismo agarre que él: los dos jalan y nadie avanza.",
+    "tu": 2,
+    "rival": 2,
+    "visual": "agarre"
+   },
+   {
+    "titulo": "Hazlo pisar cerca de ti",
+    "texto": "Empuja un instante y jala. Cuando responda, su pie adelantado cae cerca del tuyo. Ese es el momento de entrar.",
+    "error": "Disparar desde lejos, sin control previo.",
+    "tu": 2,
+    "rival": 3,
+    "visual": "agarre"
+   },
+   {
+    "titulo": "Recoge la pierna de pie",
+    "texto": "Da un paso por fuera de su pie. Una mano sigue en la cabeza y la otra va detrás de la rodilla. Luego junta las dos manos en la pierna.",
+    "error": "Poner la rodilla en el piso y quedar debajo de su peso.",
+    "tu": 3,
+    "rival": 2,
+    "visual": "single_alto"
+   },
+   {
+    "titulo": "Sube la cabeza al cuello",
+    "texto": "Sien contra su cuello o mandíbula, por dentro. Espalda recta, cadera debajo de ti y mirada al frente. Empuja en diagonal hacia arriba.",
+    "error": "Bajar la mirada: se redondea la espalda, cargas su peso y expones el cuello a la guillotine.",
+    "tu": 2,
+    "rival": 4,
+    "visual": "single_alto"
+   },
+   {
+    "titulo": "Sube la pierna y elige",
+    "texto": "Lleva su rodilla a tu pecho. Si salta, barre. Si se cuadra, gira. Si defiende bien, sube a la cintura. Al girar, clava tu hombro por encima de su muslo para bajar su cadera al piso; no lo hagas dar vueltas.",
+    "error": "Insistir más de unos segundos en el mismo remate.",
+    "tu": 2,
+    "rival": 4,
+    "visual": "pierna_arriba"
+   }
+  ],
+  "respuestas": [
+   {
+    "reaccion": "Salta en un pie para no caer",
+    "respuesta": "Barre el pie de apoyo cuando aterriza",
+    "porque": "Es cuando menos base tiene.",
+    "arista": "single_alto__control_lateral",
+    "tu": 2
+   },
+   {
+    "reaccion": "Se cuadra y pesa sobre ti",
+    "respuesta": "Dump: paso en arco y hombro al muslo",
+    "porque": "El giro le quita el ángulo sin levantarlo.",
+    "arista": "single_alto__top_guardia",
+    "tu": 2
+   },
+   {
+    "reaccion": "Mete whizzer",
+    "respuesta": "Baja la cadera y cierra el bodylock, o sigue a la espalda",
+    "porque": "El brazo que engancha deja libre su costado.",
+    "arista": "overhook_rival__bodylock",
+    "tu": 3
+   },
+   {
+    "reaccion": "Echa la cadera muy atrás",
+    "respuesta": "Suelta y jala la cabeza a front headlock",
+    "porque": "Con la cadera lejos, la cabeza queda adelante.",
+    "arista": "single_alto__front_headlock",
+    "tu": 2
+   },
+   {
+    "reaccion": "Saca la pierna girando",
+    "respuesta": "Sigue su cadera hasta la espalda",
+    "porque": "El giro te muestra el costado.",
+    "arista": "pierna_libre__espalda_pie",
+    "tu": 2
+   },
+   {
+    "reaccion": "Defiende bien la pierna",
+    "respuesta": "Sube a la cintura o quédate con underhook",
+    "porque": "El intento fallido se convierte en otra entrada.",
+    "arista": "single_alto__bodylock",
+    "tu": 2
+   },
+   {
+    "reaccion": "Se sienta a guardia",
+    "respuesta": "Conserva la pierna y pasa de inmediato",
+    "porque": "Llegas arriba; cuida tus pies.",
+    "arista": "single_alto__top_guardia_2",
+    "tu": 1
+   },
+   {
+    "reaccion": "Empuja tu cabeza hacia abajo",
+    "respuesta": "Recupera postura; si no puedes, suelta y vuelve al control de cabeza",
+    "porque": "Es el inicio del sprawl y de la guillotine.",
+    "arista": "single_alto__sprawl_rival",
+    "tu": 5
+   }
+  ],
+  "desgaste": [
+   {
+    "nombre": "Single alto, cabeza arriba y avanzando",
+    "tu": 2,
+    "rival": 4
+   },
+   {
+    "nombre": "Single alto, quieto contra un whizzer",
+    "tu": 3,
+    "rival": 2
+   },
+   {
+    "nombre": "Cambiar a double leg",
+    "tu": 4,
+    "rival": 3
+   },
+   {
+    "nombre": "Single bajo, levantándote con su peso",
+    "tu": 4,
+    "rival": 2
+   },
+   {
+    "nombre": "Debajo de un sprawl",
+    "tu": 5,
+    "rival": 2
+   }
+  ],
+  "desgaste_nota": "Escala de 1 a 5, criterio mío. No encontré ningún estudio que mida el gasto de cada derribo. El orden sigue un principio que Danaher repite: no cargar el peso del rival, porque agota. También señala que el rival se cansa cuando resiste el control de su cabeza.",
+  "medido": [
+   {
+    "valor": "13% a 16%",
+    "texto": "de fuerza de agarre se pierde en un combate de BJJ. Por eso conviene rematar con giro y pies, no jalando.",
+    "fuente": "andreato13"
+   },
+   {
+    "valor": "10.1 mmol/L",
+    "texto": "de lactato al terminar, frente a 4.4 antes. Los atletas calificaron el esfuerzo como duro.",
+    "fuente": "andreato13"
+   },
+   {
+    "valor": "4 segundos",
+    "texto": "duró en promedio cada acción intensa. Son ráfagas: entra, remata o cambia.",
+    "fuente": "andreato13"
+   },
+   {
+    "valor": "1 a 1",
+    "texto": "fue la relación entre alta y baja intensidad en No-Gi internacional. En el nivel regional fue de 1 a 2.",
+    "fuente": "spanias22"
+   }
+  ],
+  "practica": [
+   {
+    "titulo": "Sólo postura",
+    "texto": "3 rondas de 1 minuto por lado. Empiezas con la pierna y la cabeza en el cuello. El rival empuja tu cabeza y tú sólo recuperas postura."
+   },
+   {
+    "titulo": "Sólo entrada",
+    "texto": "10 repeticiones por lado: control de cabeza, empuje, jalón, paso y captura. Sin rematar."
+   },
+   {
+    "titulo": "Un remate y una salida",
+    "texto": "Barrido si salta, cintura si defiende. El rival elige cuál te da."
+   },
+   {
+    "titulo": "Ronda desde la posición",
+    "texto": "5 rondas de 1 minuto empezando con el single alto. Anota si terminaste arriba, en la espalda o de vuelta en neutral."
+   }
+  ],
+  "fuentes": [
+   "dan_pie",
+   "dan_s2g",
+   "dan_pry",
+   "gc_adcc22",
+   "gc_adcc24",
+   "andreato13",
+   "spanias22",
+   "avellan_pipe"
+  ],
+  "resumen": "Un derribo de pie que usa tu cabeza como tercer brazo. Él queda en un solo apoyo y tú conservas la postura, así que puedes insistir o cambiar de ataque sin quedar debajo.",
+  "lectura_titulo": "Qué versión es esta.",
+  "boton_nodo": "single_alto",
+  "visual": "single_alto",
+  "tasas_titulo": "Por qué conviene encadenarlo",
+  "tasas_texto": "En ADCC, el single leg solo se completa poco. Las salidas a la cintura y a la espalda se completan mucho más. Son muestras y situaciones distintas, pero apoyan la idea de no casarse con la pierna.",
+  "tasas_pie": "ADCC 2022 y 2024, conteo independiente.",
+  "tasas": [
+   [
+    "single_leg",
+    "adcc",
+    "Todas las variantes. No hay cifra aparte para la versión alta."
+   ],
+   [
+    "snapdown",
+    "adcc",
+    "Tu salida si aleja la cadera."
+   ],
+   [
+    "bodylock",
+    "adcc",
+    "Tu salida si defiende la pierna."
+   ],
+   [
+    "mat_return",
+    "adcc",
+    "Tu remate si llegas a su espalda."
+   ]
+  ]
+ },
+ "sistemas": [
+  {
+   "id": "piernas_blanco",
+   "nombre": "Juego de piernas para cinturón blanco",
+   "autor": "Síntesis propia con fuentes públicas",
+   "idea": "Una posición y una llave. El single leg X y el ashi garami son la misma posición con el rival de pie o sentado. Desde ahí barres, te levantas o atacas el tobillo.",
+   "claves": [
+    "Primero la posición: rodillas apretadas y pie en su cadera.",
+    "Si está de pie, barre. Si está sentado, straight ankle lock.",
+    "Si la llave no cierra en unos segundos, sube arriba. No te quedes abrazando un pie.",
+    "Aprende la defensa el mismo día que el ataque."
+   ],
+   "cadena": [
+    "guardia_abierta",
+    "slx",
+    "enredo_piernas",
+    "fin_pierna"
+   ],
+   "fuentes": [
+    "giles19",
+    "bjjf_starter",
+    "evolve_esc",
+    "adcc_tabla"
+   ]
+  },
+  {
+   "id": "pie",
+   "nombre": "Juego de pie en circuito",
+   "autor": "John Danaher",
+   "idea": "Control antes que derribo. Cuatro habilidades se conectan: contacto inicial, single leg, ataques a la espalda y defensa. Cuando una falla, pasas a otra.",
+   "claves": [
+    "Busca un agarre asimétrico: tú controlas su cabeza y él no controla la tuya.",
+    "Si sus pies están cerca, ataca la pierna. Si están lejos, jala la cabeza o el brazo.",
+    "No cargues su peso. La postura vale tanto como la posición."
+   ],
+   "cadena": [
+    "collar_tie",
+    "single_alto",
+    "bodylock",
+    "espalda_pie"
+   ],
+   "fuentes": [
+    "dan_pie"
+   ]
+  },
+  {
+   "id": "manos",
+   "nombre": "Pelea de manos con tres metas",
+   "autor": "John Danaher",
+   "idea": "Cada agarre persigue una de tres metas. Si el rival resiste una, se expone a otra.",
+   "claves": [
+    "Salir por fuera de sus codos para ganar ángulo.",
+    "Llevar sus manos al piso.",
+    "Dejar libre la línea entre tu cabeza y sus piernas."
+   ],
+   "cadena": [
+    "dos_en_uno",
+    "espalda_pie",
+    "front_headlock",
+    "single_leg"
+   ],
+   "fuentes": [
+    "dan_s2g"
+   ]
+  },
+  {
+   "id": "espalda",
+   "nombre": "Del derribo a la espalda",
+   "autor": "John Danaher",
+   "idea": "En el reglamento de jiu-jitsu, un derribo rinde más cuando termina en la espalda. El bodylock por detrás es el puente.",
+   "claves": [
+    "Llega con arm drag, duck under, slide by o 2 a 1.",
+    "Controla los segundos posteriores al derribo: muchos se levantan ahí.",
+    "Defiende primero el derribo y ataca la sumisión después."
+   ],
+   "cadena": [
+    "dos_en_uno",
+    "espalda_pie",
+    "tortuga",
+    "espalda",
+    "fin_cuello"
+   ],
+   "fuentes": [
+    "dan_pos",
+    "dan_idx"
+   ]
+  },
+  {
+   "id": "front",
+   "nombre": "Front headlock",
+   "autor": "John Danaher",
+   "idea": "Une el snapdown con estrangulaciones y salidas a la espalda. La amenaza al cuello abre la espalda, y al revés.",
+   "claves": [
+    "Entra jalando la cabeza o después de defender un tiro.",
+    "Alterna go-behind y guillotina, anaconda o D'arce.",
+    "En ADCC la guillotine se intenta mucho y termina poco. Úsala también para avanzar."
+   ],
+   "cadena": [
+    "collar_tie",
+    "front_headlock",
+    "tortuga",
+    "espalda"
+   ],
+   "fuentes": [
+    "dan_idx",
+    "gc_adcc22",
+    "gc_adcc24"
+   ]
+  },
+  {
+   "id": "pase",
+   "nombre": "Pase con bodylock",
+   "autor": "John Danaher",
+   "idea": "Sin tela de donde agarrar, controlar la cadera reemplaza a los agarres. El bodylock frena la guardia y también sirve de pie.",
+   "claves": [
+    "Pega el pecho y cierra las manos antes de moverte.",
+    "Libera una pierna a la vez hacia media guardia.",
+    "Si se gira, toma la espalda."
+   ],
+   "cadena": [
+    "bodylock",
+    "top_guardia",
+    "media_top",
+    "control_lateral"
+   ],
+   "fuentes": [
+    "dan_idx"
+   ]
+  },
+  {
+   "id": "subir",
+   "nombre": "Levantarse y luchar desde abajo",
+   "autor": "Craig Jones",
+   "idea": "Abajo no te quedas a sobrevivir. Ganas altura, defiendes con tortuga y vuelves a una pierna o a estar de pie.",
+   "claves": [
+    "Codos cerrados y pies protegidos al hacer tortuga.",
+    "Gana altura antes de buscar la pierna.",
+    "Arriba, evita que se levante usando la half guard y el control de piernas."
+   ],
+   "cadena": [
+    "guardia_abierta",
+    "single_leg",
+    "single_alto"
+   ],
+   "fuentes": [
+    "jones_up"
+   ]
+  },
+  {
+   "id": "piernas",
+   "nombre": "Ataques a las piernas",
+   "autor": "John Danaher",
+   "idea": "Primero controlar la pierna y la rodilla, después atacar el talón. El heel hook cambió el No-Gi moderno.",
+   "claves": [
+    "Controla la línea de la rodilla antes de buscar el talón.",
+    "Usa la amenaza para levantarte o quedar arriba.",
+    "No es para empezar: es la llave con más riesgo de rodilla. En los ADCC Open es legal para adultos desde principiante, pero no para masters principiantes."
+   ],
+   "cadena": [
+    "guardia_abierta",
+    "enredo_piernas",
+    "fin_pierna"
+   ],
+   "fuentes": [
+    "dan_idx",
+    "correa26",
+    "piekarski26"
+   ]
+  },
+  {
+   "id": "escapes",
+   "nombre": "Escapar de montada y side control",
+   "autor": "John Danaher",
+   "idea": "Lo que te inmoviliza no es su peso, son sus cuñas: caderas, codos y cabeza metidos contra tu cuerpo. Escapar es quitar cuñas una por una y meter las tuyas.",
+   "claves": [
+    "Cinco pasos, siempre los mismos: reduce el daño, haz espacio, mete una parte por dentro, gana más cuñas y recupera guardia o sube a rodillas.",
+    "No empujes con los brazos como en press de banca. Arma marcos con los antebrazos y mueve la cadera.",
+    "En montada, primero puentea hacia un hombro y después saca la cadera. Sacar la cadera sin puentear no lo mueve.",
+    "En side control, apunta tu rodilla al hueco de su cadera con el pie más alto que la rodilla.",
+    "Codo pegado a la rodilla: ese escudo es lo que él tiene que romper para volver a pasar."
+   ],
+   "cadena": [
+    "guardia_cerrada",
+    "guardia_abierta"
+   ],
+   "fuentes": [
+    "bjjmore_esc",
+    "dan_monta",
+    "kesting23"
+   ]
+  },
+  {
+   "id": "straitjacket",
+   "nombre": "Cerrar el rear naked choke atando sus manos",
+   "autor": "John Danaher",
+   "idea": "En la espalda no gana quien aprieta más, gana quien deja al rival sin manos. Atrapas un brazo con tu pierna, controlas el otro y el cuello queda libre.",
+   "claves": [
+    "Su cabeza siempre entre tu cabeza y tu brazo que ahorca.",
+    "Controla su giro: ganchos para la cadera y codos por delante de sus hombros.",
+    "Cae hacia el lado de tu brazo de abajo. Controla primero su mano de arriba.",
+    "Estira su brazo de arriba y atrápalo con tu pierna de arriba. Con el brazo que te quedó libre controla su otra mano.",
+    "Con paciencia: cuando ya no tiene manos, el choke entra sin apurarte."
+   ],
+   "cadena": [
+    "espalda_pie",
+    "espalda",
+    "fin_cuello"
+   ],
+   "fuentes": [
+    "itu_espalda",
+    "dan_pos"
+   ]
+  },
+  {
+   "id": "retencion",
+   "nombre": "Que no te pasen la guardia",
+   "autor": "Síntesis propia con fuentes públicas",
+   "idea": "Pasar la guardia es meterse en el espacio entre tu codo y tu rodilla. Si ese espacio está cerrado y tus pies lo miran, no hay pase.",
+   "claves": [
+    "Codo pegado a la rodilla del lado por donde viene.",
+    "Las plantas de tus pies siempre mirando al rival. Mantenlo delante de ti.",
+    "Nunca los dos hombros planos en el piso al mismo tiempo.",
+    "Si se acerca, pon al menos un marco entre los dos. Mientras no controle tu cabeza y tu torso, no ha pasado.",
+    "La mejor retención es atacar: si él responde a tu single leg X, no está pasando."
+   ],
+   "cadena": [
+    "guardia_abierta",
+    "slx",
+    "enredo_piernas"
+   ],
+   "fuentes": [
+    "kesting23",
+    "itu_ret"
+   ]
+  },
+  {
+   "id": "guillotina",
+   "nombre": "Salir de la guillotine",
+   "autor": "Craig Jones",
+   "idea": "El que ahorca necesita su cadera cerca de ti y de lado. Si su cadera queda lejos y de frente, no puede terminar, y tú tienes tiempo de pasar la cabeza al otro lado.",
+   "claves": [
+    "Empuja su muñeca, no su codo, hasta que cruce el centro. Empujar el codo aprieta más.",
+    "Pasa tu cabeza al otro lado de su cuerpo. Ese es el movimiento central de todos los escapes.",
+    "Bloquea su cadera lejana con la mano en cuanto sientas el agarre, para que no tome ángulo.",
+    "Mantén su cadera lejos apoyando las manos en ella. Sin cadera cerca no hay final.",
+    "Pasar el brazo sobre su hombro y clavarle el tuyo en el cuello sólo sirve contra la versión básica. No sirve si tiene el codo alto ni si tu brazo quedó adentro.",
+    "No jales hacia atrás para sacar la cabeza: eso la cierra. Y toca a tiempo."
+   ],
+   "cadena": [
+    "single_alto",
+    "double_leg",
+    "top_guardia"
+   ],
+   "fuentes": [
+    "bjjmore_gui"
+   ]
+  },
+  {
+   "id": "media_abajo",
+   "nombre": "Half guard desde abajo",
+   "autor": "Síntesis propia con fuentes públicas",
+   "idea": "Tu espinilla cruzada sobre su pecho, de la cadera al hombro, le quita el peso de encima y te da el espacio. Desde ahí buscas el brazo por debajo de su axila y subes.",
+   "claves": [
+    "Rodilla arriba cerca de su hombro y pie enganchado en sus costillas. Ese es el knee shield.",
+    "Tu brazo de abajo protege tu cara: no dejes que meta el hombro contra tu mandíbula.",
+    "Nunca plano de espaldas. De lado, con el codo pegado a la rodilla.",
+    "No lo empujes lejos. Si baja la presión, deja que venga hacia ti, mete el brazo por debajo de su axila y sube a rodillas.",
+    "De rodillas ya tienes su pierna: termina como un single leg."
+   ],
+   "cadena": [
+    "guardia_abierta",
+    "single_leg",
+    "espalda_pie"
+   ],
+   "fuentes": [
+    "bjjf_shield",
+    "kesting23"
+   ]
+  },
+  {
+   "id": "media_arriba",
+   "nombre": "Pasar la half guard",
+   "autor": "Síntesis propia con fuentes públicas",
+   "idea": "Tres cosas en orden: tu brazo por debajo de su axila del lado de tu pierna atrapada, tu hombro contra su mandíbula y pecho con pecho. Con eso lo aplanas y casi todos sus ataques desaparecen.",
+   "claves": [
+    "Primero el brazo por debajo de su axila. Sin eso, él sube y te barre.",
+    "Hombro en su mandíbula para que no pueda girar hacia ti.",
+    "Pecho con pecho, cadera girada, y desliza la rodilla hacia afuera. Si abre las piernas, pisa a montada.",
+    "Si tiene la espinilla cruzada en tu pecho, primero bájala: controla su rodilla de abajo, patea tu pierna hacia atrás y siéntate sobre su pierna.",
+    "Aunque no saques la pierna, estás seguro ahí. No te apures."
+   ],
+   "cadena": [
+    "media_top",
+    "control_lateral",
+    "montada"
+   ],
+   "fuentes": [
+    "bjjf_half3",
+    "bjjf_shield",
+    "gc_adcc24"
+   ]
+  },
+  {
+   "id": "pases",
+   "nombre": "Pasar de lejos y terminar de cerca",
+   "autor": "Síntesis propia con fuentes públicas",
+   "idea": "Sin tela es difícil sujetar a alguien desde lejos. Por eso en ADCC gana el pase pegado al cuerpo. De lejos se empieza, de cerca se termina.",
+   "claves": [
+    "Para rodear sus piernas, separa su rodilla de su pecho. Ese hueco es por donde entras.",
+    "Una mano en su cadera y otra en su rodilla. Tus piernas atrás, para que sus pies no te alcancen.",
+    "No empujes contra sus marcos. Cambia de dirección y dejan de sostener.",
+    "Si se da vuelta para que no pases, no lo sigas de frente: toma la espalda.",
+    "En cuanto llegues a su torso, pecho con pecho y control de cabeza antes de pensar en atacar."
+   ],
+   "cadena": [
+    "top_guardia",
+    "media_top",
+    "control_lateral",
+    "espalda"
+   ],
+   "fuentes": [
+    "bjjf_tore",
+    "bjjh_pases",
+    "bjjf_half3"
+   ]
+  }
+ ],
+ "contexto": [
+  {
+   "valor": "6 a 19",
+   "texto": "finalizaciones a las piernas, antes y después de que se legalizara el heel hook en No-Gi, en una muestra de 185 combates.",
+   "fuente": "correa26"
+  },
+  {
+   "valor": "1 a 2",
+   "texto": "fue la relación de tiempo de pie y en el suelo en torneos No-Gi de sólo sumisión.",
+   "fuente": "spanias22"
+  },
+  {
+   "valor": "26.5 frente a 2.2",
+   "texto": "lesiones de rodilla por 1,000 combates, con y sin exposición al heel hook. El margen de error es amplio.",
+   "fuente": "piekarski26"
+  },
+  {
+   "valor": "32%",
+   "texto": "de las técnicas en lucha libre olímpica 2024 fueron ataques a una pierna.",
+   "fuente": "ohar25"
+  },
+  {
+   "valor": "4 de cada 10",
+   "texto": "controles de espalda en los mundiales ADCC de 2015 a 2022 salieron de un intento de pase. Y el pase pegado al cuerpo tuvo más del doble de éxito que los de media y larga distancia.",
+   "fuente": "bjjh_pases"
+  }
+ ],
+ "ankle_lock": {
+  "titulo": "Straight ankle lock desde ashi garami",
+  "resumen": "Una llave recta de tobillo: tu antebrazo va detrás de su tendón de Aquiles y tu cadera estira su pie. Es la primera llave de pierna que se enseña y la base de todo el juego de piernas.",
+  "lectura_titulo": "Lo que debes saber antes.",
+  "lectura": "En los ADCC Open la llave recta de tobillo es legal para adultos y masters en todos los niveles, según la tabla oficial de técnicas (revisión 12.26). Tu academia trabaja con reglas ADCC, así que esa es la referencia. No existen estadísticas de cinturón blanco: las cifras de esta página son de competidores de élite.",
+  "boton_nodo": "enredo_piernas",
+  "visual": "ankle_lock",
+  "pasos": [
+   {
+    "titulo": "Entra a la posición antes que a la llave",
+    "texto": "Su pierna queda entre las tuyas. Tu pie de afuera va en su cadera. Tu otra pierna pasa por dentro. Aprieta las rodillas sobre su muslo.",
+    "error": "Abrazar el tobillo sin controlar la rodilla. Él se sienta, pisa y saca la pierna.",
+    "tu": 2,
+    "rival": 2
+   },
+   {
+    "titulo": "Sube el agarre",
+    "texto": "Camina el codo hacia atrás hasta que sus dedos queden en tu axila. El hueso de tu antebrazo va abajo, cerca del talón, sobre el tendón de Aquiles.",
+    "error": "Poner el antebrazo arriba, en la pantorrilla. Ahí no hay palanca.",
+    "tu": 2,
+    "rival": 2
+   },
+   {
+    "titulo": "Cierra las manos altas",
+    "texto": "Une las manos frente a tu pecho, como en una guillotine, y pégalas al esternón. El codo queda pegado a tu costado.",
+    "error": "Dejar que te baje las manos a la cintura. Pierdes el filo del antebrazo.",
+    "tu": 3,
+    "rival": 2
+   },
+   {
+    "titulo": "Quédate sobre el codo",
+    "texto": "Recuéstate de lado sobre el codo, no sobre el hombro ni la espalda. Tu pie sigue empujando su cadera para que no se siente hacia ti.",
+    "error": "Tirarte de espaldas enseguida. Él se sienta, agarra tu cabeza y sale.",
+    "tu": 2,
+    "rival": 3
+   },
+   {
+    "titulo": "Termina con la cadera",
+    "texto": "Lleva el codo atrás, saca el pecho y empuja la cadera hacia adelante, como en un puente. Aprieta lento y sin soltar.",
+    "error": "Jalar con los brazos o de un tirón. Te cansas, él defiende y puedes lastimarlo.",
+    "tu": 3,
+    "rival": 4
+   }
+  ],
+  "respuestas": [
+   {
+    "reaccion": "Flexiona el pie como bota y empuja",
+    "respuesta": "Sube el agarre y termina boca abajo",
+    "porque": "Con el pie flexionado, estirar más no sirve. Hay que cambiar el ángulo.",
+    "arista": "bota__fin_pierna",
+    "tu": 3
+   },
+   {
+    "reaccion": "Empuja hacia ti con todo su peso",
+    "respuesta": "Suelta el tobillo y sube arriba con su pierna",
+    "porque": "Su peso ya viene hacia ti. Es un sweep regalado.",
+    "arista": "bota__top_guardia",
+    "tu": 2
+   },
+   {
+    "reaccion": "Se pone de pie",
+    "respuesta": "Sigue en single leg X y bárrelo",
+    "porque": "Es la misma posición. De pie tiene menos base.",
+    "arista": "slx__top_guardia",
+    "tu": 2
+   },
+   {
+    "reaccion": "Se sienta y agarra tu cabeza o tus manos",
+    "respuesta": "Empuja su cadera con el pie y vuelve a recostarte de lado",
+    "porque": "Para defender necesita estar sentado y cerca de ti.",
+    "arista": "enredo_piernas__fin_pierna_3",
+    "tu": 2
+   },
+   {
+    "reaccion": "Pisa tu pierna y saca la rodilla",
+    "respuesta": "Suelta el pie y recupera tu guardia",
+    "porque": "Sin su rodilla controlada no hay llave. No te quedes abrazando un pie.",
+    "arista": "enredo_piernas__guardia_abierta",
+    "tu": 2
+   },
+   {
+    "reaccion": "Retrocede antes de que cierres",
+    "respuesta": "Conserva el tobillo y levántate al single leg",
+    "porque": "Conecta con tu juego de pie.",
+    "arista": "slx__single_leg",
+    "tu": 3
+   },
+   {
+    "reaccion": "Ataca tu pie con la misma llave",
+    "respuesta": "Esconde tu pie: sácalo de su cadera y crúzalo detrás de su rodilla",
+    "porque": "Gana quien tiene mejor posición y agarre más alto. No corras a ver quién aprieta primero.",
+    "arista": null,
+    "tu": 2
+   }
+  ],
+  "desgaste": [
+   {
+    "nombre": "Straight ankle lock con cadera y espalda",
+    "tu": 2,
+    "rival": 3
+   },
+   {
+    "nombre": "Straight ankle lock sólo con los brazos",
+    "tu": 4,
+    "rival": 2
+   },
+   {
+    "nombre": "Single leg X sweep",
+    "tu": 2,
+    "rival": 3
+   },
+   {
+    "nombre": "Retener ashi garami mientras él pelea por sentarse",
+    "tu": 3,
+    "rival": 3
+   },
+   {
+    "nombre": "Levantarte al single leg",
+    "tu": 3,
+    "rival": 2
+   }
+  ],
+  "desgaste_nota": "Escala de 1 a 5, criterio mío. No encontré ningún estudio que mida el gasto de las llaves de pierna. El orden sale de la mecánica: la palanca la hacen la cadera y la espalda, y un agarre cerrado mucho tiempo es lo primero que se agota.",
+  "medido": [
+   {
+    "valor": "13% a 16%",
+    "texto": "de fuerza de agarre se pierde en un combate de BJJ. Si la llave no cierra en unos segundos, suelta y cambia al sweep.",
+    "fuente": "andreato13"
+   },
+   {
+    "valor": "26.5 frente a 2.2",
+    "texto": "lesiones de rodilla por 1,000 combates, con y sin exposición al heel hook. Es una razón para empezar por la llave recta. El margen de error es amplio.",
+    "fuente": "piekarski26"
+   }
+  ],
+  "tasas_titulo": "Qué dicen los números",
+  "tasas_texto": "Entre cinturones negros, la llave recta se intenta mucho y casi nunca termina el combate. Ahí sirve sobre todo para obligar al rival a moverse. Contra principiantes que no conocen la defensa suele funcionar mejor, pero eso es experiencia de academia, no un dato medido.",
+  "tasas_pie": "Conteos independientes de ADCC 2022 y 2024 y de finales de cinturón negro en IBJJF No-Gi 2024 a 2026.",
+  "tasas": [
+   [
+    "ankle_lock",
+    "adcc",
+    "Straight ankle lock en ADCC."
+   ],
+   [
+    "ankle_lock",
+    "ibjjf",
+    "Straight ankle lock en finales IBJJF No-Gi."
+   ],
+   [
+    "rnc",
+    "adcc",
+    "Para comparar: rear naked choke en ADCC."
+   ]
+  ],
+  "reglas": [
+   {
+    "org": "ADCC Open, adultos",
+    "estado": "Permitida",
+    "texto": "En principiante, intermedio y avanzado. La misma tabla marca como legales el toe hold, el kneebar y el heel hook para adultos desde principiante.",
+    "fuente": "adcc_tabla"
+   },
+   {
+    "org": "ADCC Open, masters 30+",
+    "estado": "Permitida",
+    "texto": "En todos los niveles. El heel hook está prohibido en principiante e intermedio.",
+    "fuente": "adcc_tabla"
+   },
+   {
+    "org": "ADCC Open, menores de 18",
+    "estado": "Sólo de 15 a 17 en avanzado",
+    "texto": "Prohibida en los demás grupos de menores. No se puede terminar la variante cruzada.",
+    "fuente": "adcc_tabla"
+   },
+   {
+    "org": "IBJJF No-Gi",
+    "estado": "Prohibida a blancos desde 2027",
+    "texto": "Referencia secundaria: su reglamento es más restrictivo que el de ADCC con las llaves de pierna.",
+    "fuente": "ibjjf27"
+   }
+  ],
+  "reglas_nota": "La tabla es de los ADCC Open. Confirma siempre la versión vigente del evento y lo que permita tu profesor en clase.",
+  "seguridad": [
+   "Aplica la presión lento y de forma continua. Nunca de un tirón.",
+   "Suelta en cuanto toque, grite o deje de moverse.",
+   "No tuerzas su pie ni su rodilla. Con torsión deja de ser una llave recta.",
+   "Tu pierna de afuera no cruza por encima de su cadera hacia adentro. Eso es knee reaping: la tabla ADCC de adultos no lo prohíbe, pero tuerce la rodilla del compañero y muchas academias no lo permiten entre principiantes.",
+   "Si te la hacen a ti, toca temprano."
+  ],
+  "practica": [
+   {
+    "titulo": "Posición sin llave",
+    "texto": "3 rondas de 2 minutos. Empiezas en ashi garami. Tu compañero sólo intenta sacar la rodilla y tú sólo la retienes. Nadie ataca el pie."
+   },
+   {
+    "titulo": "Agarre en 5 segundos",
+    "texto": "10 repeticiones por lado. Entra al agarre alto, revisa antebrazo, manos y codo, y suelta sin apretar."
+   },
+   {
+    "titulo": "Barrer o atacar",
+    "texto": "Desde single leg X. Si tu compañero se queda de pie, barres. Si se sienta, vas al tobillo. Él elige sin avisar."
+   },
+   {
+    "titulo": "Defensa primero",
+    "texto": "Cambia de rol. Flexiona el pie, siéntate, controla sus manos y saca la rodilla. Quien sabe defenderla la ataca mejor."
+   }
+  ],
+  "fuentes": [
+   "ibjjf27",
+   "giles19",
+   "kesting04",
+   "goldbjj",
+   "bjjf_starter",
+   "evolve_esc",
+   "gc_adcc22",
+   "gc_adcc24",
+   "andreato13",
+   "piekarski26",
+   "adcc_tabla"
+  ]
+ },
+ "adcc": {
+  "titulo": "Reglas ADCC: lo que cambia tu juego",
+  "nota": "Tomado de la tabla oficial de técnicas de los ADCC Open (revisión 12.26) y del reglamento 2026. Confirma la versión vigente de tu evento.",
+  "puntos": [
+   [
+    "+4",
+    "Derribo o sweep limpio: terminas fuera de su guardia."
+   ],
+   [
+    "+3",
+    "Pase de guardia o control de espalda."
+   ],
+   [
+    "+2",
+    "Derribo o sweep que termina dentro de su guardia, montada o rodilla en el abdomen."
+   ],
+   [
+    "−1",
+    "Jalar guardia en el periodo con puntos o en finales, o una penalización."
+   ]
+  ],
+  "tiempos": "Adultos: 6 minutos. Los primeros 3 no tienen puntos y los últimos 3 sí; si hay empate, 3 minutos de prórroga. Masters: 5 minutos, con la misma división por mitades.",
+  "legales": [
+   [
+    "Straight ankle lock",
+    "Legal para adultos y masters en todos los niveles."
+   ],
+   [
+    "Toe hold y kneebar",
+    "Legales para adultos y masters desde principiante."
+   ],
+   [
+    "Heel hook",
+    "Legal para adultos desde principiante. Prohibido a masters de 30 años o más en principiante e intermedio."
+   ],
+   [
+    "Slams",
+    "Prohibidos en todos los ADCC Open."
+   ],
+   [
+    "Scissor takedown (kani basami)",
+    "Prohibido a adultos en principiante e intermedio y a todos los masters."
+   ],
+   [
+    "Jumping guard",
+    "Permitido a adultos. Prohibido a masters."
+   ]
+  ],
+  "lectura": [
+   "La primera mitad no tiene puntos: es el momento de atacar sumisiones y probar tu single leg X sin miedo a perder la posición.",
+   "Un derribo que cae fuera de la guardia vale el doble que uno que cae dentro. Termina el single leg pasando.",
+   "Jalar guardia cuesta un punto en la segunda mitad. Si vas a jugar abajo, siéntate antes de que empiecen los puntos."
+  ],
+  "fuentes": [
+   "adcc_tabla",
+   "adcc_reglas"
+  ]
+ },
+ "cuerpo": {
+  "titulo": "Cuidarse y cuánto cansa",
+  "nota": "Son encuestas y análisis de video de practicantes de todos los niveles. Ninguno mide sólo a cinturones blancos ni sólo No-Gi, así que tómalo como orientación.",
+  "cifras": [
+   {
+    "valor": "5.5",
+    "texto": "lesiones por cada 1,000 horas de entrenamiento, y 55.9 por cada 1,000 combates, en 881 practicantes.",
+    "fuente": "stegerhoek25"
+   },
+   {
+    "valor": "79%",
+    "texto": "de las lesiones de entrenamiento ocurrieron en el sparring. Ahí es donde conviene bajar la intensidad.",
+    "fuente": "stegerhoek25"
+   },
+   {
+    "valor": "25%",
+    "texto": "de las lesiones fueron de rodilla, la zona más afectada. Le sigue el hombro con 13%.",
+    "fuente": "stegerhoek25"
+   },
+   {
+    "valor": "59.2%",
+    "texto": "reportó al menos una lesión en 6 meses. Los menos experimentados reportaron más lesiones de cabeza, brazo y codo.",
+    "fuente": "moriarty19"
+   },
+   {
+    "valor": "6 a 1",
+    "texto": "es la relación mínima de esfuerzo y pausa en un combate, y llega a 13 a 1. Lo que más se fatiga son antebrazos, dedos y bíceps.",
+    "fuente": "andreato16"
+   },
+   {
+    "valor": "9 s",
+    "texto": "tarda en promedio un choke ya cerrado en dejar inconsciente a un rival entrenado que resiste. Toca a tiempo y suelta al instante.",
+    "fuente": "stellpflug_t20"
+   },
+   {
+    "valor": "0.05%",
+    "texto": "de 4,307 encuestados reportó síntomas duraderos por chokes. Es una encuesta voluntaria, no un seguimiento médico.",
+    "fuente": "stellpflug_s20"
+   },
+   {
+    "valor": "65.8%",
+    "texto": "de las lesiones en una encuesta británica a 341 atletas ocurrió en sparring, sobre todo en intentos de sumisión y derribos.",
+    "fuente": "bell26"
+   }
+  ],
+  "consejos": [
+   "Toca temprano en las llaves de pierna y de brazo. El codo y la rodilla avisan tarde.",
+   "En un choke, toca cuando esté cerrado, no cuando ya ves borroso.",
+   "No gires para salir de una llave de pierna si no sabes hacia dónde. Primero flexiona el pie y saca la rodilla.",
+   "Con compañeros mucho más pesados o más bruscos, acuerda la intensidad antes de empezar.",
+   "Suelta el agarre que no está funcionando: los antebrazos son lo primero que se agota."
+  ]
+ },
+ "juegos": {
+  "titulo": "Juegos para entrenarlo",
+  "intro": "En lugar de repetir la técnica sin resistencia, empiezas en la posición y cada uno tiene una meta. Rondas cortas, cambio de rol y vuelta a empezar.",
+  "nota": "Los juegos son diseño propio a partir de las ideas de enseñanza por restricciones. La evidencia todavía es poca: un estudio con 60 atletas encontró más mejora en fuerza explosiva y reacción con este enfoque, pero no midió resultados en combate. Y un meta-análisis encontró que la práctica variada ayuda mucho en laboratorio y casi nada en entrenamientos reales.",
+  "lista": [
+   {
+    "titulo": "Estira o sube",
+    "nodo": "enredo_piernas",
+    "inicio": "Kurt en ashi garami con el pie del rival bajo la axila. El rival sentado.",
+    "kurt": "Cerrar el straight ankle lock o subir arriba.",
+    "rival": "Sacar la rodilla de entre las piernas de Kurt.",
+    "tiempo": "6 rondas de 1 minuto"
+   },
+   {
+    "titulo": "Barre al que está de pie",
+    "nodo": "slx",
+    "inicio": "Kurt en single leg X. El rival de pie con una mano libre.",
+    "kurt": "Hacer que el rival toque el piso con la cadera o las manos.",
+    "rival": "Sacar el pie y quedar de pie, libre.",
+    "tiempo": "6 rondas de 1 minuto"
+   },
+   {
+    "titulo": "Veinte segundos con la pierna",
+    "nodo": "single_alto",
+    "inicio": "Kurt de pie con la pierna del rival capturada y la cabeza por dentro.",
+    "kurt": "Derribar o llegar a la espalda antes de 20 segundos.",
+    "rival": "Liberar la pierna o bajar la cabeza de Kurt.",
+    "tiempo": "8 rondas de 20 segundos por lado"
+   },
+   {
+    "titulo": "Rodilla adentro",
+    "nodo": "guardia_abierta",
+    "inicio": "El rival en side control sobre Kurt, sin atacar sumisiones.",
+    "kurt": "Meter una rodilla entre los dos o ponerse de rodillas.",
+    "rival": "Mantener pecho con pecho o subir a montada.",
+    "tiempo": "5 rondas de 1 minuto"
+   },
+   {
+    "titulo": "Sin manos",
+    "nodo": "espalda",
+    "inicio": "Kurt en la espalda con ganchos y agarre de cinturón.",
+    "kurt": "Atrapar un brazo del rival con la pierna.",
+    "rival": "Poner la espalda en el piso o girar para quedar de frente.",
+    "tiempo": "5 rondas de 1 minuto"
+   },
+   {
+    "titulo": "Pies que miran",
+    "nodo": "guardia_abierta",
+    "inicio": "Kurt sentado en open guard. El rival de pie.",
+    "kurt": "Mantener los pies y las rodillas entre los dos. Sin agarrar con las manos.",
+    "rival": "Tocar pecho con pecho durante 3 segundos.",
+    "tiempo": "5 rondas de 1 minuto"
+   },
+   {
+    "titulo": "Quita la cuña",
+    "nodo": "guardia_cerrada",
+    "inicio": "El rival en montada sobre Kurt, con las manos en el piso.",
+    "kurt": "Atrapar una pierna del rival entre las suyas.",
+    "rival": "Mantener la montada con las rodillas pegadas.",
+    "tiempo": "5 rondas de 1 minuto"
+   },
+   {
+    "titulo": "Escudo o aplasta",
+    "nodo": "media_top",
+    "inicio": "Kurt abajo en half guard, de lado, con la espinilla cruzada en el pecho del rival.",
+    "kurt": "Meter el brazo por debajo de la axila del rival y subir a rodillas.",
+    "rival": "Aplanar a Kurt con el hombro en su mandíbula y pecho con pecho.",
+    "tiempo": "5 rondas de 1 minuto"
+   },
+   {
+    "titulo": "Cabeza al otro lado",
+    "nodo": "top_guardia",
+    "inicio": "Kurt arriba en la guardia del rival. El rival ya tiene el agarre de guillotine, sin apretar.",
+    "kurt": "Pasar la cabeza al otro lado o dejar la cadera del rival lejos y de frente.",
+    "rival": "Girar la cadera de lado y pegarla a Kurt. Se cuenta la posición, no el choke.",
+    "tiempo": "6 rondas de 30 segundos"
+   },
+   {
+    "titulo": "Rodilla lejos del pecho",
+    "nodo": "top_guardia",
+    "inicio": "El rival sentado en open guard. Kurt de pie.",
+    "kurt": "Llegar pecho con pecho o a la espalda.",
+    "rival": "Poner un pie en la cadera de Kurt o agarrarle una pierna.",
+    "tiempo": "5 rondas de 1 minuto"
+   }
+  ],
+  "fuentes": [
+   "sanchez25",
+   "giardullo26",
+   "parry25",
+   "czyz24"
+  ]
+ }
+}

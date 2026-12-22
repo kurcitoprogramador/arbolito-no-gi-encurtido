@@ -1,0 +1,379 @@
+[
+ {
+  "id": "pie_neutral",
+  "nombre": "De pie, neutral",
+  "categoria": "pie",
+  "descripcion": "Los dos de pie, sin agarres dominantes. Se decide quién impone el primer contacto.",
+  "clave": "Postura baja y manos adelante. Quien consigue el primer agarre útil elige la rama.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 0,
+   "y": 375
+  },
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "collar_tie",
+  "nombre": "Collar tie",
+  "categoria": "agarre",
+  "descripcion": "Mano detrás de la nuca del rival y codo pegado a su clavícula. Controla la cabeza y su postura.",
+  "clave": "La cabeza dirige la cadera: empuja para que resista y luego jala.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 350,
+   "y": 75
+  },
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "underhook",
+  "nombre": "Underhook",
+  "categoria": "agarre",
+  "descripcion": "Tu brazo pasa por debajo de la axila del rival. Da acceso a la cadera y a la espalda.",
+  "clave": "Hombro arriba y cabeza del mismo lado que el underhook.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 350,
+   "y": 270
+  },
+  "visual_ref": "svg:overhook"
+ },
+ {
+  "id": "dos_en_uno",
+  "nombre": "2-on-1 (Russian tie)",
+  "categoria": "agarre",
+  "descripcion": "Controlas un brazo del rival con tus dos manos y tu hombro. Anula media defensa.",
+  "clave": "Pecho pegado a su hombro y camina en círculo hacia ese lado.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 350,
+   "y": 465
+  },
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "tiro_rival",
+  "nombre": "El rival tira a tus piernas",
+  "categoria": "reaccion",
+  "descripcion": "El rival entra a tus piernas antes que tú. Punto de decisión defensivo.",
+  "clave": "Primero manos y cabeza, después cadera. No retrocedas en línea recta.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 350,
+   "y": 690
+  },
+  "visual_ref": "svg:sprawl"
+ },
+ {
+  "id": "front_headlock",
+  "nombre": "Front headlock",
+  "categoria": "control",
+  "descripcion": "Controlas la cabeza y un brazo del rival desde el frente, con tu pecho sobre su nuca.",
+  "clave": "Peso en su nuca. Si defiende el cuello, ve a la espalda; si defiende la espalda, ataca el cuello.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 700,
+   "y": 0
+  },
+  "visual_ref": "svg:guillotina"
+ },
+ {
+  "id": "bodylock",
+  "nombre": "Bodylock",
+  "categoria": "entrada",
+  "descripcion": "Manos cerradas alrededor del torso, pecho con pecho o en ángulo.",
+  "clave": "Aprieta a la altura de la zona lumbar y saca un pie por fuera del suyo.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 700,
+   "y": 180
+  },
+  "visual_ref": "svg:bodylock"
+ },
+ {
+  "id": "single_leg",
+  "nombre": "Single leg",
+  "categoria": "entrada",
+  "descripcion": "Tienes una pierna del rival elevada o abrazada. Es la entrada más intentada en ADCC.",
+  "clave": "Cabeza por dentro, espalda recta y cambia de remate en cuanto el primero se frene.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 700,
+   "y": 540
+  },
+  "visual_ref": "svg:single"
+ },
+ {
+  "id": "double_leg",
+  "nombre": "Double leg",
+  "categoria": "entrada",
+  "descripcion": "Entraste con los dos brazos detrás de sus rodillas y el hombro en su cadera.",
+  "clave": "Paso de penetración profundo. Si te frenan de frente, dobla la esquina.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 700,
+   "y": 720
+  },
+  "visual_ref": "svg:double"
+ },
+ {
+  "id": "sprawl_rival",
+  "nombre": "El rival hace sprawl",
+  "categoria": "reaccion",
+  "descripcion": "Tu tiro quedó frenado: el rival tiró la cadera atrás y carga su peso en tu espalda.",
+  "clave": "No te quedes debajo. Decide rápido: volver al tiro, levantarte o sentarte a guardia.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1050,
+   "y": 45
+  },
+  "visual_ref": "svg:sprawl_rival"
+ },
+ {
+  "id": "espalda_pie",
+  "nombre": "Back control de pie",
+  "categoria": "control",
+  "descripcion": "Estás detrás del rival con las manos cerradas en su cintura.",
+  "clave": "Cadera pegada. Si separa tus manos, devuélvelo al piso antes de que gire.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1050,
+   "y": 225
+  },
+  "visual_ref": "svg:espalda_pie"
+ },
+ {
+  "id": "overhook_rival",
+  "nombre": "El rival mete overhook (whizzer)",
+  "categoria": "reaccion",
+  "descripcion": "El rival engancha tu brazo por encima (whizzer) para frenar el underhook o el single.",
+  "clave": "El whizzer frena una dirección. Cambia el ángulo en vez de empujar más.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1050,
+   "y": 405
+  },
+  "visual_ref": "svg:overhook"
+ },
+ {
+  "id": "tortuga",
+  "nombre": "Rival en turtle",
+  "categoria": "suelo",
+  "descripcion": "El rival está en cuatro apoyos y tú arriba o al costado.",
+  "clave": "Controla la cintura antes de meter ganchos.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1400,
+   "y": 0
+  },
+  "visual_ref": "svg:espalda_suelo"
+ },
+ {
+  "id": "top_guardia",
+  "nombre": "Arriba, en su open guard",
+  "categoria": "suelo",
+  "descripcion": "Estás arriba y el rival tiene sus piernas entre ambos.",
+  "clave": "Pasa la línea de las rodillas y controla la cadera antes de buscar puntos.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1400,
+   "y": 165
+  },
+  "visual_ref": "svg:pase"
+ },
+ {
+  "id": "media_top",
+  "nombre": "Arriba, en half guard",
+  "categoria": "suelo",
+  "descripcion": "El rival retiene una de tus piernas. Es la zona donde más pases se completaron en ADCC 2024.",
+  "clave": "Gana el underhook o el control de cabeza antes de liberar la rodilla.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1400,
+   "y": 315
+  },
+  "visual_ref": "svg:pase"
+ },
+ {
+  "id": "guardia_abierta",
+  "nombre": "Tu open guard",
+  "categoria": "guardia",
+  "descripcion": "Estás abajo, sin piernas cerradas: sentado, single leg X, X-guard o De la Riva.",
+  "clave": "Dos puntos de contacto siempre. Si se aleja, levántate a sus piernas.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1400,
+   "y": 615
+  },
+  "visual_ref": "svg:guardia"
+ },
+ {
+  "id": "guardia_cerrada",
+  "nombre": "Tu closed guard",
+  "categoria": "guardia",
+  "descripcion": "Estás abajo con las piernas cerradas alrededor de su cintura.",
+  "clave": "Rompe la postura primero; después ataca brazo, cuello o barrido.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1400,
+   "y": 465
+  },
+  "visual_ref": "svg:triangulo"
+ },
+ {
+  "id": "espalda",
+  "nombre": "Back control",
+  "categoria": "dominante",
+  "descripcion": "Pecho en su espalda, ganchos o body triangle y agarre de cinturón.",
+  "clave": "Pelea las manos antes que el cuello.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1750,
+   "y": 0
+  },
+  "visual_ref": "svg:rnc"
+ },
+ {
+  "id": "montada",
+  "nombre": "Mount",
+  "categoria": "dominante",
+  "descripcion": "Sentado sobre su torso con las rodillas en el piso.",
+  "clave": "Sube las rodillas a sus axilas para aislar los brazos.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1750,
+   "y": 165
+  },
+  "visual_ref": "svg:montada"
+ },
+ {
+  "id": "control_lateral",
+  "nombre": "Side control",
+  "categoria": "dominante",
+  "descripcion": "Pasaste la guardia: pecho con pecho y piernas libres.",
+  "clave": "Bloquea su cadera y su cabeza; no dejes entrar la rodilla.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1750,
+   "y": 330
+  },
+  "visual_ref": "svg:pase"
+ },
+ {
+  "id": "enredo_piernas",
+  "nombre": "Ashi garami",
+  "categoria": "dominante",
+  "descripcion": "Los dos en el suelo. Tus piernas controlan una pierna del rival: tu pie de afuera en su cadera y tus rodillas apretadas sobre su muslo. Es el single leg X con el rival sentado.",
+  "clave": "Controla su rodilla con tus rodillas antes de buscar el tobillo. Esconde tus propios pies.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1750,
+   "y": 615
+  },
+  "visual_ref": "svg:ashi"
+ },
+ {
+  "id": "fin_cuello",
+  "nombre": "Finalización: choke",
+  "categoria": "final",
+  "descripcion": "Finalización por estrangulación. En ADCC 2022 y 2024 fue la zona con más finalizaciones: 55 de 95.",
+  "clave": "Entra desde espalda, front headlock, montada o guardia cerrada.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 2100,
+   "y": 60
+  },
+  "visual_ref": "svg:rnc"
+ },
+ {
+  "id": "fin_brazo",
+  "nombre": "Finalización: arm lock",
+  "categoria": "final",
+  "descripcion": "Finalización por palanca de codo u hombro. En ADCC 2022 y 2024: 18 de 95 finalizaciones.",
+  "clave": "Aísla el brazo antes de girar la cadera.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 2100,
+   "y": 300
+  },
+  "visual_ref": "svg:armbar"
+ },
+ {
+  "id": "fin_pierna",
+  "nombre": "Finalización: leg lock",
+  "categoria": "final",
+  "descripcion": "Finalización por tobillo, rodilla o talón. En ADCC 2022 y 2024: 22 de 95 finalizaciones.",
+  "clave": "Entre cinturones blancos, la opción es el straight ankle lock. Aplícalo lento y suelta al primer toque.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 2100,
+   "y": 615
+  },
+  "visual_ref": "svg:ankle_lock"
+ },
+ {
+  "id": "single_alto",
+  "nombre": "High single leg, cabeza en el cuello",
+  "categoria": "entrada",
+  "descripcion": "Estás de pie con una pierna del rival capturada a la altura de tu cadera. Tu cabeza va por dentro y arriba, contra su cuello o mandíbula.",
+  "clave": "La cabeza empuja hacia arriba y la espalda queda recta. Así él carga su peso en un solo pie y tú no cargas con él.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 700,
+   "y": 360
+  },
+  "visual_ref": "svg:single_alto"
+ },
+ {
+  "id": "pierna_arriba",
+  "nombre": "Su pierna arriba",
+  "categoria": "control",
+  "descripcion": "La pierna capturada ya está alta, pegada a tu costado o entre tus piernas. El rival salta en un solo apoyo.",
+  "clave": "Mantén su rodilla pegada a tu pecho y camina en arco. Remata cuando salte, no cuando esté plantado.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1050,
+   "y": 750
+  },
+  "visual_ref": "svg:pierna_arriba"
+ },
+ {
+  "id": "pierna_libre",
+  "nombre": "El rival saca la pierna",
+  "categoria": "reaccion",
+  "descripcion": "El rival relaja la pierna, gira la cadera y la desliza fuera de tu agarre (limp leg).",
+  "clave": "Al girar te muestra la cadera. No persigas el pie: sube a la cintura.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1050,
+   "y": 585
+  },
+  "visual_ref": "svg:pierna_libre"
+ },
+ {
+  "id": "slx",
+  "nombre": "Single leg X",
+  "categoria": "guardia",
+  "descripcion": "Estás abajo y el rival está de pie. Tus piernas rodean una de las suyas: un pie en su cadera y la otra pierna por dentro, detrás de su muslo.",
+  "clave": "Rodillas juntas y su tobillo pegado a tu costilla. Si su peso viene hacia ti, barres. Si se aleja, te levantas.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1400,
+   "y": 765
+  },
+  "visual_ref": "svg:slx"
+ },
+ {
+  "id": "bota",
+  "nombre": "El rival patea para sacar el pie",
+  "categoria": "reaccion",
+  "descripcion": "El rival flexiona el pie hacia su espinilla, como si se calzara una bota, y empuja hacia ti. Así le quita el estiramiento al tobillo.",
+  "clave": "No jales más fuerte. Sube el agarre, cambia el ángulo o usa su empuje para subir arriba.",
+  "modalidad": "nogi",
+  "posicion": {
+   "x": 1750,
+   "y": 765
+  },
+  "visual_ref": "svg:bota"
+ }
+]

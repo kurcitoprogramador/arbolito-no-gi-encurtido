@@ -1,0 +1,2321 @@
+{
+ "actualizado": "2026-12-22",
+ "niveles": {
+  "confirmado": "Cifra publicada que se leyó en la fuente",
+  "secundario": "Cifra publicada, leída sólo en un extracto o en un resumen de terceros",
+  "estimacion": "Valor supuesto, sin fuente que lo mida",
+  "sin_dato": "No se encontró dato público"
+ },
+ "umbral_muestra_baja": 20,
+ "totales_derribos_adcc": {
+  "exitos": 233,
+  "intentos": 1177,
+  "nota": "Suma de todas las técnicas de los gráficos 2022 y 2024, incluidas las que no están en el grafo"
+ },
+ "orden_derribos": [
+  "single_leg",
+  "double_leg",
+  "deashi_barai",
+  "kouchi_gari",
+  "arm_drag",
+  "uchi_mata",
+  "bodylock",
+  "snapdown",
+  "mat_return",
+  "kosoto_gari",
+  "ankle_pick",
+  "knee_tap",
+  "duck_under"
+ ],
+ "orden_sumisiones": [
+  "rnc",
+  "guillotina",
+  "armbar",
+  "heel_hook_ext",
+  "kneebar",
+  "heel_hook_int",
+  "triangulo",
+  "ankle_lock",
+  "arm_triangle",
+  "darce",
+  "kimura",
+  "toe_hold",
+  "anaconda"
+ ],
+ "tecnicas": {
+  "single_leg": {
+   "nombre": "Single leg",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 57,
+    "intentos": 382,
+    "tasa": 14.9,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 3,
+    "intentos": 40,
+    "tasa": 7.5,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 30,
+     "intentos": 169
+    },
+    "adcc_2024": {
+     "exitos": 27,
+     "intentos": 213
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 26
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 2,
+     "intentos": 5
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 9
+    }
+   }
+  },
+  "double_leg": {
+   "nombre": "Double leg",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 44,
+    "intentos": 183,
+    "tasa": 24,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 2,
+    "intentos": 24,
+    "tasa": 8.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 23,
+     "intentos": 108
+    },
+    "adcc_2024": {
+     "exitos": 21,
+     "intentos": 75
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 12
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 1,
+     "intentos": 7
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 5
+    }
+   }
+  },
+  "deashi_barai": {
+   "nombre": "De ashi barai (foot sweep)",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 6,
+    "intentos": 81,
+    "tasa": 7.4,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 2,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 2,
+     "intentos": 45
+    },
+    "adcc_2024": {
+     "exitos": 4,
+     "intentos": 36
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 1
+    }
+   }
+  },
+  "kouchi_gari": {
+   "nombre": "Kouchi gari",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 8,
+    "intentos": 77,
+    "tasa": 10.4,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 1,
+    "intentos": 2,
+    "tasa": 50,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 6,
+     "intentos": 43
+    },
+    "adcc_2024": {
+     "exitos": 2,
+     "intentos": 34
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 1,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "arm_drag": {
+   "nombre": "Arm drag",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 6,
+    "intentos": 54,
+    "tasa": 11.1,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 10,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 4,
+     "intentos": 28
+    },
+    "adcc_2024": {
+     "exitos": 2,
+     "intentos": 26
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 3
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 6
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 1
+    }
+   }
+  },
+  "uchi_mata": {
+   "nombre": "Uchi mata",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 12,
+    "intentos": 54,
+    "tasa": 22.2,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 3,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 8,
+     "intentos": 18
+    },
+    "adcc_2024": {
+     "exitos": 4,
+     "intentos": 36
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 3
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "bodylock": {
+   "nombre": "Bodylock",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 21,
+    "intentos": 49,
+    "tasa": 42.9,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 2,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 8,
+     "intentos": 20
+    },
+    "adcc_2024": {
+     "exitos": 13,
+     "intentos": 29
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 2
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "snapdown": {
+   "nombre": "Snapdown",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 7,
+    "intentos": 43,
+    "tasa": 16.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 4,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 4,
+     "intentos": 22
+    },
+    "adcc_2024": {
+     "exitos": 3,
+     "intentos": 21
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 3
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "mat_return": {
+   "nombre": "Mat return",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 25,
+    "intentos": 42,
+    "tasa": 59.5,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 1,
+    "intentos": 7,
+    "tasa": 14.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 13,
+     "intentos": 18
+    },
+    "adcc_2024": {
+     "exitos": 12,
+     "intentos": 24
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 7
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "kosoto_gari": {
+   "nombre": "Kosoto gari",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 7,
+    "intentos": 42,
+    "tasa": 16.7,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 1,
+    "intentos": 8,
+    "tasa": 12.5,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 3,
+     "intentos": 10
+    },
+    "adcc_2024": {
+     "exitos": 4,
+     "intentos": 32
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 5
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 3
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "ankle_pick": {
+   "nombre": "Ankle pick",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 2,
+    "intentos": 26,
+    "tasa": 7.7,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 2,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 0,
+     "intentos": 9
+    },
+    "adcc_2024": {
+     "exitos": 2,
+     "intentos": 17
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 2
+    }
+   }
+  },
+  "knee_tap": {
+   "nombre": "Knee tap",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 6,
+    "intentos": 19,
+    "tasa": 31.6,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 1,
+    "intentos": 4,
+    "tasa": 25,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 3,
+     "intentos": 10
+    },
+    "adcc_2024": {
+     "exitos": 3,
+     "intentos": 9
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 1,
+     "intentos": 3
+    }
+   }
+  },
+  "duck_under": {
+   "nombre": "Duck under",
+   "grupo": "derribo",
+   "adcc": {
+    "exitos": 3,
+    "intentos": 7,
+    "tasa": 42.9,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Sin intentos registrados en las finales No-Gi 2024 a 2026"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 2,
+     "intentos": 2
+    },
+    "adcc_2024": {
+     "exitos": 1,
+     "intentos": 5
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "rnc": {
+   "nombre": "Rear naked choke (RNC)",
+   "grupo": "sumision",
+   "zona": "cuello",
+   "adcc": {
+    "exitos": 30,
+    "intentos": 83,
+    "tasa": 36.1,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 6,
+    "intentos": 13,
+    "tasa": 46.2,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 11,
+     "intentos": 30
+    },
+    "adcc_2024": {
+     "exitos": 19,
+     "intentos": 53
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 2
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 5,
+     "intentos": 10
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 1
+    }
+   }
+  },
+  "guillotina": {
+   "nombre": "Guillotine",
+   "grupo": "sumision",
+   "zona": "cuello",
+   "adcc": {
+    "exitos": 10,
+    "intentos": 92,
+    "tasa": 10.9,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 1,
+    "intentos": 16,
+    "tasa": 6.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 3,
+     "intentos": 32
+    },
+    "adcc_2024": {
+     "exitos": 7,
+     "intentos": 60
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 4
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 5
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 7
+    }
+   }
+  },
+  "ankle_lock": {
+   "nombre": "Straight ankle lock",
+   "grupo": "sumision",
+   "zona": "pierna",
+   "adcc": {
+    "exitos": 3,
+    "intentos": 50,
+    "tasa": 6,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 2,
+    "intentos": 59,
+    "tasa": 3.4,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 0,
+     "intentos": 13
+    },
+    "adcc_2024": {
+     "exitos": 3,
+     "intentos": 37
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 14
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 1,
+     "intentos": 18
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 27
+    }
+   }
+  },
+  "heel_hook_ext": {
+   "nombre": "Outside heel hook",
+   "grupo": "sumision",
+   "zona": "pierna",
+   "adcc": {
+    "exitos": 5,
+    "intentos": 46,
+    "tasa": 10.9,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 18,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 3,
+     "intentos": 26
+    },
+    "adcc_2024": {
+     "exitos": 2,
+     "intentos": 20
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 4
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 5
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 9
+    }
+   }
+  },
+  "heel_hook_int": {
+   "nombre": "Inside heel hook",
+   "grupo": "sumision",
+   "zona": "pierna",
+   "adcc": {
+    "exitos": 4,
+    "intentos": 40,
+    "tasa": 10,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 8,
+    "intentos": 24,
+    "tasa": 33.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 2,
+     "intentos": 17
+    },
+    "adcc_2024": {
+     "exitos": 2,
+     "intentos": 23
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 2,
+     "intentos": 8
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 4,
+     "intentos": 10
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 2,
+     "intentos": 6
+    }
+   }
+  },
+  "armbar": {
+   "nombre": "Armbar",
+   "grupo": "sumision",
+   "zona": "brazo",
+   "adcc": {
+    "exitos": 9,
+    "intentos": 38,
+    "tasa": 23.7,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 3,
+    "intentos": 6,
+    "tasa": 50,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 5,
+     "intentos": 15
+    },
+    "adcc_2024": {
+     "exitos": 4,
+     "intentos": 23
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 3
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 2,
+     "intentos": 2
+    }
+   }
+  },
+  "triangulo": {
+   "nombre": "Triangle choke",
+   "grupo": "sumision",
+   "zona": "cuello",
+   "adcc": {
+    "exitos": 4,
+    "intentos": 27,
+    "tasa": 14.8,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 1,
+    "intentos": 3,
+    "tasa": 33.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 3,
+     "intentos": 16
+    },
+    "adcc_2024": {
+     "exitos": 1,
+     "intentos": 11
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 1,
+     "intentos": 2
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "toe_hold": {
+   "nombre": "Toe hold",
+   "grupo": "sumision",
+   "zona": "pierna",
+   "adcc": {
+    "exitos": 1,
+    "intentos": 19,
+    "tasa": 5.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 14,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 1,
+     "intentos": 9
+    },
+    "adcc_2024": {
+     "exitos": 0,
+     "intentos": 10
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 3
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 3
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 8
+    }
+   }
+  },
+  "arm_triangle": {
+   "nombre": "Arm triangle (kata gatame)",
+   "grupo": "sumision",
+   "zona": "cuello",
+   "adcc": {
+    "exitos": 3,
+    "intentos": 15,
+    "tasa": 20,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 1,
+    "intentos": 7,
+    "tasa": 14.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 0,
+     "intentos": 5
+    },
+    "adcc_2024": {
+     "exitos": 3,
+     "intentos": 10
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 1,
+     "intentos": 2
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 3
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 2
+    }
+   }
+  },
+  "kneebar": {
+   "nombre": "Kneebar",
+   "grupo": "sumision",
+   "zona": "pierna",
+   "adcc": {
+    "exitos": 5,
+    "intentos": 14,
+    "tasa": 35.7,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 2,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 1,
+     "intentos": 6
+    },
+    "adcc_2024": {
+     "exitos": 4,
+     "intentos": 8
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 1
+    }
+   }
+  },
+  "kimura": {
+   "nombre": "Kimura",
+   "grupo": "sumision",
+   "zona": "brazo",
+   "adcc": {
+    "exitos": 2,
+    "intentos": 11,
+    "tasa": 18.2,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 2,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 1,
+     "intentos": 6
+    },
+    "adcc_2024": {
+     "exitos": 1,
+     "intentos": 5
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 1
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 1
+    }
+   }
+  },
+  "darce": {
+   "nombre": "D'arce choke",
+   "grupo": "sumision",
+   "zona": "cuello",
+   "adcc": {
+    "exitos": 3,
+    "intentos": 9,
+    "tasa": 33.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": 0,
+    "intentos": 1,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_ng24",
+     "gc_ng25",
+     "gc_ng26"
+    ],
+    "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 0,
+     "intentos": 4
+    },
+    "adcc_2024": {
+     "exitos": 3,
+     "intentos": 5
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 1
+    }
+   }
+  },
+  "anaconda": {
+   "nombre": "Anaconda choke",
+   "grupo": "sumision",
+   "zona": "cuello",
+   "adcc": {
+    "exitos": 0,
+    "intentos": 6,
+    "tasa": 0,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Sin intentos registrados en las finales No-Gi 2024 a 2026"
+   },
+   "por_evento": {
+    "adcc_2022": {
+     "exitos": 0,
+     "intentos": 1
+    },
+    "adcc_2024": {
+     "exitos": 0,
+     "intentos": 5
+    },
+    "ibjjf_nogi_2024_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2025_finales": {
+     "exitos": 0,
+     "intentos": 0
+    },
+    "ibjjf_nogi_2026_finales": {
+     "exitos": 0,
+     "intentos": 0
+    }
+   }
+  },
+  "wrestle_up": {
+   "nombre": "Wrestle-up to single leg",
+   "grupo": "barrido",
+   "adcc": {
+    "exitos": 21,
+    "intentos": 99,
+    "tasa": 21.2,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Todavía no transcrito de la fuente"
+   }
+  },
+  "x_guard": {
+   "nombre": "X-guard sweep",
+   "grupo": "barrido",
+   "adcc": {
+    "exitos": 3,
+    "intentos": 10,
+    "tasa": 30,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Todavía no transcrito de la fuente"
+   }
+  },
+  "half_guard_pass": {
+   "nombre": "Half guard pass",
+   "grupo": "pase",
+   "adcc": {
+    "exitos": 15,
+    "intentos": 96,
+    "tasa": 15.6,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Todavía no transcrito de la fuente"
+   }
+  },
+  "knee_slice": {
+   "nombre": "Knee slice",
+   "grupo": "pase",
+   "adcc": {
+    "exitos": 9,
+    "intentos": 65,
+    "tasa": 13.8,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Todavía no transcrito de la fuente"
+   }
+  },
+  "toreando": {
+   "nombre": "Toreando",
+   "grupo": "pase",
+   "adcc": {
+    "exitos": 1,
+    "intentos": 41,
+    "tasa": 2.4,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Todavía no transcrito de la fuente"
+   }
+  },
+  "tres_cuartos": {
+   "nombre": "Three-quarter mount pass",
+   "grupo": "pase",
+   "adcc": {
+    "exitos": 3,
+    "intentos": 8,
+    "tasa": 37.5,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Todavía no transcrito de la fuente"
+   }
+  },
+  "berimbolo": {
+   "nombre": "Berimbolo (as a sweep)",
+   "grupo": "barrido",
+   "adcc": {
+    "exitos": 1,
+    "intentos": 6,
+    "tasa": 16.7,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Todavía no transcrito de la fuente"
+   }
+  },
+  "50_50": {
+   "nombre": "50/50 sweep",
+   "grupo": "barrido",
+   "adcc": {
+    "exitos": 3,
+    "intentos": 11,
+    "tasa": 27.3,
+    "nivel": "confirmado",
+    "fuentes": [
+     "gc_adcc24"
+    ],
+    "alcance": "ADCC Mundial 2024, todas las divisiones"
+   },
+   "ibjjf": {
+    "exitos": null,
+    "intentos": null,
+    "tasa": null,
+    "nivel": "sin_dato",
+    "fuentes": [],
+    "alcance": "Todavía no transcrito de la fuente"
+   }
+  }
+ },
+ "resultados": [
+  {
+   "evento": "ADCC 2022",
+   "serie": "adcc",
+   "combates": 111,
+   "sumision": 42,
+   "puntos": 48,
+   "otros": 21,
+   "nivel": "confirmado",
+   "fuente": "gc_adcc22",
+   "nota": "Otros: decisión, descalificación y lesión"
+  },
+  {
+   "evento": "ADCC 2024",
+   "serie": "adcc",
+   "combates": 124,
+   "sumision": 53,
+   "puntos": 51,
+   "otros": 20,
+   "nivel": "confirmado",
+   "fuente": "gc_adcc24",
+   "nota": "Otros: decisión, descalificación, lesión y empate"
+  },
+  {
+   "evento": "ADCC 2026",
+   "serie": "adcc",
+   "combates": 109,
+   "sumision": 52,
+   "puntos": 38,
+   "otros": 19,
+   "nivel": "confirmado",
+   "fuente": "dg_adcc26",
+   "nota": "Otros: 16 por decisión y 3 por decisión del árbitro"
+  },
+  {
+   "evento": "IBJJF No-Gi 2025",
+   "serie": "ibjjf_nogi",
+   "combates": 125,
+   "sumision": 55,
+   "puntos": 49,
+   "otros": 21,
+   "nivel": "confirmado",
+   "fuente": "dg_ng25",
+   "nota": "125 combates registrados de 257. Otros: 3 por ventajas y 18 sin detalle, por diferencia"
+  }
+ ],
+ "tasa_sumision": [
+  {
+   "evento": "ADCC 2022",
+   "serie": "adcc",
+   "sumisiones": 42,
+   "combates": 111,
+   "nivel": "confirmado",
+   "fuente": "gc_adcc22",
+   "tasa": 37.8
+  },
+  {
+   "evento": "ADCC 2024",
+   "serie": "adcc",
+   "sumisiones": 53,
+   "combates": 124,
+   "nivel": "confirmado",
+   "fuente": "gc_adcc24",
+   "tasa": 42.7
+  },
+  {
+   "evento": "ADCC 2026",
+   "serie": "adcc",
+   "sumisiones": 52,
+   "combates": 109,
+   "nivel": "confirmado",
+   "fuente": "dg_adcc26",
+   "tasa": 47.7
+  },
+  {
+   "evento": "IBJJF No-Gi 2025",
+   "serie": "ibjjf_nogi",
+   "sumisiones": 118,
+   "combates": 257,
+   "nivel": "confirmado",
+   "fuente": "dg_ng25",
+   "tasa": 45.9
+  }
+ ],
+ "reparto_sumisiones": {
+  "nota": "Porcentaje de las finalizaciones de cada muestra. null: la fuente no publica esa técnica.",
+  "muestras": {
+   "adcc": {
+    "total": 95,
+    "alcance": "ADCC 2022 y 2024",
+    "fuentes": [
+     "gc_adcc22",
+     "gc_adcc24"
+    ]
+   },
+   "ibjjf_nogi": {
+    "total": 55,
+    "alcance": "Mundial No-Gi 2025, combates registrados",
+    "fuentes": [
+     "dg_ng25"
+    ]
+   }
+  },
+  "filas": [
+   {
+    "tecnica": "Rear naked choke (RNC)",
+    "conteo": {
+     "adcc": 30,
+     "ibjjf_nogi": 13
+    },
+    "adcc": 31.6,
+    "ibjjf_nogi": 23.6
+   },
+   {
+    "tecnica": "Armbar",
+    "conteo": {
+     "adcc": 9,
+     "ibjjf_nogi": null
+    },
+    "adcc": 9.5,
+    "ibjjf_nogi": null
+   },
+   {
+    "tecnica": "Guillotine",
+    "conteo": {
+     "adcc": 10,
+     "ibjjf_nogi": null
+    },
+    "adcc": 10.5,
+    "ibjjf_nogi": null
+   },
+   {
+    "tecnica": "Triangle choke",
+    "conteo": {
+     "adcc": 4,
+     "ibjjf_nogi": null
+    },
+    "adcc": 4.2,
+    "ibjjf_nogi": null
+   },
+   {
+    "tecnica": "Inside heel hook",
+    "conteo": {
+     "adcc": 4,
+     "ibjjf_nogi": 10
+    },
+    "adcc": 4.2,
+    "ibjjf_nogi": 18.2
+   },
+   {
+    "tecnica": "Straight ankle lock",
+    "conteo": {
+     "adcc": 3,
+     "ibjjf_nogi": 7
+    },
+    "adcc": 3.2,
+    "ibjjf_nogi": 12.7
+   }
+  ]
+ },
+ "fuentes": [
+  {
+   "id": "gc_adcc22",
+   "nombre": "The Grappling Conjecture, ADCC 2022 Meta (partes 1 y 2)",
+   "urls": [
+    "https://thegrapplingconjecture.blogspot.com/2022/12/adcc-2022-meta-pt1-submission-city.html",
+    "https://thegrapplingconjecture.blogspot.com/2022/12/adcc-2022-meta-pt2-top-scores.html"
+   ],
+   "nivel": "confirmado",
+   "nota": "Conteo independiente, 111 combates. Transcrito de los gráficos."
+  },
+  {
+   "id": "gc_adcc24",
+   "nombre": "The Grappling Conjecture, What We Learned From ADCC 2024",
+   "urls": [
+    "https://thegrapplingconjecture.blogspot.com/2024/08/what-we-learned-from-adcc-2024.html"
+   ],
+   "nivel": "confirmado",
+   "nota": "Conteo independiente, 124 combates. Transcrito de los gráficos."
+  },
+  {
+   "id": "gc_ng24",
+   "nombre": "The Grappling Conjecture, IBJJF No-Gi Worlds 2024",
+   "urls": [
+    "https://thegrapplingconjecture.blogspot.com/2024/12/what-we-learned-from-ibjjf-nogi-worlds.html"
+   ],
+   "nivel": "confirmado",
+   "nota": "Sólo finales."
+  },
+  {
+   "id": "gc_ng25",
+   "nombre": "The Grappling Conjecture, IBJJF No-Gi Worlds 2025",
+   "urls": [
+    "https://thegrapplingconjecture.blogspot.com/2025/12/what-we-learned-from-ibjj-nogi-worlds.html"
+   ],
+   "nivel": "confirmado",
+   "nota": "Sólo finales, falta un combate."
+  },
+  {
+   "id": "gc_ng26",
+   "nombre": "The Grappling Conjecture, IBJJF No-Gi Worlds 2026",
+   "urls": [
+    "https://thegrapplingconjecture.blogspot.com/2026/12/what-we-learned-from-nogi-worlds-2026.html"
+   ],
+   "nivel": "confirmado",
+   "nota": "Sólo finales."
+  },
+  {
+   "id": "dg_adcc26",
+   "nombre": "Digitsu, ADCC World Championship 2026",
+   "urls": [
+    "https://digitsu.com/events/2026-adcc-world-championship"
+   ],
+   "nivel": "confirmado",
+   "nota": "109 combates registrados."
+  },
+  {
+   "id": "dg_ng25",
+   "nombre": "Digitsu, IBJJF World No-Gi Championship 2025",
+   "urls": [
+    "https://digitsu.com/events/2025-ibjjf-world-no-gi-championship"
+   ],
+   "nivel": "confirmado",
+   "nota": "125 combates registrados de 257 disputados."
+  },
+  {
+   "id": "lamas23",
+   "nombre": "Lamas et al. 2023, No-gi Brazilian jiu-jitsu: A Markovian analysis",
+   "urls": [
+    "https://consensus.app/papers/details/w:c296daa3-cea6-4cd0-9179-fd95bf1b3223/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Artículo académico sobre ADCC 2019, 93 combates. Se leyó el resumen."
+  },
+  {
+   "id": "dan_pie",
+   "nombre": "John Danaher, The Fastest Way: Standing Position (2024)",
+   "urls": [
+    "https://letsbjj.com/en/instructionals/the-fastest-way-to-becoming-effective-in-standing-position-by-john-danaher/"
+   ],
+   "nivel": "secundario",
+   "nota": "Índice público y entrevista transcrita por un tercero. No se vio el curso de pago."
+  },
+  {
+   "id": "dan_s2g",
+   "nombre": "John Danaher, Standing2Ground (2022)",
+   "urls": [
+    "https://letsbjj.com/en/instructionals/standing2ground-takedowns-standing-skills-for-jiu-jitsu-by-john-danaher/"
+   ],
+   "nivel": "secundario",
+   "nota": "Índice público y entrevista transcrita por un tercero."
+  },
+  {
+   "id": "dan_pos",
+   "nombre": "John Danaher, Standing2Ground: Positional Dominance (2022)",
+   "urls": [
+    "https://letsbjj.com/en/instructionals/standing2ground-positional-dominance-scrimmage-wrestling-by-john-danaher/"
+   ],
+   "nivel": "secundario",
+   "nota": "Índice público y entrevista transcrita por un tercero."
+  },
+  {
+   "id": "dan_idx",
+   "nombre": "Fractal BJJ, índice de los cursos de John Danaher",
+   "urls": [
+    "https://fractal-bjj.com/instructionals/john-danaher"
+   ],
+   "nivel": "secundario",
+   "nota": "Resumen de contenidos de un tercero."
+  },
+  {
+   "id": "dan_pry",
+   "nombre": "BJJEE, The Thigh Pry by John Danaher",
+   "urls": [
+    "https://www.bjjee.com/articles/cant-finish-a-single-leg-use-this-method-the-thigh-pry-by-john-danaher/"
+   ],
+   "nivel": "secundario",
+   "nota": "Descripción escrita de la técnica."
+  },
+  {
+   "id": "jones_up",
+   "nombre": "Craig Jones, Just Stand Up",
+   "urls": [
+    "https://letsbjj.com/en/instructionals/just-stand-up-by-craig-jones/"
+   ],
+   "nivel": "secundario",
+   "nota": "Sólo índice público de capítulos."
+  },
+  {
+   "id": "fa_ufc",
+   "nombre": "FightAlpha, Most Common UFC Submissions",
+   "urls": [
+    "https://fightalpha.com/articles/most-common-ufc-submissions"
+   ],
+   "nivel": "confirmado",
+   "nota": "Conteo independiente, no oficial: 8,745 peleas y 1,695 sumisiones hasta el 20 de junio de 2026."
+  },
+  {
+   "id": "ma26",
+   "nombre": "Ma et al. 2026, Takedown density in 8,461 UFC bouts",
+   "urls": [
+    "https://consensus.app/papers/details/w:20c0158e-c242-4c1d-a5c2-468b3f58aec9/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Artículo académico, 1997 a 2025. Se leyó el resumen."
+  },
+  {
+   "id": "fares25",
+   "nombre": "Fares et al. 2025, Submission finishes in the UFC",
+   "urls": [
+    "https://doi.org/10.23736/S0022-4707.25.16585-7"
+   ],
+   "nivel": "confirmado",
+   "nota": "Artículo académico (PubMed), 3,123 peleas de pago por evento. Se leyó el resumen."
+  },
+  {
+   "id": "andreato13",
+   "nombre": "Andreato et al. 2013, Physiological analysis in BJJ competition",
+   "urls": [
+    "https://consensus.app/papers/details/w:130c4b6d-d46e-43af-9a5a-6cd7f80ed971/"
+   ],
+   "nivel": "confirmado",
+   "nota": "35 atletas de blanco a marrón, nivel regional. Se leyó el resumen."
+  },
+  {
+   "id": "spanias22",
+   "nombre": "Spanias et al. 2022, Position before submission?",
+   "urls": [
+    "https://consensus.app/papers/details/w:3e38d682-0bfe-4593-9e1e-090c39cd3a53/"
+   ],
+   "nivel": "confirmado",
+   "nota": "52 atletas en torneos No-Gi de sólo sumisión. Se leyó el resumen."
+  },
+  {
+   "id": "correa26",
+   "nombre": "Correa et al. 2026, Heel hook legalization in No-Gi",
+   "urls": [
+    "https://consensus.app/papers/details/w:bc7e4de2-4301-49ba-b7ef-78d77223c6e6/"
+   ],
+   "nivel": "confirmado",
+   "nota": "185 combates No-Gi masculinos. Se leyó el resumen."
+  },
+  {
+   "id": "piekarski26",
+   "nombre": "Piekarski et al. 2026, Knee injury in competitive BJJ",
+   "urls": [
+    "https://consensus.app/papers/details/w:283be422-2e3f-4c04-bd48-9386858440e2/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Competidores IBJJF marrón y negro. Se leyó el resumen."
+  },
+  {
+   "id": "ohar25",
+   "nombre": "Ohar et al. 2025, Freestyle wrestling at the 2024 Olympics",
+   "urls": [
+    "https://consensus.app/papers/details/w:175bef80-1c62-4549-a986-b4853c44e865/"
+   ],
+   "nivel": "confirmado",
+   "nota": "113 combates de lucha libre olímpica. Se leyó el resumen."
+  },
+  {
+   "id": "ibjjf27",
+   "nombre": "IBJJF, Rule Changes 2027",
+   "urls": [
+    "https://ibjjf.com/rule-changes-2027",
+    "https://ibjjf.com/news/official-ibjjf-rules-update"
+   ],
+   "nivel": "confirmado",
+   "nota": "Página oficial. Vigente desde el 1 de enero de 2027. Leída el 21 de diciembre de 2026."
+  },
+  {
+   "id": "openbjj",
+   "nombre": "Open BJJ, White belt tournament rules",
+   "urls": [
+    "https://www.open-bjj.com/articles/white-belt-tournament-rules"
+   ],
+   "nivel": "secundario",
+   "nota": "Compara reglamentos de IBJJF (v6.1), NAGA, Grappling Industries y ADCC Open. Verificada por su autor el 25 de octubre de 2026, antes del cambio de IBJJF."
+  },
+  {
+   "id": "giles19",
+   "nombre": "BJJ Fanatics, Straight ankle lock with Lachlan Giles",
+   "urls": [
+    "https://bjjfanatics.com/blogs/news/attack-defend-and-counter-the-straight-ankle-lock-with-lachlan-giles"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo que describe un video. No se vio el curso."
+  },
+  {
+   "id": "kesting04",
+   "nombre": "Grapplearts, Ankle lock mistakes (Stephan Kesting)",
+   "urls": [
+    "https://www.grapplearts.com/the-most-common-ankle-lock-mistake/",
+    "https://www.grapplearts.com/other-ankle-lock-mistakes/"
+   ],
+   "nivel": "secundario",
+   "nota": "Dos artículos de 2004 sobre errores comunes."
+  },
+  {
+   "id": "goldbjj",
+   "nombre": "Gold BJJ, How to finish a straight ankle lock",
+   "urls": [
+    "https://goldbjj.com/blogs/roll/how-to-finish-a-straight-lock-ankle"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo de una tienda. Se usó para la posición del antebrazo y las manos."
+  },
+  {
+   "id": "bjjf_starter",
+   "nombre": "BJJ Fanatics, Leg lock starter kit",
+   "urls": [
+    "https://bjjfanatics.com/blogs/news/leg-lock-starter-kit-with-examples"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo. Se usó para el sweep de single leg X y el detalle de apoyarse en el codo."
+  },
+  {
+   "id": "evolve_esc",
+   "nombre": "Evolve MMA, The BJJ leg lock escape guide",
+   "urls": [
+    "https://evolve-mma.com/blog/the-bjj-leg-lock-escape-guide/"
+   ],
+   "nivel": "secundario",
+   "nota": "Se usó para la defensa: flexionar el pie y sacar la rodilla."
+  },
+  {
+   "id": "adcc_tabla",
+   "nombre": "ADCC, Legal/Illegal Techniques (tabla oficial de los ADCC Open, revisión 12.26)",
+   "urls": [
+    "https://adcc-official.com/pages/adcc-rules"
+   ],
+   "nivel": "confirmado",
+   "nota": "Tabla oficial por división y resumen de puntos. Leída el 21 de diciembre de 2026."
+  },
+  {
+   "id": "adcc_reglas",
+   "nombre": "ADCC, reglamento oficial 2026 en español",
+   "urls": [
+    "https://adcc-official.com/pages/adcc-rules"
+   ],
+   "nivel": "confirmado",
+   "nota": "Tiempos de combate, puntos y penalizaciones. Leído el 21 de diciembre de 2026."
+  },
+  {
+   "id": "grapplemap",
+   "nombre": "GrappleMap (Eelis), mapa de posiciones y transiciones de grappling en 3D",
+   "urls": [
+    "https://github.com/Eelis/GrappleMap"
+   ],
+   "nivel": "confirmado",
+   "nota": "Datos de dominio público: 601 posiciones y 1485 transiciones. De aquí sale el movimiento de las animaciones."
+  },
+  {
+   "id": "spanish_jj",
+   "nombre": "Spanish Jiujitsu, canal de YouTube",
+   "urls": [
+    "https://www.youtube.com/@SpanishJiuJitsu"
+   ],
+   "nivel": "secundario",
+   "nota": "Se leyeron títulos, descripciones, marcas de capítulo y subtítulos automáticos. No se vieron los videos."
+  },
+  {
+   "id": "stegerhoek25",
+   "nombre": "Stegerhoek et al. 2025, Injury prevalence among BJJ practitioners globally",
+   "urls": [
+    "https://consensus.app/papers/details/w:8776e336-d4ea-4ae9-b7b0-0c2eeb0b5ee3/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Encuesta retrospectiva de 12 meses a 881 practicantes de todos los niveles. Se leyó el resumen."
+  },
+  {
+   "id": "moriarty19",
+   "nombre": "Moriarty et al. 2019, Injury rate and pattern among BJJ practitioners",
+   "urls": [
+    "https://consensus.app/papers/details/w:fef2b9ec-c0c7-4725-81de-b80f52b031ce/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Encuesta a 1,287 adultos sobre los últimos 6 meses. Se leyó el resumen."
+  },
+  {
+   "id": "santos24",
+   "nombre": "Santos et al. 2024, Epidemiología de las lesiones en practicantes de jiu-jitsu",
+   "urls": [
+    "https://consensus.app/papers/details/w:dbad42b2-5d45-402f-b199-633d276b8196/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Revisión de 7 estudios con 2,847 practicantes, la mayoría principiantes. Se leyó el resumen."
+  },
+  {
+   "id": "bell26",
+   "nombre": "Bell et al. 2026, Injuries amongst grappling athletes in the United Kingdom",
+   "urls": [
+    "https://consensus.app/papers/details/w:5491a495-8002-43fb-a3ee-5da43cbf10a6/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Encuesta a 341 atletas de varias disciplinas de agarre. Se leyó el resumen."
+  },
+  {
+   "id": "andreato16",
+   "nombre": "Andreato et al. 2016, BJJ combat: time-motion and physiology, a systematic review",
+   "urls": [
+    "https://consensus.app/papers/details/w:420bafd9-8d10-4d4f-a7af-10ceda9466e7/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Revisión sistemática de combates de jiu-jitsu. No separa No-Gi. Se leyó el resumen."
+  },
+  {
+   "id": "stellpflug_t20",
+   "nombre": "Stellpflug et al. 2020, Time to unconsciousness from sportive chokes",
+   "urls": [
+    "https://consensus.app/papers/details/w:d48e3914-7709-45be-b756-716e3c8bbf6a/"
+   ],
+   "nivel": "confirmado",
+   "nota": "81 secuencias de video con rivales entrenados que resistían. Se leyó el resumen."
+  },
+  {
+   "id": "stellpflug_s20",
+   "nombre": "Stellpflug et al. 2020, The safety of sportive chokes",
+   "urls": [
+    "https://consensus.app/papers/details/w:91a372de-7d10-40b3-b65b-3ee1b812039f/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Encuesta anónima a 4,307 personas en foros de deportes de combate. Se leyó el resumen."
+  },
+  {
+   "id": "giardullo26",
+   "nombre": "Giardullo et al. 2026, Traditional vs ecological-dynamical training in BJJ",
+   "urls": [
+    "https://consensus.app/papers/details/w:e2a986b2-bfc1-41ca-b069-712eff916b94/"
+   ],
+   "nivel": "confirmado",
+   "nota": "60 atletas en dos grupos. Midió fuerza, reacción y malestar percibido, no resultados en combate. Se leyó el resumen."
+  },
+  {
+   "id": "sanchez25",
+   "nombre": "Sánchez García 2025, La iniciación a los deportes de combate desde las dinámicas ecológicas",
+   "urls": [
+    "https://consensus.app/papers/details/w:eae1023e-f20b-4da1-aca3-4675d70bb6f0/"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo teórico en español con propuestas de juegos modificados. Se leyó el resumen."
+  },
+  {
+   "id": "parry25",
+   "nombre": "Parry et al. 2025, The value of opposed and unopposed practice",
+   "urls": [
+    "https://consensus.app/papers/details/w:eee76d01-be88-47a2-9650-e7d7fa7ddac9/"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo teórico sobre práctica con y sin oposición. Se leyó el resumen."
+  },
+  {
+   "id": "czyz24",
+   "nombre": "Czyż et al. 2024, High contextual interference improves retention in motor learning",
+   "urls": [
+    "https://consensus.app/papers/details/w:ad39ff88-4441-42e0-ad19-e035d960c82f/"
+   ],
+   "nivel": "confirmado",
+   "nota": "Meta-análisis de 54 estudios sobre práctica variada. Se leyó el resumen."
+  },
+  {
+   "id": "dan_monta",
+   "nombre": "BJJ Fanatics, Escaping the mount by John Danaher",
+   "urls": [
+    "https://bjjfanatics.com/blogs/news/escaping-the-mount-with-extreme-efficiency-by-john-danaher"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo que describe un video. Leído el 22 de diciembre de 2026."
+  },
+  {
+   "id": "bjjmore_esc",
+   "nombre": "BJJ More, reseña de Pin Escapes & Turtle Escapes de John Danaher",
+   "urls": [
+    "https://bjjmore.com/john-danaher-pin-escapes-go-further-faster/"
+   ],
+   "nivel": "secundario",
+   "nota": "Reseña de un tercero con los cinco pasos y la prueba de las cuñas. No se vio el curso de pago."
+  },
+  {
+   "id": "itu_espalda",
+   "nombre": "80/20 BJJ Coach, John Danaher's Straightjacket System",
+   "urls": [
+    "https://bjjcoach.substack.com/p/week-4-john-danahers-straightjacket"
+   ],
+   "nivel": "secundario",
+   "nota": "Resumen de un entrenador sobre el sistema de espalda. No se vio el curso de pago."
+  },
+  {
+   "id": "itu_ret",
+   "nombre": "80/20 BJJ Coach, The 80/20 of guard retention",
+   "urls": [
+    "https://bjjcoach.substack.com/p/the-8020-of-guard-retention"
+   ],
+   "nivel": "secundario",
+   "nota": "Boletín de un entrenador. Leído el 22 de diciembre de 2026."
+  },
+  {
+   "id": "kesting23",
+   "nombre": "Grapplearts, What is elbow-knee connection (Stephan Kesting)",
+   "urls": [
+    "https://www.grapplearts.com/what-is-elbow-knee-connection/"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo de 2023 sobre retener la guardia."
+  },
+  {
+   "id": "avellan_pipe",
+   "nombre": "David Avellan, Running the pipe",
+   "urls": [
+    "https://davidavellan.com/running-the-pipe/"
+   ],
+   "nivel": "secundario",
+   "nota": "Nota breve de un entrenador sobre el remate del single leg con la cabeza por dentro."
+  },
+  {
+   "id": "bjjmore_gui",
+   "nombre": "BJJ More, How to escape a guillotine like Craig Jones",
+   "urls": [
+    "https://bjjmore.com/how-to-escape-a-guillotine/"
+   ],
+   "nivel": "secundario",
+   "nota": "Resumen de un tercero sobre un curso de Craig Jones. No se vio el curso de pago. Leído el 22 de diciembre de 2026."
+  },
+  {
+   "id": "bjjh_pases",
+   "nombre": "BJJ Heroes, Analysis of guard passing in the ADCC",
+   "urls": [
+    "https://www.bjjheroes.com/editorial/analysis-of-guard-passing-in-the-adcc"
+   ],
+   "nivel": "confirmado",
+   "nota": "Conteo independiente de los mundiales ADCC 2015, 2017, 2019 y 2022, más de 400 combates. No publica la tabla completa."
+  },
+  {
+   "id": "bjjf_shield",
+   "nombre": "BJJ Fanatics, The principles of the knee shield",
+   "urls": [
+    "https://bjjfanatics.com/blogs/news/the-principles-of-the-knee-shield-for-bjj"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo que describe videos de Bernardo Faria y Yuri Simões. Se tomó sólo lo que sirve sin agarres de tela."
+  },
+  {
+   "id": "bjjf_half3",
+   "nombre": "BJJ Fanatics, Three principles for dealing with the half guard",
+   "urls": [
+    "https://bjjfanatics.com/blogs/news/three-principle-for-dealing-with-the-half-guard"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo sobre underhook, crossface y pecho con pecho. Leído el 22 de diciembre de 2026."
+  },
+  {
+   "id": "bjjf_tore",
+   "nombre": "BJJ Fanatics, No-Gi toreando pass with Lachlan Giles",
+   "urls": [
+    "https://bjjfanatics.com/blogs/news/frustrate-guard-players-with-the-no-gi-toreando-pass-with-lachlan-giles"
+   ],
+   "nivel": "secundario",
+   "nota": "Artículo que describe un video. No se vio el curso."
+  },
+  {
+   "id": "bjjh_adcc24",
+   "nombre": "BJJ Heroes, ADCC 2024 After Math",
+   "urls": [
+    "https://www.bjjheroes.com/editorial/adcc-2024-after-math-data-compilation-and-analysis"
+   ],
+   "nivel": "confirmado",
+   "nota": "Conteo independiente de derribos logrados en las divisiones masculinas del Mundial ADCC 2024. No cuenta intentos fallidos."
+  },
+  {
+   "id": "bjjh_adcc26",
+   "nombre": "BJJ Heroes, ADCC 2026 After Math",
+   "urls": [
+    "https://www.bjjheroes.com/editorial/adcc-2026-after-math-data-compilation-and-analysis"
+   ],
+   "nivel": "secundario",
+   "nota": "Análisis del Mundial ADCC 2026. Describe la tendencia de derribos sin publicar el conteo por técnica en el texto."
+  },
+  {
+   "id": "williams19",
+   "nombre": "Williams et al. 2019, Technique utilisation and efficiency at white and blue belts",
+   "urls": [
+    "https://consensus.app/papers/details/w:950b453e-186a-4dfd-9919-fb5014a8ceae/"
+   ],
+   "nivel": "confirmado",
+   "nota": "140 combates de torneo de cinturones blancos y azules. No es un estudio No-Gi. Se leyó el resumen."
+  },
+  {
+   "id": "ferreira26",
+   "nombre": "Ferreira dos Santos et al. 2026, First scoring-event acquisition and victory",
+   "urls": [
+    "https://consensus.app/papers/details/w:77ae7309-64f1-43b2-bc39-0a7cc3ccb73c/"
+   ],
+   "nivel": "confirmado",
+   "nota": "211 combates femeninos de un Panamericano. No es un estudio No-Gi. Se leyó el resumen."
+  },
+  {
+   "id": "korobeynikov25",
+   "nombre": "Korobeynikov et al. 2025, Winners and losers in freestyle wrestling at the 2023 World Championship",
+   "urls": [
+    "https://consensus.app/papers/details/w:ea7825d8-7f95-470a-8000-bdfc6f2d41df/"
+   ],
+   "nivel": "confirmado",
+   "nota": "703 combates de lucha libre. Se leyó el resumen."
+  },
+  {
+   "id": "gc_nogi24",
+   "nombre": "The Grappling Conjecture, The Year in Nogi Grappling 2024 Pt.2",
+   "urls": [
+    "https://thegrapplingconjecture.blogspot.com/2025/01/the-year-in-nogi-grappling-2024-pt2.html"
+   ],
+   "nivel": "confirmado",
+   "nota": "Conteo de un aficionado sobre los eventos profesionales de No-Gi de todo 2024. Excluye técnicas con menos de 5 logros."
+  }
+ ],
+ "ufc": {
+  "nivel": "confirmado",
+  "sumisiones": 1695,
+  "peleas": 8745,
+  "tasa_sumision": 19.4,
+  "tasa_desde_2011": 17.8,
+  "tasa_antes_2011": 27,
+  "derribos": {
+   "alcance": "Mediana por peleador, 8,461 peleas de 1997 a 2025",
+   "ganador": 50,
+   "perdedor": 20,
+   "control_ganador_s": 99.75,
+   "control_perdedor_s": 78.88,
+   "fuente": "ma26"
+  },
+  "reparto": [
+   {
+    "tecnica": "Rear naked choke (RNC)",
+    "conteo": {
+     "adcc": 30,
+     "ufc": 659
+    },
+    "adcc": 31.6,
+    "ufc": 38.9
+   },
+   {
+    "tecnica": "Guillotine",
+    "conteo": {
+     "adcc": 10,
+     "ufc": 299
+    },
+    "adcc": 10.5,
+    "ufc": 17.6
+   },
+   {
+    "tecnica": "Armbar",
+    "conteo": {
+     "adcc": 9,
+     "ufc": 202
+    },
+    "adcc": 9.5,
+    "ufc": 11.9
+   },
+   {
+    "tecnica": "Arm triangle (kata gatame)",
+    "conteo": {
+     "adcc": 3,
+     "ufc": 130
+    },
+    "adcc": 3.2,
+    "ufc": 7.7
+   },
+   {
+    "tecnica": "Triangle choke",
+    "conteo": {
+     "adcc": 4,
+     "ufc": 94
+    },
+    "adcc": 4.2,
+    "ufc": 5.5
+   },
+   {
+    "tecnica": "D'arce choke",
+    "conteo": {
+     "adcc": 3,
+     "ufc": 47
+    },
+    "adcc": 3.2,
+    "ufc": 2.8
+   },
+   {
+    "tecnica": "Kimura",
+    "conteo": {
+     "adcc": 2,
+     "ufc": 46
+    },
+    "adcc": 2.1,
+    "ufc": 2.7
+   },
+   {
+    "tecnica": "Heel hook",
+    "conteo": {
+     "adcc": 9,
+     "ufc": 24
+    },
+    "adcc": 9.5,
+    "ufc": 1.4
+   },
+   {
+    "tecnica": "Kneebar",
+    "conteo": {
+     "adcc": 5,
+     "ufc": 20
+    },
+    "adcc": 5.3,
+    "ufc": 1.2
+   }
+  ],
+  "fuentes": [
+   "fa_ufc",
+   "gc_adcc22",
+   "gc_adcc24"
+  ]
+ }
+}

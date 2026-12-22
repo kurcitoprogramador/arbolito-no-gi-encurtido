@@ -1,0 +1,884 @@
+{
+ "titulo": "Derribos",
+ "resumen": "Todo empieza de pie. Este capítulo es un árbol: eliges una rama, se enciende el camino y ves el movimiento completo. Si el derribo falla y quedas abajo, el árbol sigue con los barridos para volver arriba.",
+ "lectura": "Las cifras son de competidores de élite en los mundiales ADCC. No existen conteos de derribos de cinturones blancos en No-Gi. Sirven para decidir qué entrenar primero, no para predecir cuánto le va a salir a Kurt.",
+ "cifras": [
+  {
+   "valor": "31%",
+   "texto": "de los intentos de derribo se completaron en el No-Gi profesional de 2024: 506 de 1,627. Los de mayor tasa fueron bodylock (51.7%), mat return (48.1%) y duck under (48%), los tres desde el torso o la espalda.",
+   "fuente": "gc_nogi24"
+  },
+  {
+   "valor": "36%",
+   "texto": "de los intentos de barrido se completaron ese mismo año: 423 de 1,160. El barrido más común y de mayor tasa fue el que sale de un intento de finalización; el segundo más común, el single leg desde abajo.",
+   "fuente": "gc_nogi24"
+  },
+  {
+   "valor": "62",
+   "texto": "derribos logrados en las divisiones masculinas de ADCC 2024. Fue la acción que más se repitió: más que las tomas de espalda (43), los sweeps (31) y los pases (26).",
+   "fuente": "bjjh_adcc24"
+  },
+  {
+   "valor": "28 de 62",
+   "texto": "de esos derribos fueron single leg (15) o double leg (13). En 2026 la tendencia siguió: lo que más derriba son los ataques a las piernas.",
+   "fuente": "bjjh_adcc24"
+  },
+  {
+   "valor": "15%",
+   "texto": "fue la probabilidad de que a un intento de derribo le siguiera un intento de sumisión del rival en ADCC 2019. Al entrar, cuida el cuello.",
+   "fuente": "lamas23"
+  },
+  {
+   "valor": "94%",
+   "texto": "de éxito tuvo jalar guardia, lo más usado para ir al suelo en 140 combates de blancos y azules. Los azules intentaron más single legs. No es un estudio No-Gi, y en ADCC jalar guardia puede costar un punto.",
+   "fuente": "williams19"
+  },
+  {
+   "valor": "15 s",
+   "texto": "fue la mediana del primer derribo en 211 combates femeninos. Quien anotó primero ganó el 87.2% de las veces. No es un estudio No-Gi.",
+   "fuente": "ferreira26"
+  },
+  {
+   "valor": "23% a 28%",
+   "texto": "de todas las acciones del Mundial de lucha libre 2023 fueron ataques a las piernas, lo más usado por ganadores y perdedores en 703 combates.",
+   "fuente": "korobeynikov25"
+  }
+ ],
+ "tabla_nota": "Tasa de éxito: derribos logrados entre intentos, Mundial ADCC 2022 y 2024 (conteo de The Grappling Conjecture). La última columna es otro conteo independiente, sólo de derribos logrados en 2024. El papel en el sistema es criterio propio.",
+ "papeles": {
+  "single_leg": [
+   "Rama de piernas",
+   "Es lo que más se intenta y de lo que menos se completa. Si te frena, el árbol sigue con barridas o barridos."
+  ],
+  "double_leg": [
+   "Segunda entrada",
+   "Cuando queda cuadrado frente a ti o su peso viene hacia adelante."
+  ],
+  "mat_return": [
+   "Base del sistema",
+   "Desde la espalda de pie. Es el derribo con mejor tasa de toda la tabla."
+  ],
+  "bodylock": [
+   "Base del sistema",
+   "Con las manos cerradas en su cintura. Casi la mitad termina en el piso."
+  ],
+  "uchi_mata": [
+   "Más adelante",
+   "Buena tasa, pero pide mucha técnica y deja la espalda expuesta si falla."
+  ],
+  "snapdown": [
+   "Abre otra puerta",
+   "Cuando baja la cabeza o echa la cadera atrás. Lleva al front headlock."
+  ],
+  "kouchi_gari": [
+   "Barrida del collar tie",
+   "Al talón por dentro cuando carga el peso adelante."
+  ],
+  "kosoto_gari": [
+   "Barrida al whizzer",
+   "Cuando engancha tu brazo por encima y se recarga en ti."
+  ],
+  "deashi_barai": [
+   "Barrida del collar tie",
+   "Al pie que va a apoyar. Sola rinde poco, pero no te expone y abre la pierna."
+  ],
+  "arm_drag": [
+   "Camino a la espalda",
+   "Cuando estira el brazo. Pocas veces derriba, pero te deja detrás."
+  ],
+  "knee_tap": [
+   "Fuera del árbol",
+   "Buena tasa con pocos intentos. Está en el árbol completo, desde el underhook."
+  ],
+  "ankle_pick": [
+   "Más adelante",
+   "Pide mucho tiempo exacto. Tasa baja."
+  ],
+  "duck_under": [
+   "Rama del underhook",
+   "Te deja en su espalda. Sólo 7 intentos registrados."
+  ]
+ },
+ "bjjh24": {
+  "single_leg": 15,
+  "double_leg": 13,
+  "uchi_mata": 5,
+  "deashi_barai": 5,
+  "bodylock": 4,
+  "knee_tap": 3,
+  "arm_drag": 3,
+  "ankle_pick": 3,
+  "kouchi_gari": 1
+ },
+ "sistema": {
+  "titulo": "El sistema de derribos de Kurt",
+  "idea": "La base es el underhook: tu brazo por debajo de su axila. De ahí cierras las manos en su cintura y lo llevas al piso, o pasas a su espalda. Desde el collar tie salen las barridas de pie, y la pierna y la cabeza son ramas para cuando la base no aparece.",
+  "porque": "Elegí esta base porque los derribos que más terminan salen del control del torso, no del tiro a las piernas.",
+  "cierre": [
+   "En ADCC un derribo que termina fuera de su guardia vale 4 puntos y uno que cae dentro vale 2. Termina pasando.",
+   "La primera mitad del combate no tiene puntos: es el momento de probar el sistema sin miedo.",
+   "Jalar guardia en la mitad con puntos puede costar 1 punto."
+  ],
+  "mapas": {
+   "pie": {
+    "nombre": "De pie",
+    "raiz": "pie",
+    "ancho": 1120,
+    "alto": 720,
+    "nodos": [
+     {
+      "id": "pie",
+      "nodo": "pie_neutral",
+      "corto": "De pie",
+      "tipo": "pie",
+      "x": 600,
+      "y": 34
+     },
+     {
+      "id": "collar",
+      "nodo": "collar_tie",
+      "corto": "Collar tie",
+      "tipo": "agarre",
+      "x": 280,
+      "y": 170
+     },
+     {
+      "id": "under",
+      "nodo": "underhook",
+      "corto": "Underhook",
+      "tipo": "agarre",
+      "x": 600,
+      "y": 170,
+      "base": true
+     },
+     {
+      "id": "dos",
+      "nodo": "dos_en_uno",
+      "corto": "2-on-1",
+      "tipo": "agarre",
+      "x": 920,
+      "y": 170
+     },
+     {
+      "id": "sideb",
+      "nodo": "control_lateral",
+      "corto": "Side control",
+      "tipo": "piso",
+      "x": 80,
+      "y": 330
+     },
+     {
+      "id": "front",
+      "nodo": "front_headlock",
+      "corto": "Front headlock",
+      "tipo": "control",
+      "x": 330,
+      "y": 330
+     },
+     {
+      "id": "single",
+      "nodo": "single_alto",
+      "corto": "High single leg",
+      "tipo": "control",
+      "x": 490,
+      "y": 330
+     },
+     {
+      "id": "body",
+      "nodo": "bodylock",
+      "corto": "Bodylock",
+      "tipo": "control",
+      "x": 700,
+      "y": 330,
+      "base": true
+     },
+     {
+      "id": "espie",
+      "nodo": "espalda_pie",
+      "corto": "Espalda de pie",
+      "tipo": "control",
+      "x": 870,
+      "y": 330,
+      "base": true
+     },
+     {
+      "id": "topg",
+      "nodo": "top_guardia",
+      "corto": "Arriba, en su guardia",
+      "tipo": "piso",
+      "x": 1040,
+      "y": 330
+     },
+     {
+      "id": "tort",
+      "nodo": "tortuga",
+      "corto": "Rival en turtle",
+      "tipo": "piso",
+      "x": 240,
+      "y": 490
+     },
+     {
+      "id": "sprawl",
+      "nodo": "sprawl_rival",
+      "corto": "Te hace sprawl",
+      "tipo": "reaccion",
+      "x": 395,
+      "y": 490
+     },
+     {
+      "id": "whizzer",
+      "nodo": "overhook_rival",
+      "corto": "Te hace whizzer",
+      "tipo": "reaccion",
+      "x": 550,
+      "y": 490
+     },
+     {
+      "id": "media",
+      "nodo": "media_top",
+      "corto": "Arriba, en half guard",
+      "tipo": "piso",
+      "x": 705,
+      "y": 490,
+      "base": true
+     },
+     {
+      "id": "esp",
+      "nodo": "espalda",
+      "corto": "Back control",
+      "tipo": "piso",
+      "x": 860,
+      "y": 490
+     },
+     {
+      "id": "tort2",
+      "nodo": "tortuga",
+      "corto": "Rival en turtle",
+      "tipo": "piso",
+      "x": 1015,
+      "y": 490,
+      "base": true
+     },
+     {
+      "id": "abajo",
+      "nodo": "guardia_abierta",
+      "corto": "Quedas abajo",
+      "tipo": "puente",
+      "x": 395,
+      "y": 650,
+      "puente": {
+       "mapa": "abajo",
+       "nodo": "a_gab",
+       "pasos": [],
+       "texto": "Sigue con los barridos desde abajo"
+      }
+     },
+     {
+      "id": "side",
+      "nodo": "control_lateral",
+      "corto": "Side control",
+      "tipo": "piso",
+      "x": 550,
+      "y": 650
+     }
+    ],
+    "ramas": [
+     {
+      "de": "pie",
+      "a": "collar",
+      "arista": "pie_neutral__collar_tie",
+      "corto": "Mano a la nuca",
+      "t": 0.62,
+      "si": "Está erguido y a tu alcance",
+      "porque": "Con la mano en su nuca decides hacia dónde pisa. De aquí salen las barridas."
+     },
+     {
+      "de": "pie",
+      "a": "under",
+      "arista": "pie_neutral__underhook",
+      "corto": "Pummel",
+      "t": 0.55,
+      "base": true,
+      "si": "Se pega a ti o busca tu nuca",
+      "porque": "El brazo por debajo de su axila te da su cintura y su espalda."
+     },
+     {
+      "de": "pie",
+      "a": "dos",
+      "arista": "pie_neutral__dos_en_uno",
+      "corto": "Dos manos a un brazo",
+      "t": 0.62,
+      "si": "Estira un brazo para empujarte",
+      "porque": "Dos manos contra un brazo: él queda con una sola mano."
+     },
+     {
+      "de": "collar",
+      "a": "under",
+      "arista": "collar_tie__underhook",
+      "corto": "Cambia",
+      "si": "Te quita la mano de la nuca",
+      "porque": "Vuelves a la base sin soltar el contacto."
+     },
+     {
+      "de": "collar",
+      "a": "sideb",
+      "arista": "collar_tie__control_lateral_2",
+      "corto": "Kouchi gari",
+      "t": 0.24,
+      "dx": 70,
+      "barrida": true,
+      "si": "Carga el peso en el pie adelantado",
+      "porque": "Siegas ese talón por dentro y lo empujas hacia atrás con la mano de la nuca."
+     },
+     {
+      "de": "collar",
+      "a": "sideb",
+      "arista": "collar_tie__control_lateral_3",
+      "corto": "Osoto gari",
+      "t": 0.5,
+      "barrida": true,
+      "si": "Se recarga hacia atrás, sobre los talones",
+      "porque": "Das un paso a su lado y siegas su pierna por fuera."
+     },
+     {
+      "de": "collar",
+      "a": "sideb",
+      "arista": "collar_tie__control_lateral",
+      "corto": "De ashi barai",
+      "t": 0.78,
+      "dx": -70,
+      "barrida": true,
+      "si": "Da un paso y el pie aún no apoya",
+      "porque": "Barres el pie en el aire mientras tus manos lo llevan al lado contrario. Es cuestión de momento, no de fuerza."
+     },
+     {
+      "de": "collar",
+      "a": "front",
+      "arista": "collar_tie__front_headlock",
+      "corto": "Snapdown",
+      "t": 0.8,
+      "si": "Baja la cabeza o echa la cadera atrás",
+      "porque": "Con la cadera lejos, la cabeza queda adelante."
+     },
+     {
+      "de": "collar",
+      "a": "single",
+      "arista": "collar_tie__single_alto",
+      "corto": "Jala y atrapa",
+      "t": 0.6,
+      "si": "Pisa hacia adelante cuando jalas",
+      "porque": "Su pie queda cerca del tuyo. Si falla la barrida, la pierna ya está ahí."
+     },
+     {
+      "de": "under",
+      "a": "single",
+      "arista": "underhook__single_alto",
+      "corto": "A la pierna",
+      "t": 0.72,
+      "si": "Echa la cadera atrás para que no cierres",
+      "porque": "Al alejar la cintura te deja la pierna de ese lado."
+     },
+     {
+      "de": "under",
+      "a": "body",
+      "arista": "underhook__bodylock",
+      "corto": "Cierra las manos",
+      "t": 0.6,
+      "base": true,
+      "si": "Está erguido y pegado a ti",
+      "porque": "Llegas directo al remate de pie con mejor tasa."
+     },
+     {
+      "de": "under",
+      "a": "espie",
+      "arista": "underhook__espalda_pie",
+      "corto": "Duck under",
+      "t": 0.36,
+      "si": "Levanta el codo o empuja contra tu underhook",
+      "porque": "Pasas por debajo de su brazo y quedas detrás."
+     },
+     {
+      "de": "dos",
+      "a": "espie",
+      "arista": "dos_en_uno__espalda_pie",
+      "corto": "Arm drag",
+      "t": 0.6,
+      "si": "Jala su brazo para recuperarlo",
+      "porque": "Usas su jalón para pasar detrás sin tocar sus piernas."
+     },
+     {
+      "de": "dos",
+      "a": "topg",
+      "arista": "dos_en_uno__top_guardia",
+      "corto": "Ouchi gari",
+      "t": 0.55,
+      "barrida": true,
+      "si": "Abre las piernas para resistir el jalón",
+      "porque": "Enganchas su pierna por dentro y empujas con el pecho hasta sentarlo."
+     },
+     {
+      "de": "single",
+      "a": "body",
+      "arista": "single_alto__bodylock",
+      "corto": "Sube",
+      "si": "Defiende bien la pierna y no cae",
+      "porque": "Subes de la pierna a la cintura sin soltarlo."
+     },
+     {
+      "de": "front",
+      "a": "tort",
+      "arista": "front_headlock__tortuga",
+      "corto": "Go-behind",
+      "si": "Pone las manos en el piso",
+      "porque": "Giras detrás sin soltar la cabeza."
+     },
+     {
+      "de": "single",
+      "a": "sprawl",
+      "arista": "single_alto__sprawl_rival",
+      "corto": "Te frena",
+      "t": 0.7,
+      "si": "Te baja la cabeza y aleja la cadera",
+      "porque": "Pasa mucho: el single leg es de lo que menos se completa. Ten listo el plan."
+     },
+     {
+      "de": "single",
+      "a": "whizzer",
+      "arista": "single_alto__overhook_rival",
+      "corto": "Te engancha",
+      "t": 0.3,
+      "si": "Engancha tu brazo y carga su cadera en tu hombro",
+      "porque": "Su peso ya está sobre un pie: es el momento de la barrida."
+     },
+     {
+      "de": "body",
+      "a": "media",
+      "arista": "bodylock__media_top",
+      "corto": "Derriba",
+      "base": true,
+      "si": "Tienes las manos cerradas y la cadera pegada",
+      "porque": "Giras, lo sientas y caes arriba."
+     },
+     {
+      "de": "espie",
+      "a": "esp",
+      "arista": "espalda_pie__espalda",
+      "corto": "Salta con hooks",
+      "t": 0.3,
+      "si": "Se queda erguido y quieto",
+      "porque": "Llegas directo a la mejor posición para finalizar."
+     },
+     {
+      "de": "espie",
+      "a": "tort2",
+      "arista": "espalda_pie__tortuga",
+      "corto": "Mat return",
+      "t": 0.66,
+      "base": true,
+      "si": "Se inclina o pelea tus manos",
+      "porque": "El derribo con mejor tasa de toda la tabla."
+     },
+     {
+      "de": "sprawl",
+      "a": "abajo",
+      "arista": "sprawl_rival__guardia_abierta",
+      "corto": "Siéntate a guardia",
+      "si": "Ya no puedes subir la cabeza",
+      "porque": "Mejor elegir tu guardia que quedar aplastado debajo de su pecho."
+     },
+     {
+      "de": "whizzer",
+      "a": "side",
+      "arista": "overhook_rival__control_lateral",
+      "corto": "Kosoto gari",
+      "barrida": true,
+      "si": "Se recarga sobre ti con el pie adelantado",
+      "porque": "Barrida por fuera: siegas el pie que carga su peso mientras lo empujas hacia atrás."
+     }
+    ],
+    "rutas": [
+     {
+      "nombre": "Base: a la cintura",
+      "pasos": [
+       "pie_neutral__underhook",
+       "underhook__bodylock",
+       "bodylock__media_top"
+      ]
+     },
+     {
+      "nombre": "De ashi barai",
+      "pasos": [
+       "pie_neutral__collar_tie",
+       "collar_tie__control_lateral"
+      ]
+     },
+     {
+      "nombre": "Kouchi gari",
+      "pasos": [
+       "pie_neutral__collar_tie",
+       "collar_tie__control_lateral_2"
+      ]
+     },
+     {
+      "nombre": "Kosoto al whizzer",
+      "pasos": [
+       "pie_neutral__collar_tie",
+       "collar_tie__single_alto",
+       "single_alto__overhook_rival",
+       "overhook_rival__control_lateral"
+      ]
+     },
+     {
+      "nombre": "Por la espalda",
+      "pasos": [
+       "pie_neutral__underhook",
+       "underhook__espalda_pie",
+       "espalda_pie__tortuga"
+      ]
+     },
+     {
+      "nombre": "Si te frena",
+      "pasos": [
+       "pie_neutral__collar_tie",
+       "collar_tie__single_alto",
+       "single_alto__sprawl_rival",
+       "sprawl_rival__guardia_abierta"
+      ]
+     }
+    ]
+   },
+   "abajo": {
+    "nombre": "Desde abajo: barridos",
+    "raiz": "a_gab",
+    "ancho": 1100,
+    "alto": 580,
+    "nodos": [
+     {
+      "id": "a_gab",
+      "nodo": "guardia_abierta",
+      "corto": "Guardia abierta",
+      "tipo": "guardia",
+      "x": 550,
+      "y": 34
+     },
+     {
+      "id": "a_gc",
+      "nodo": "guardia_cerrada",
+      "corto": "Closed guard",
+      "tipo": "guardia",
+      "x": 270,
+      "y": 170
+     },
+     {
+      "id": "a_slx",
+      "nodo": "slx",
+      "corto": "Single leg X",
+      "tipo": "guardia",
+      "x": 550,
+      "y": 170
+     },
+     {
+      "id": "a_top",
+      "nodo": "top_guardia",
+      "corto": "Arriba, en su guardia",
+      "tipo": "piso",
+      "x": 340,
+      "y": 350
+     },
+     {
+      "id": "a_enredo",
+      "nodo": "enredo_piernas",
+      "corto": "Ashi garami",
+      "tipo": "control",
+      "x": 550,
+      "y": 350
+     },
+     {
+      "id": "a_wup",
+      "nodo": "single_leg",
+      "corto": "Single leg, de pie",
+      "tipo": "puente",
+      "x": 870,
+      "y": 350,
+      "base": true,
+      "puente": {
+       "mapa": "pie",
+       "nodo": "single",
+       "pasos": [
+        "single_leg__single_alto"
+       ],
+       "texto": "Sigue en el árbol de pie"
+      }
+     },
+     {
+      "id": "a_side",
+      "nodo": "control_lateral",
+      "corto": "Side control",
+      "tipo": "piso",
+      "x": 340,
+      "y": 530
+     },
+     {
+      "id": "a_ankle",
+      "nodo": "fin_pierna",
+      "corto": "Straight ankle lock",
+      "tipo": "final",
+      "x": 550,
+      "y": 530
+     }
+    ],
+    "ramas": [
+     {
+      "de": "a_gab",
+      "a": "a_gc",
+      "arista": "guardia_abierta__guardia_cerrada",
+      "corto": "Cierra la guardia",
+      "t": 0.62,
+      "si": "Se arrodilla cerca de tu cadera",
+      "porque": "Lo detienes y ganas tiempo para armar el barrido."
+     },
+     {
+      "de": "a_gab",
+      "a": "a_slx",
+      "arista": "guardia_abierta__slx",
+      "corto": "Entra a SLX",
+      "si": "Está de pie frente a ti",
+      "porque": "Controlas una pierna y le quitas el equilibrio."
+     },
+     {
+      "de": "a_gab",
+      "a": "a_wup",
+      "arista": "guardia_abierta__single_leg",
+      "corto": "Wrestle-up",
+      "t": 0.6,
+      "base": true,
+      "si": "Te da espacio o se inclina hacia ti",
+      "porque": "Te paras con su pierna en las manos. El single leg desde abajo fue el segundo barrido más común del No-Gi profesional en 2024."
+     },
+     {
+      "de": "a_gc",
+      "a": "a_top",
+      "arista": "guardia_cerrada__top_guardia",
+      "corto": "Hip bump o scissor",
+      "t": 0.45,
+      "si": "Se sienta sobre los talones o apoya una mano",
+      "porque": "Su peso queda atrás o en un solo apoyo: lo volteas hacia ese lado."
+     },
+     {
+      "de": "a_slx",
+      "a": "a_top",
+      "arista": "slx__top_guardia",
+      "corto": "Barre",
+      "t": 0.5,
+      "si": "Carga el peso en la pierna que controlas",
+      "porque": "Estiras tus piernas, cae sentado y subes."
+     },
+     {
+      "de": "a_slx",
+      "a": "a_enredo",
+      "arista": "slx__enredo_piernas",
+      "corto": "A ashi garami",
+      "si": "Cae sentado pero no sueltas su pierna",
+      "porque": "En vez de subir, te quedas con su pie."
+     },
+     {
+      "de": "a_slx",
+      "a": "a_wup",
+      "arista": "slx__single_leg",
+      "corto": "Technical stand-up",
+      "t": 0.5,
+      "base": true,
+      "si": "Saca el pie de tu cadera y retrocede",
+      "porque": "Te paras sin soltar la pierna y sigues de pie."
+     },
+     {
+      "de": "a_top",
+      "a": "a_side",
+      "arista": "top_guardia__control_lateral",
+      "corto": "Knee slice",
+      "si": "Ya estás arriba y te pone las piernas",
+      "porque": "El barrido sólo da puntos si te quedas arriba. Pasa de inmediato."
+     },
+     {
+      "de": "a_enredo",
+      "a": "a_ankle",
+      "arista": "enredo_piernas__fin_pierna_3",
+      "corto": "Finaliza",
+      "si": "Deja el pie entre tus piernas",
+      "porque": "Tu favorita: la recta de pierna."
+     }
+    ],
+    "rutas": [
+     {
+      "nombre": "Wrestle-up y de pie",
+      "pasos": [
+       "guardia_abierta__single_leg"
+      ]
+     },
+     {
+      "nombre": "Barrido desde single leg X",
+      "pasos": [
+       "guardia_abierta__slx",
+       "slx__top_guardia",
+       "top_guardia__control_lateral"
+      ]
+     },
+     {
+      "nombre": "A la recta de pierna",
+      "pasos": [
+       "guardia_abierta__slx",
+       "slx__enredo_piernas",
+       "enredo_piernas__fin_pierna_3"
+      ]
+     },
+     {
+      "nombre": "Desde closed guard",
+      "pasos": [
+       "guardia_abierta__guardia_cerrada",
+       "guardia_cerrada__top_guardia",
+       "top_guardia__control_lateral"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "errores": [
+  [
+   "Cerrar las manos con la cadera lejos",
+   "Sin cadera pegada el bodylock no derriba y él mete los antebrazos."
+  ],
+  [
+   "Pelear el underhook con el codo abierto",
+   "Te lo quita o pasa por debajo. Codo cerrado y hombro contra su pecho."
+  ],
+  [
+   "Tirar a las piernas desde lejos",
+   "Lo ve venir, hace sprawl y quedas debajo de su peso."
+  ],
+  [
+   "Insistir con el mismo remate",
+   "Pasados unos segundos ya se acomodó. Cambia de rama."
+  ],
+  [
+   "Soltar al caer",
+   "El derribo no termina hasta que controlas arriba. Pasa de inmediato."
+  ]
+ ],
+ "juegos": [
+  {
+   "titulo": "Gana el underhook",
+   "inicio": "Los dos de pie, pecho con pecho, un brazo por debajo y otro por encima.",
+   "kurt": "Tener los dos brazos por debajo durante 3 segundos.",
+   "rival": "Lo mismo. Gana el primero que lo logre.",
+   "tiempo": "6 rondas de 45 segundos",
+   "arista": "pie_neutral__underhook"
+  },
+  {
+   "titulo": "Toca la rodilla",
+   "inicio": "Los dos de pie, con agarres libres.",
+   "kurt": "Tocar con la mano la parte de atrás de una rodilla del rival.",
+   "rival": "Lo mismo. Sin tirarse al piso.",
+   "tiempo": "6 rondas de 45 segundos",
+   "arista": "collar_tie__single_alto"
+  },
+  {
+   "titulo": "Veinte segundos con la pierna",
+   "inicio": "Kurt de pie con la pierna del rival capturada y la cabeza por dentro.",
+   "kurt": "Derribar o llegar a la espalda antes de 20 segundos.",
+   "rival": "Liberar la pierna o bajar la cabeza de Kurt.",
+   "tiempo": "8 rondas de 20 segundos por lado",
+   "arista": "single_alto__pierna_arriba"
+  },
+  {
+   "titulo": "Cintura o nada",
+   "inicio": "Kurt con las manos cerradas en la cintura del rival, de pie.",
+   "kurt": "Llevarlo al piso y quedar arriba.",
+   "rival": "Meter un antebrazo y separar la cadera hasta soltar el agarre.",
+   "tiempo": "6 rondas de 30 segundos",
+   "arista": "bodylock__media_top"
+  },
+  {
+   "titulo": "Devuélvelo al piso",
+   "inicio": "Kurt detrás del rival, de pie, con las manos cerradas.",
+   "kurt": "Hacer que toque el piso con la cadera o las rodillas.",
+   "rival": "Separar las manos de Kurt y girar de frente.",
+   "tiempo": "6 rondas de 30 segundos",
+   "arista": "espalda_pie__tortuga"
+  },
+  {
+   "titulo": "Párate desde abajo",
+   "inicio": "Kurt sentado en guardia abierta, el rival de pie frente a él.",
+   "kurt": "Ponerse de pie con una pierna del rival en las manos, o barrer y quedar arriba.",
+   "rival": "Pasar la guardia o alejarse sin que le toquen las piernas durante toda la ronda.",
+   "tiempo": "6 rondas de 1 minuto",
+   "arista": "guardia_abierta__single_leg"
+  },
+  {
+   "titulo": "Sólo barridas",
+   "inicio": "Los dos de pie con collar tie. Nadie puede agarrar piernas con las manos.",
+   "kurt": "Hacer que el rival toque el piso con una mano, una rodilla o la cadera usando sólo barridas.",
+   "rival": "Lo mismo. Gana el primero que lo logre.",
+   "tiempo": "5 rondas de 1 minuto",
+   "arista": "collar_tie__control_lateral"
+  }
+ ],
+ "juegos_nota": "Juegos de diseño propio. Sin golpes contra el piso: en los ADCC Open los slams están prohibidos. Entrénalos con supervisión de tu profesor.",
+ "fuentes": [
+  "gc_adcc22",
+  "gc_adcc24",
+  "bjjh_adcc24",
+  "bjjh_adcc26",
+  "lamas23",
+  "williams19",
+  "ferreira26",
+  "korobeynikov25",
+  "dan_pie",
+  "adcc_reglas",
+  "gc_nogi24"
+ ],
+ "barridas": {
+  "titulo": "Barridas de pie: el momento de cada una",
+  "texto": "Las barridas al pie rinden poco como ataque aislado en ADCC, pero casi no te exponen: si fallan sigues de pie y con tu agarre. Sirven para abrir lo demás, porque cada vez que levanta o retira el pie queda mal parado para defender la pierna o la cintura.",
+  "lista": [
+   [
+    "De ashi barai",
+    "deashi_barai",
+    "Al pie que está por apoyar o que recién se levanta. Planta de tu pie contra su tobillo y manos hacia el lado contrario."
+   ],
+   [
+    "Kouchi gari",
+    "kouchi_gari",
+    "Al talón por dentro, cuando carga el peso en el pie adelantado. La mano de la nuca empuja hacia atrás al mismo tiempo."
+   ],
+   [
+    "Kosoto gari",
+    "kosoto_gari",
+    "Al pie por fuera, cuando te hace whizzer y se recarga en ti."
+   ]
+  ],
+  "extra": "Osoto gari y ouchi gari también están en el árbol, con capturas reales de movimiento, pero las fuentes de ADCC no las cuentan por separado.",
+  "nota": "Las tasas son de ADCC 2022 y 2024. El momento de cada una es criterio propio a partir de cómo se enseñan en judo y lucha. Las animaciones de de ashi barai y kouchi gari son adaptaciones hechas a mano sobre una captura real de osoto gari."
+ },
+ "conexion": {
+  "titulo": "Cómo se conecta todo",
+  "pasos": [
+   [
+    "De pie",
+    "Agarre, entrada y remate. Si derribas, caes arriba y pasas."
+   ],
+   [
+    "Si te frena",
+    "Sprawl o whizzer no terminan la jugada: barrida, subir a la cintura o sentarte a tu guardia."
+   ],
+   [
+    "Desde abajo",
+    "Barres para subir, te paras con un wrestle-up o atacas la pierna."
+   ],
+   [
+    "Otra vez de pie",
+    "El wrestle-up te devuelve al high single leg y el árbol vuelve a empezar."
+   ]
+  ]
+ }
+}

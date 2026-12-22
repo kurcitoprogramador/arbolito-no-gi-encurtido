@@ -1,0 +1,4171 @@
+[
+ {
+  "id": "pie_neutral__collar_tie",
+  "source": "pie_neutral",
+  "target": "collar_tie",
+  "nombre": "Entra al collar tie",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Hace pummel por dentro o quita tu mano de la nuca.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Entra detrás de una finta de nivel. Codo cerrado para no regalar el underhook.",
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "pie_neutral__underhook",
+  "source": "pie_neutral",
+  "target": "underhook",
+  "nombre": "Pummel hasta el underhook",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Responde con overhook o pelea la posición interior.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Gana la posición con el pecho cerca, no con el brazo estirado.",
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "pie_neutral__dos_en_uno",
+  "source": "pie_neutral",
+  "target": "dos_en_uno",
+  "nombre": "Entra al 2-on-1",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Endereza el brazo y jala el codo hacia atrás.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Aparece cuando el rival estira la mano para agarrar tu cabeza.",
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "pie_neutral__single_leg",
+  "source": "pie_neutral",
+  "target": "single_leg",
+  "nombre": "Tira al single leg",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Sprawl, whizzer o empuja tu cabeza hacia afuera.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Entrar a la pierna no es rematar. La tasa medida está en los remates que salen de Single leg.",
+  "visual_ref": "svg:tiro"
+ },
+ {
+  "id": "pie_neutral__double_leg",
+  "source": "pie_neutral",
+  "target": "double_leg",
+  "nombre": "Tira al double leg",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Sprawl y presión en la nuca.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Cambia de nivel antes de avanzar. Es el castigo clásico cuando el rival se queda erguido o amaga con sentarse.",
+  "visual_ref": "svg:tiro"
+ },
+ {
+  "id": "pie_neutral__guardia_abierta",
+  "source": "pie_neutral",
+  "target": "guardia_abierta",
+  "nombre": "Jala guardia (guard pull)",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Pasa rápido por el costado o castiga con double leg o ankle pick.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "En ADCC jalar guardia cuesta un punto negativo en el periodo con puntos y en las finales. En la primera mitad del combate, sin puntos, no se penaliza.",
+  "visual_ref": "svg:guardia"
+ },
+ {
+  "id": "pie_neutral__tiro_rival",
+  "source": "pie_neutral",
+  "target": "tiro_rival",
+  "nombre": "El rival tira primero",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Busca una o dos piernas detrás de una finta.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Rama defensiva. Practícala tanto como tus propios tiros.",
+  "visual_ref": "svg:sprawl"
+ },
+ {
+  "id": "pie_neutral__top_guardia",
+  "source": "pie_neutral",
+  "target": "top_guardia",
+  "nombre": "El rival jala guardia",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Se sienta o salta con agarres listos para barrer.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Frecuente cuando el rival prefiere jugar abajo. En ADCC le cuesta un punto negativo en el periodo con puntos. Si llega sin agarres, entra a sus piernas en ese instante.",
+  "visual_ref": "svg:guardia_rival"
+ },
+ {
+  "id": "collar_tie__front_headlock",
+  "source": "collar_tie",
+  "target": "front_headlock",
+  "nombre": "Snapdown",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "snapdown",
+  "reaccion_oponente": "Levanta la cabeza, retrocede o pone las manos en el piso.",
+  "tasa_exito_adcc": 16.3,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 7,
+   "intentos": 43,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 4,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Empuja primero para que resista. Aun sin puntuar abre el front headlock.",
+  "visual_ref": "svg:snapdown"
+ },
+ {
+  "id": "collar_tie__top_guardia",
+  "source": "collar_tie",
+  "target": "top_guardia",
+  "nombre": "Ankle pick",
+  "tipo": "derribo",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "ankle_pick",
+  "reaccion_oponente": "Saca el pie hacia atrás o hace sprawl con una pierna.",
+  "tasa_exito_adcc": 7.7,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 2,
+   "intentos": 26,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 2,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Carga su peso sobre el pie que vas a tomar antes de recogerlo.",
+  "visual_ref": "svg:single"
+ },
+ {
+  "id": "collar_tie__single_leg",
+  "source": "collar_tie",
+  "target": "single_leg",
+  "nombre": "Del collar tie al single leg",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Baja la cadera y pone whizzer.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Jala la cabeza hacia un lado y entra a la pierna que queda adelantada.",
+  "visual_ref": "svg:tiro"
+ },
+ {
+  "id": "collar_tie__underhook",
+  "source": "collar_tie",
+  "target": "underhook",
+  "nombre": "Cambia a underhook",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Cierra el codo y te devuelve el collar tie.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Úsalo cuando el rival levanta el codo para quitar tu mano.",
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "underhook__bodylock",
+  "source": "underhook",
+  "target": "bodylock",
+  "nombre": "Cierra el bodylock",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Baja la cadera y mete los antebrazos como marco.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Camina hacia el lado del underhook hasta juntar las manos.",
+  "visual_ref": "svg:bodylock"
+ },
+ {
+  "id": "underhook__espalda_pie",
+  "source": "underhook",
+  "target": "espalda_pie",
+  "nombre": "Duck under a la espalda",
+  "tipo": "derribo",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "duck_under",
+  "reaccion_oponente": "Pega el codo a su costado y gira de frente.",
+  "tasa_exito_adcc": 42.9,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 7,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Sin intentos registrados en las finales No-Gi 2024 a 2026"
+  },
+  "notas": "Levanta su codo y pasa la cabeza por debajo. Muy pocos intentos registrados.",
+  "visual_ref": "svg:espalda_pie"
+ },
+ {
+  "id": "underhook__top_guardia",
+  "source": "underhook",
+  "target": "top_guardia",
+  "nombre": "Knee tap",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "knee_tap",
+  "reaccion_oponente": "Da un paso atrás con la pierna atacada.",
+  "tasa_exito_adcc": 31.6,
+  "tasa_exito_ibjjf": 25,
+  "evidencia_adcc": {
+   "exitos": 6,
+   "intentos": 19,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 4,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Empuja con el underhook en diagonal mientras bloqueas la rodilla contraria.",
+  "visual_ref": "svg:single"
+ },
+ {
+  "id": "underhook__control_lateral",
+  "source": "underhook",
+  "target": "control_lateral",
+  "nombre": "Uchi mata",
+  "tipo": "derribo",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "uchi_mata",
+  "reaccion_oponente": "Baja la cadera, salta con el pie libre o cae a tu espalda.",
+  "tasa_exito_adcc": 22.2,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 12,
+   "intentos": 54,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 3,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "En ADCC 2022 se usó sobre todo como contra al single leg. Su rendimiento varió mucho: 8 de 18 en 2022 y 4 de 36 en 2024.",
+  "visual_ref": "svg:proyeccion"
+ },
+ {
+  "id": "underhook__overhook_rival",
+  "source": "underhook",
+  "target": "overhook_rival",
+  "nombre": "El rival responde con overhook",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Engancha tu brazo por encima y saca la cadera.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Es la respuesta estándar al underhook. Tenla prevista antes de empujar.",
+  "visual_ref": "svg:overhook"
+ },
+ {
+  "id": "dos_en_uno__espalda_pie",
+  "source": "dos_en_uno",
+  "target": "espalda_pie",
+  "nombre": "Arm drag a la espalda",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "arm_drag",
+  "reaccion_oponente": "Retira el codo y vuelve a quedar de frente.",
+  "tasa_exito_adcc": 11.1,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 6,
+   "intentos": 54,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 10,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "La fuente lo cuenta como derribo completo, no como toma de ángulo.",
+  "visual_ref": "svg:espalda_pie"
+ },
+ {
+  "id": "dos_en_uno__single_leg",
+  "source": "dos_en_uno",
+  "target": "single_leg",
+  "nombre": "Del 2-on-1 al single leg",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Hace sprawl con la pierna del lado controlado.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "El brazo atrapado no puede bloquear. Entra a la pierna de ese mismo lado.",
+  "visual_ref": "svg:tiro"
+ },
+ {
+  "id": "tiro_rival__front_headlock",
+  "source": "tiro_rival",
+  "target": "front_headlock",
+  "nombre": "Sprawl y front headlock",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Cambia a otra pierna, se levanta o jala guardia.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Cadera al piso y peso en su nuca. Es la defensa base.",
+  "visual_ref": "svg:sprawl"
+ },
+ {
+  "id": "tiro_rival__underhook",
+  "source": "tiro_rival",
+  "target": "underhook",
+  "nombre": "Whizzer y vuelve a pummel",
+  "tipo": "defensa",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Insiste con el single y dobla la esquina.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Usa el whizzer para enderezarte y luego gana el underhook.",
+  "visual_ref": "svg:overhook_tuyo"
+ },
+ {
+  "id": "tiro_rival__fin_cuello",
+  "source": "tiro_rival",
+  "target": "fin_cuello",
+  "nombre": "Guillotine sobre su tiro",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "guillotina",
+  "reaccion_oponente": "Pasa al lado contrario de la cabeza y despega tus manos.",
+  "tasa_exito_adcc": 10.9,
+  "tasa_exito_ibjjf": 6.3,
+  "evidencia_adcc": {
+   "exitos": 10,
+   "intentos": 92,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 16,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Muy intentada y poco finalizada. Si no cierra rápido, úsala para barrer o levantarte.",
+  "visual_ref": "svg:guillotina"
+ },
+ {
+  "id": "front_headlock__tortuga",
+  "source": "front_headlock",
+  "target": "tortuga",
+  "nombre": "Go-behind",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Se sienta a guardia o sigue tu giro.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Jala el codo y corre alrededor. Es el camino con menos riesgo.",
+  "visual_ref": "svg:espalda_suelo"
+ },
+ {
+  "id": "front_headlock__espalda",
+  "source": "front_headlock",
+  "target": "espalda",
+  "nombre": "Go-behind con hooks",
+  "tipo": "transicion",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Pega codos con rodillas y rueda.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Entra el primer gancho antes de soltar el control de la cabeza.",
+  "visual_ref": "svg:espalda_suelo"
+ },
+ {
+  "id": "front_headlock__fin_cuello",
+  "source": "front_headlock",
+  "target": "fin_cuello",
+  "nombre": "Guillotine",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "guillotina",
+  "reaccion_oponente": "Pelea las manos y pasa al lado contrario.",
+  "tasa_exito_adcc": 10.9,
+  "tasa_exito_ibjjf": 6.3,
+  "evidencia_adcc": {
+   "exitos": 10,
+   "intentos": 92,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 16,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Fue la sumisión más intentada en ADCC 2022 y 2024.",
+  "visual_ref": "svg:guillotina"
+ },
+ {
+  "id": "front_headlock__fin_cuello_2",
+  "source": "front_headlock",
+  "target": "fin_cuello",
+  "nombre": "D'arce choke",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "darce",
+  "reaccion_oponente": "Cierra el espacio de la axila y te da la espalda.",
+  "tasa_exito_adcc": 33.3,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 9,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 1,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Tu brazo entra por debajo de su axila y sale junto a su cuello; cierras el figure-four arriba, sobre su nuca. Se termina sin rodar: bajas la cadera y caminas hacia sus piernas. Sólo 9 intentos registrados: la tasa es orientativa.",
+  "visual_ref": "svg:guillotina"
+ },
+ {
+  "id": "front_headlock__fin_cuello_3",
+  "source": "front_headlock",
+  "target": "fin_cuello",
+  "nombre": "Anaconda choke",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "anaconda",
+  "reaccion_oponente": "Abre la base para que no puedas rodar.",
+  "tasa_exito_adcc": 0,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 0,
+   "intentos": 6,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Sin intentos registrados en las finales No-Gi 2024 a 2026"
+  },
+  "notas": "Al revés que el D'arce: tu brazo entra por el lado de su cuello y sale por su axila; cierras el figure-four abajo, junto a su axila. Se termina rodando hacia el lado del brazo atrapado (gator roll) y acercando tu cadera a la suya. Sin finalizaciones en 6 intentos registrados. No prueba que sea ineficaz.",
+  "visual_ref": "svg:guillotina"
+ },
+ {
+  "id": "single_leg__top_guardia",
+  "source": "single_leg",
+  "target": "top_guardia",
+  "nombre": "Termina el single leg",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "single_leg",
+  "reaccion_oponente": "Whizzer, salta con un pie o se sienta a guardia.",
+  "tasa_exito_adcc": 14.9,
+  "tasa_exito_ibjjf": 7.5,
+  "evidencia_adcc": {
+   "exitos": 57,
+   "intentos": 382,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 40,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Es el derribo más intentado de ADCC: 382 de 1,177 intentos, cerca de un tercio. Por eso conviene entrenar el segundo y tercer remate.",
+  "visual_ref": "svg:single"
+ },
+ {
+  "id": "single_leg__control_lateral",
+  "source": "single_leg",
+  "target": "control_lateral",
+  "nombre": "Single leg con barrida al pie",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "single_leg",
+  "reaccion_oponente": "Mueve el pie de apoyo y se apoya en tu cabeza.",
+  "tasa_exito_adcc": 14.9,
+  "tasa_exito_ibjjf": 7.5,
+  "evidencia_adcc": {
+   "exitos": 57,
+   "intentos": 382,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 40,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Barres el pie de apoyo mientras sostienes la pierna. La tasa mostrada es del single leg en general.",
+  "visual_ref": "svg:single"
+ },
+ {
+  "id": "single_leg__espalda_pie",
+  "source": "single_leg",
+  "target": "espalda_pie",
+  "nombre": "Del single leg a la espalda",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Gira de frente con whizzer.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Cuando estira la pierna para escapar, sigue la cadera y cierra la cintura.",
+  "visual_ref": "svg:espalda_pie"
+ },
+ {
+  "id": "single_leg__overhook_rival",
+  "source": "single_leg",
+  "target": "overhook_rival",
+  "nombre": "El rival mete whizzer",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Engancha tu brazo y empuja tu cabeza hacia abajo.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Defensa habitual al single leg de pie.",
+  "visual_ref": "svg:overhook"
+ },
+ {
+  "id": "single_leg__sprawl_rival",
+  "source": "single_leg",
+  "target": "sprawl_rival",
+  "nombre": "El rival hace sprawl",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Tira la cadera atrás y rompe tu agarre.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si tu cabeza baja, el single se convierte en front headlock para el rival.",
+  "visual_ref": "svg:sprawl_rival"
+ },
+ {
+  "id": "double_leg__top_guardia",
+  "source": "double_leg",
+  "target": "top_guardia",
+  "nombre": "Termina el double leg",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "double_leg",
+  "reaccion_oponente": "Sprawl, cruza la cara o cierra guardia al caer.",
+  "tasa_exito_adcc": 24,
+  "tasa_exito_ibjjf": 8.3,
+  "evidencia_adcc": {
+   "exitos": 44,
+   "intentos": 183,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 2,
+   "intentos": 24,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Se intenta la mitad de veces que el single, pero se completa más.",
+  "visual_ref": "svg:double"
+ },
+ {
+  "id": "double_leg__control_lateral",
+  "source": "double_leg",
+  "target": "control_lateral",
+  "nombre": "Double leg, gira la esquina",
+  "tipo": "derribo",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "double_leg",
+  "reaccion_oponente": "Gira con el movimiento y mete una rodilla.",
+  "tasa_exito_adcc": 24,
+  "tasa_exito_ibjjf": 8.3,
+  "evidencia_adcc": {
+   "exitos": 44,
+   "intentos": 183,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 2,
+   "intentos": 24,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Llegas al costado y evitas la guardia. La tasa es del double leg en general.",
+  "visual_ref": "svg:double"
+ },
+ {
+  "id": "double_leg__single_leg",
+  "source": "double_leg",
+  "target": "single_leg",
+  "nombre": "Cambia a single leg",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Libera una pierna y pone whizzer.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si saca una pierna, abraza la otra sin detener los pies.",
+  "visual_ref": "svg:tiro"
+ },
+ {
+  "id": "double_leg__sprawl_rival",
+  "source": "double_leg",
+  "target": "sprawl_rival",
+  "nombre": "El rival hace sprawl",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Tira la cadera atrás y carga tu nuca.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Suele indicar que el tiro salió desde muy lejos o sin preparación.",
+  "visual_ref": "svg:sprawl_rival"
+ },
+ {
+  "id": "bodylock__media_top",
+  "source": "bodylock",
+  "target": "media_top",
+  "nombre": "Derriba con bodylock",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "bodylock",
+  "reaccion_oponente": "Separa la cadera, mete un gancho o atrapa media guardia.",
+  "tasa_exito_adcc": 42.9,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 21,
+   "intentos": 49,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 2,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "De las entradas frontales con muestra útil, la de mayor tasa en ADCC. La fuente agrupa aquí muchas variantes de derribo abrazando el cuerpo.",
+  "visual_ref": "svg:bodylock"
+ },
+ {
+  "id": "bodylock__espalda_pie",
+  "source": "bodylock",
+  "target": "espalda_pie",
+  "nombre": "Del bodylock a la espalda",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Baja el codo y gira hacia ti.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Afloja apenas la presión y camina hacia atrás de su cadera.",
+  "visual_ref": "svg:espalda_pie"
+ },
+ {
+  "id": "espalda_pie__tortuga",
+  "source": "espalda_pie",
+  "target": "tortuga",
+  "nombre": "Mat return",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "mat_return",
+  "reaccion_oponente": "Separa tus manos, gira o se apoya en el piso.",
+  "tasa_exito_adcc": 59.5,
+  "tasa_exito_ibjjf": 14.3,
+  "evidencia_adcc": {
+   "exitos": 25,
+   "intentos": 42,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 7,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Levanta y devuelve al piso. La tasa es alta en parte porque ya partes de una posición ganada.",
+  "visual_ref": "svg:mat_return"
+ },
+ {
+  "id": "espalda_pie__espalda",
+  "source": "espalda_pie",
+  "target": "espalda",
+  "nombre": "Salta a la espalda con hooks",
+  "tipo": "transicion",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Se inclina hacia adelante para sacarte por arriba.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Sólo con agarre de cinturón firme.",
+  "visual_ref": "svg:espalda_pie"
+ },
+ {
+  "id": "overhook_rival__espalda_pie",
+  "source": "overhook_rival",
+  "target": "espalda_pie",
+  "nombre": "Limp leg a la espalda",
+  "tipo": "transicion",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Sigue el giro y vuelve a cargar el whizzer.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Relaja el brazo atrapado, sácalo hacia atrás y toma la cintura.",
+  "visual_ref": "svg:espalda_pie"
+ },
+ {
+  "id": "overhook_rival__bodylock",
+  "source": "overhook_rival",
+  "target": "bodylock",
+  "nombre": "Baja la cadera y cierra el bodylock",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Mete la cadera para una proyección.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "El overhook deja su cintura libre. Junta las manos por debajo.",
+  "visual_ref": "svg:bodylock"
+ },
+ {
+  "id": "overhook_rival__control_lateral",
+  "source": "overhook_rival",
+  "target": "control_lateral",
+  "nombre": "Kosoto gari",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "kosoto_gari",
+  "reaccion_oponente": "Retira el pie enganchado y se recarga hacia adelante.",
+  "tasa_exito_adcc": 16.7,
+  "tasa_exito_ibjjf": 12.5,
+  "evidencia_adcc": {
+   "exitos": 7,
+   "intentos": 42,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 8,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "El whizzer lo inclina hacia un lado: engancha el pie de ese lado.",
+  "visual_ref": "svg:proyeccion"
+ },
+ {
+  "id": "sprawl_rival__single_leg",
+  "source": "sprawl_rival",
+  "target": "single_leg",
+  "nombre": "Vuelve a atacar la pierna",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Vuelve a tirar la cadera atrás.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Levanta la cabeza, da un paso con la rodilla de afuera y reconecta.",
+  "visual_ref": "svg:tiro"
+ },
+ {
+  "id": "sprawl_rival__pie_neutral",
+  "source": "sprawl_rival",
+  "target": "pie_neutral",
+  "nombre": "Limpia sus manos y párate",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Te sigue con snapdown.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Controla su mano antes de sacar la cabeza.",
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "sprawl_rival__guardia_abierta",
+  "source": "sprawl_rival",
+  "target": "guardia_abierta",
+  "nombre": "Siéntate a guardia",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Corre a tu espalda o pasa por el lado.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Mejor sentarse a tiempo que quedarse en front headlock.",
+  "visual_ref": "svg:guardia"
+ },
+ {
+  "id": "tortuga__espalda",
+  "source": "tortuga",
+  "target": "espalda",
+  "nombre": "Toma la espalda (back take)",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Rueda, se sienta o se levanta.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "En ADCC 2019 la toma de espalda tuvo la mayor probabilidad de llevar directo a la sumisión: 0,45.",
+  "visual_ref": "svg:espalda_suelo"
+ },
+ {
+  "id": "tortuga__front_headlock",
+  "source": "tortuga",
+  "target": "front_headlock",
+  "nombre": "Gira al front headlock",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Levanta la cabeza y busca una pierna.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Útil cuando protege la cintura y deja expuesto el cuello.",
+  "visual_ref": "svg:sprawl"
+ },
+ {
+  "id": "tortuga__pie_neutral",
+  "source": "tortuga",
+  "target": "pie_neutral",
+  "nombre": "El rival se para",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Construye la base y separa tus manos.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si sientes que sube, cambia a espalda de pie y mat return.",
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "top_guardia__control_lateral",
+  "source": "top_guardia",
+  "target": "control_lateral",
+  "nombre": "Pasa con knee slice",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "knee_slice",
+  "reaccion_oponente": "Mete el escudo de rodilla o gana underhook.",
+  "tasa_exito_adcc": 13.8,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 9,
+   "intentos": 65,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Todavía no transcrito de la fuente"
+  },
+  "notas": "Segundo pase más intentado en ADCC 2024.",
+  "visual_ref": "svg:pase"
+ },
+ {
+  "id": "top_guardia__control_lateral_2",
+  "source": "top_guardia",
+  "target": "control_lateral",
+  "nombre": "Pasa con toreando",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "toreando",
+  "reaccion_oponente": "Recupera el ángulo con la cadera.",
+  "tasa_exito_adcc": 2.4,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 1,
+   "intentos": 41,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Todavía no transcrito de la fuente"
+  },
+  "notas": "Rindió poco en ADCC 2024 como pase directo: 1 de 41. Sirve para mover la cadera y encadenar.",
+  "visual_ref": "svg:pase"
+ },
+ {
+  "id": "top_guardia__media_top",
+  "source": "top_guardia",
+  "target": "media_top",
+  "nombre": "El rival recupera half guard",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Atrapa una pierna y busca underhook.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "No es un mal resultado: desde ahí se completaron más pases en ADCC 2024.",
+  "visual_ref": "svg:pase"
+ },
+ {
+  "id": "top_guardia__enredo_piernas",
+  "source": "top_guardia",
+  "target": "enredo_piernas",
+  "nombre": "Siéntate atrás al ashi garami",
+  "tipo": "transicion",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Mueve la rodilla fuera de tu control y sube.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Entregas la posición de arriba. Úsalo si dominas la defensa de piernas.",
+  "visual_ref": "svg:ashi"
+ },
+ {
+  "id": "top_guardia__pie_neutral",
+  "source": "top_guardia",
+  "target": "pie_neutral",
+  "nombre": "El rival se para",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Hace technical stand-up.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Sigue la pierna de apoyo mientras se levanta.",
+  "visual_ref": "svg:agarre"
+ },
+ {
+  "id": "media_top__control_lateral",
+  "source": "media_top",
+  "target": "control_lateral",
+  "nombre": "Pasa la half guard",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "half_guard_pass",
+  "reaccion_oponente": "Gana underhook y sube a tus piernas.",
+  "tasa_exito_adcc": 15.6,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 15,
+   "intentos": 96,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Todavía no transcrito de la fuente"
+  },
+  "notas": "El pase más completado de ADCC 2024: 15.",
+  "visual_ref": "svg:pase"
+ },
+ {
+  "id": "media_top__montada",
+  "source": "media_top",
+  "target": "montada",
+  "nombre": "De three-quarter mount a mount",
+  "tipo": "transicion",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "tres_cuartos",
+  "reaccion_oponente": "Mantiene el candado en tu tobillo.",
+  "tasa_exito_adcc": 37.5,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 8,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Todavía no transcrito de la fuente"
+  },
+  "notas": "Sólo 8 intentos registrados: la tasa es orientativa.",
+  "visual_ref": "svg:montada"
+ },
+ {
+  "id": "media_top__fin_cuello",
+  "source": "media_top",
+  "target": "fin_cuello",
+  "nombre": "D'arce desde half guard",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "darce",
+  "reaccion_oponente": "Esconde el brazo y te da la espalda.",
+  "tasa_exito_adcc": 33.3,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 9,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 1,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Aparece cuando estira el brazo por el underhook: tu brazo entra por debajo de esa axila y sale junto al cuello. Es D'arce y no anaconda porque entras por la axila.",
+  "visual_ref": "svg:guillotina"
+ },
+ {
+  "id": "control_lateral__montada",
+  "source": "control_lateral",
+  "target": "montada",
+  "nombre": "Pasa a mount",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Levanta la rodilla para bloquear.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Desliza la rodilla sobre su abdomen sin despegar el pecho.",
+  "visual_ref": "svg:montada"
+ },
+ {
+  "id": "control_lateral__espalda",
+  "source": "control_lateral",
+  "target": "espalda",
+  "nombre": "Sigue su giro a la espalda",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Se voltea para llegar a turtle.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Sigue el giro con agarre de cinturón.",
+  "visual_ref": "svg:espalda_suelo"
+ },
+ {
+  "id": "control_lateral__fin_brazo",
+  "source": "control_lateral",
+  "target": "fin_brazo",
+  "nombre": "Kimura",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "kimura",
+  "reaccion_oponente": "Esconde la mano en su cadera o cinturón.",
+  "tasa_exito_adcc": 18.2,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 2,
+   "intentos": 11,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 2,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "También sirve de agarre para llegar a la espalda.",
+  "visual_ref": "svg:kimura"
+ },
+ {
+  "id": "control_lateral__fin_cuello",
+  "source": "control_lateral",
+  "target": "fin_cuello",
+  "nombre": "D'arce cuando gira hacia ti",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "darce",
+  "reaccion_oponente": "Gira hacia ti buscando underhook para ponerse de rodillas.",
+  "tasa_exito_adcc": 33.3,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 9,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 1,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Aparece sola cuando el rival mete underhook y se pone de lado: tu brazo entra bajo su axila y sale por el cuello. Si llega a turtle, sigue el mismo agarre desde front headlock.",
+  "visual_ref": "svg:control"
+ },
+ {
+  "id": "control_lateral__fin_cuello_2",
+  "source": "control_lateral",
+  "target": "fin_cuello",
+  "nombre": "Arm triangle desde side control",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "arm_triangle",
+  "reaccion_oponente": "Pega el codo al cuerpo para que su brazo no cruce.",
+  "tasa_exito_adcc": 20,
+  "tasa_exito_ibjjf": 14.3,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 15,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 7,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Empuja su brazo cruzado sobre su cara, baja la cabeza al piso y camina hacia su cabeza. Si no sale, pasa a mount con el mismo agarre.",
+  "visual_ref": "svg:control"
+ },
+ {
+  "id": "control_lateral__fin_brazo_2",
+  "source": "control_lateral",
+  "target": "fin_brazo",
+  "nombre": "Americana",
+  "tipo": "sumision",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Estira el brazo o lo esconde bajo tu cuerpo.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "La primera llave de brazo para un blanco: muñeca al piso con el codo a 90 grados, arrastra su mano hacia su cadera y sube el codo. Si estira el brazo, cambia a armbar; si lo dobla al otro lado, kimura.",
+  "visual_ref": "svg:kimura"
+ },
+ {
+  "id": "control_lateral__tortuga",
+  "source": "control_lateral",
+  "target": "tortuga",
+  "nombre": "El rival gira a turtle",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Se pone de rodillas para pararse o tirar a tus piernas.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Es la puerta al front headlock: desde ahí salen anaconda, D'arce y guillotine. No lo sueltes, sigue su cadera.",
+  "visual_ref": "svg:control"
+ },
+ {
+  "id": "control_lateral__top_guardia",
+  "source": "control_lateral",
+  "target": "top_guardia",
+  "nombre": "El rival recupera guardia",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Hace shrimp y mete la rodilla entre los dos.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Pasa cuando dejas espacio en su cadera. Bloquea la cadera con tu mano o rodilla antes de atacar.",
+  "visual_ref": "svg:pase"
+ },
+ {
+  "id": "montada__fin_brazo",
+  "source": "montada",
+  "target": "fin_brazo",
+  "nombre": "Armbar desde mount",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "armbar",
+  "reaccion_oponente": "Junta las manos y gira hacia ti.",
+  "tasa_exito_adcc": 23.7,
+  "tasa_exito_ibjjf": 50,
+  "evidencia_adcc": {
+   "exitos": 9,
+   "intentos": 38,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 6,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Aísla el brazo antes de girar la cadera. En ADCC 2022 y 2024 el armbar cerró 9 de 38 intentos.",
+  "visual_ref": "svg:armbar"
+ },
+ {
+  "id": "montada__fin_cuello",
+  "source": "montada",
+  "target": "fin_cuello",
+  "nombre": "Arm triangle",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "arm_triangle",
+  "reaccion_oponente": "Lleva la mano a la oreja para abrir espacio.",
+  "tasa_exito_adcc": 20,
+  "tasa_exito_ibjjf": 14.3,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 15,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 7,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Empuja su brazo cruzado y baja la cabeza al piso.",
+  "visual_ref": "svg:montada"
+ },
+ {
+  "id": "montada__espalda",
+  "source": "montada",
+  "target": "espalda",
+  "nombre": "El rival te da la espalda",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Se voltea boca abajo para escapar.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Deja espacio para que gire y mete los ganchos.",
+  "visual_ref": "svg:espalda_suelo"
+ },
+ {
+  "id": "montada__media_top",
+  "source": "montada",
+  "target": "media_top",
+  "nombre": "El rival escapa a half guard",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Elbow escape: atrapa una de tus piernas.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Es la salida más común de mount. Sube las rodillas a sus axilas para quitarle el espacio.",
+  "visual_ref": "svg:montada"
+ },
+ {
+  "id": "espalda__fin_cuello",
+  "source": "espalda",
+  "target": "fin_cuello",
+  "nombre": "Rear naked choke (RNC)",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "rnc",
+  "reaccion_oponente": "Pelea manos y baja el mentón.",
+  "tasa_exito_adcc": 36.1,
+  "tasa_exito_ibjjf": 46.2,
+  "evidencia_adcc": {
+   "exitos": 30,
+   "intentos": 83,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 6,
+   "intentos": 13,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "La sumisión con más finalizaciones en ADCC 2022 y 2024, y la de mejor tasa entre las más intentadas.",
+  "visual_ref": "svg:rnc"
+ },
+ {
+  "id": "espalda__fin_brazo",
+  "source": "espalda",
+  "target": "fin_brazo",
+  "nombre": "Armbar desde la espalda",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "armbar",
+  "reaccion_oponente": "Junta las manos y gira hacia arriba.",
+  "tasa_exito_adcc": 23.7,
+  "tasa_exito_ibjjf": 50,
+  "evidencia_adcc": {
+   "exitos": 9,
+   "intentos": 38,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 6,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Buen plan B cuando defiende el cuello con las dos manos.",
+  "visual_ref": "svg:armbar"
+ },
+ {
+  "id": "guardia_abierta__single_leg",
+  "source": "guardia_abierta",
+  "target": "single_leg",
+  "nombre": "Wrestle-up al single leg",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "wrestle_up",
+  "reaccion_oponente": "Retrocede, hace sprawl o te empuja la cabeza.",
+  "tasa_exito_adcc": 21.2,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 21,
+   "intentos": 99,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Todavía no transcrito de la fuente"
+  },
+  "notas": "El sweep más frecuente de ADCC 2022 y 2024.",
+  "visual_ref": "svg:levantarse"
+ },
+ {
+  "id": "guardia_abierta__top_guardia",
+  "source": "guardia_abierta",
+  "target": "top_guardia",
+  "nombre": "Barre con X-guard",
+  "tipo": "transicion",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "x_guard",
+  "reaccion_oponente": "Baja la base y despega tus ganchos.",
+  "tasa_exito_adcc": 30,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 10,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Todavía no transcrito de la fuente"
+  },
+  "notas": "Muestra pequeña. Al terminar, sube con la pierna controlada.",
+  "visual_ref": "svg:barrido"
+ },
+ {
+  "id": "guardia_abierta__espalda",
+  "source": "guardia_abierta",
+  "target": "espalda",
+  "nombre": "Berimbolo a la espalda",
+  "tipo": "transicion",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "berimbolo",
+  "reaccion_oponente": "Se sienta o corre alrededor de tu cadera.",
+  "tasa_exito_adcc": 16.7,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 1,
+   "intentos": 6,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Todavía no transcrito de la fuente"
+  },
+  "notas": "La fuente lo cuenta como barrido, no como toma de espalda.",
+  "visual_ref": "svg:rnc"
+ },
+ {
+  "id": "guardia_abierta__enredo_piernas",
+  "source": "guardia_abierta",
+  "target": "enredo_piernas",
+  "nombre": "Entra al ashi garami",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Retira la rodilla y presiona hacia adelante.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si el rival está de rodillas o sentado. Controla su rodilla antes de buscar el pie.",
+  "visual_ref": "svg:ashi"
+ },
+ {
+  "id": "guardia_cerrada__fin_cuello",
+  "source": "guardia_cerrada",
+  "target": "fin_cuello",
+  "nombre": "Triangle choke",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "triangulo",
+  "reaccion_oponente": "Endereza la postura y esconde el brazo.",
+  "tasa_exito_adcc": 14.8,
+  "tasa_exito_ibjjf": 33.3,
+  "evidencia_adcc": {
+   "exitos": 4,
+   "intentos": 27,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 3,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Rompe su postura antes de subir las piernas. En ADCC 2022 y 2024 el triangle choke cerró 4 de 27 intentos.",
+  "visual_ref": "svg:triangulo"
+ },
+ {
+  "id": "guardia_cerrada__fin_brazo",
+  "source": "guardia_cerrada",
+  "target": "fin_brazo",
+  "nombre": "Armbar desde la guardia",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "armbar",
+  "reaccion_oponente": "Apila tu cadera y jala el codo.",
+  "tasa_exito_adcc": 23.7,
+  "tasa_exito_ibjjf": 50,
+  "evidencia_adcc": {
+   "exitos": 9,
+   "intentos": 38,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 6,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Sube la cadera en ángulo antes de pasar la pierna.",
+  "visual_ref": "svg:triangulo"
+ },
+ {
+  "id": "guardia_cerrada__fin_brazo_2",
+  "source": "guardia_cerrada",
+  "target": "fin_brazo",
+  "nombre": "Kimura desde la guardia",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "kimura",
+  "reaccion_oponente": "Junta las manos y se endereza.",
+  "tasa_exito_adcc": 18.2,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 2,
+   "intentos": 11,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 2,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Combínala con el sweep de cadera.",
+  "visual_ref": "svg:triangulo"
+ },
+ {
+  "id": "guardia_cerrada__top_guardia",
+  "source": "guardia_cerrada",
+  "target": "top_guardia",
+  "nombre": "Barre con hip bump o scissor sweep",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Abre la base y pone la mano en el piso.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si pone la mano, ataca kimura del mismo lado.",
+  "visual_ref": "svg:barrido"
+ },
+ {
+  "id": "guardia_cerrada__fin_cuello_2",
+  "source": "guardia_cerrada",
+  "target": "fin_cuello",
+  "nombre": "Guillotine desde closed guard",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "guillotina",
+  "reaccion_oponente": "Sube la postura y empuja tu cadera.",
+  "tasa_exito_adcc": 10.9,
+  "tasa_exito_ibjjf": 6.3,
+  "evidencia_adcc": {
+   "exitos": 10,
+   "intentos": 92,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 16,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Sale cuando defiende el hip bump poniendo la mano en el piso con la cabeza baja. Cierra la guardia y arquea.",
+  "visual_ref": "svg:barrido"
+ },
+ {
+  "id": "guardia_cerrada__guardia_abierta",
+  "source": "guardia_cerrada",
+  "target": "guardia_abierta",
+  "nombre": "El rival abre tu guardia",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Se para o clava la rodilla en tu coxis.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "No te quedes colgado: pon los pies en su cadera y pasa a open guard o single leg X.",
+  "visual_ref": "svg:barrido"
+ },
+ {
+  "id": "enredo_piernas__fin_pierna",
+  "source": "enredo_piernas",
+  "target": "fin_pierna",
+  "nombre": "Inside heel hook",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "heel_hook_int",
+  "reaccion_oponente": "Gira en la dirección de la torsión y libera la rodilla.",
+  "tasa_exito_adcc": 10,
+  "tasa_exito_ibjjf": 33.3,
+  "evidencia_adcc": {
+   "exitos": 4,
+   "intentos": 40,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 8,
+   "intentos": 24,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Riesgo alto de lesión: aplícalo lento y suelta al primer toque.",
+  "visual_ref": "svg:pierna",
+  "blanco": false,
+  "blanco_nota": "En los ADCC Open es legal para adultos desde principiante y está prohibido a masters de 30 años o más en principiante e intermedio. Queda fuera del filtro porque es la llave con más riesgo de rodilla y tu base es el straight ankle lock."
+ },
+ {
+  "id": "enredo_piernas__fin_pierna_2",
+  "source": "enredo_piernas",
+  "target": "fin_pierna",
+  "nombre": "Outside heel hook",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "heel_hook_ext",
+  "reaccion_oponente": "Esconde el talón y rota hacia afuera.",
+  "tasa_exito_adcc": 10.9,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 5,
+   "intentos": 46,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 18,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Riesgo alto de lesión: aplícalo lento y suelta al primer toque.",
+  "visual_ref": "svg:pierna",
+  "blanco": false,
+  "blanco_nota": "En los ADCC Open es legal para adultos desde principiante y está prohibido a masters de 30 años o más en principiante e intermedio. Queda fuera del filtro porque es la llave con más riesgo de rodilla y tu base es el straight ankle lock."
+ },
+ {
+  "id": "enredo_piernas__fin_pierna_3",
+  "source": "enredo_piernas",
+  "target": "fin_pierna",
+  "nombre": "Straight ankle lock",
+  "tipo": "sumision",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "ankle_lock",
+  "reaccion_oponente": "Mete el pie como si calzara una bota y sube.",
+  "tasa_exito_adcc": 6,
+  "tasa_exito_ibjjf": 3.4,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 50,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 2,
+   "intentos": 59,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Tu técnica principal. Antebrazo bajo, cerca del talón. Codo atrás y cadera adelante. Entre cinturones negros se intenta mucho y se cierra poco: ahí sirve sobre todo para forzar reacciones.",
+  "visual_ref": "svg:ankle_lock",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "La palanca la hacen la cadera y la espalda. Si la haces sólo con los brazos, se te acaba el agarre."
+  }
+ },
+ {
+  "id": "enredo_piernas__fin_pierna_4",
+  "source": "enredo_piernas",
+  "target": "fin_pierna",
+  "nombre": "Kneebar",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "kneebar",
+  "reaccion_oponente": "Triangula sus piernas y gira la rodilla.",
+  "tasa_exito_adcc": 35.7,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 5,
+   "intentos": 14,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 2,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "En ADCC 2024 cerró 4 de 8. Aparece cuando estira la pierna para defender el talón.",
+  "visual_ref": "svg:pierna",
+  "blanco": false,
+  "blanco_nota": "En los ADCC Open es legal para adultos y masters desde principiante. Queda fuera del filtro porque tu base es el straight ankle lock: primero la posición y la llave recta."
+ },
+ {
+  "id": "enredo_piernas__fin_pierna_5",
+  "source": "enredo_piernas",
+  "target": "fin_pierna",
+  "nombre": "Toe hold",
+  "tipo": "sumision",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "toe_hold",
+  "reaccion_oponente": "Endereza la pierna y patea.",
+  "tasa_exito_adcc": 5.3,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 1,
+   "intentos": 19,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 14,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Suele servir para obligar una reacción y cambiar de agarre.",
+  "visual_ref": "svg:pierna",
+  "blanco": false,
+  "blanco_nota": "En los ADCC Open es legal para adultos y masters desde principiante. Queda fuera del filtro porque tu base es el straight ankle lock: primero la posición y la llave recta."
+ },
+ {
+  "id": "enredo_piernas__top_guardia",
+  "source": "enredo_piernas",
+  "target": "top_guardia",
+  "nombre": "Sube arriba desde 50/50",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "50_50",
+  "reaccion_oponente": "Se levanta al mismo tiempo que tú.",
+  "tasa_exito_adcc": 27.3,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": 3,
+   "intentos": 11,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "Todavía no transcrito de la fuente"
+  },
+  "notas": "Si no cierras la llave, asegura la posición de arriba.",
+  "visual_ref": "svg:barrido"
+ },
+ {
+  "id": "pie_neutral__single_alto",
+  "source": "pie_neutral",
+  "target": "single_alto",
+  "nombre": "Paso por fuera y atrapa la pierna",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Retira el pie adelantado o empuja tu cabeza hacia abajo.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Primero controla su cabeza o su codo. Da el paso por fuera de su pie adelantado y recoge la pierna sin poner la rodilla en el piso.",
+  "visual_ref": "svg:single_alto",
+  "desgaste": {
+   "tu": 3,
+   "rival": 2,
+   "motivo": "Entras de pie y desde cerca. Cansa menos que un tiro largo, pero exige un cambio de nivel rápido."
+  }
+ },
+ {
+  "id": "collar_tie__single_alto",
+  "source": "collar_tie",
+  "target": "single_alto",
+  "nombre": "Jala su paso y atrapa la pierna",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Resiste el jalón y endereza la espalda, o baja la mano a tu nuca.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Con la mano en su nuca y la otra en el codo, empuja y luego jala. Cuando su pie avanza hacia el tuyo, la pierna queda a tu alcance.",
+  "visual_ref": "svg:single_alto",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "Él da el paso por ti. El trabajo es de agarre y de pies, no de piernas."
+  }
+ },
+ {
+  "id": "dos_en_uno__single_alto",
+  "source": "dos_en_uno",
+  "target": "single_alto",
+  "nombre": "Del 2-on-1 al high single",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Gira para mirarte de frente y recuperar el brazo.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "El 2 a 1 le quita el brazo que defiende ese lado. Carga su hombro, espera el paso y cambia una mano a la pierna.",
+  "visual_ref": "svg:single_alto",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "El control de dos manos sobre un brazo es barato para ti y molesto para él."
+  }
+ },
+ {
+  "id": "underhook__single_alto",
+  "source": "underhook",
+  "target": "single_alto",
+  "nombre": "Del underhook al high single",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Baja la cadera o engancha tu brazo con overhook.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Levanta su costado con el underhook. Cuando su peso pase al pie contrario, recoge la pierna cercana y sube la cabeza.",
+  "visual_ref": "svg:single_alto",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "Ya estás pecho con pecho, así que no hay tiro."
+  }
+ },
+ {
+  "id": "single_leg__single_alto",
+  "source": "single_leg",
+  "target": "single_alto",
+  "nombre": "Párate y sube la cabeza",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Aprovecha el momento para hacer sprawl o cargar peso en tu nuca.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si quedaste bajo o de rodillas, endereza la espalda, pon la cabeza por dentro y ponte de pie antes de intentar rematar.",
+  "visual_ref": "svg:levantarse",
+  "desgaste": {
+   "tu": 4,
+   "rival": 2,
+   "motivo": "Levantarte con su peso encima es la parte más cara. Por eso conviene entrar ya de pie."
+  }
+ },
+ {
+  "id": "single_alto__pierna_arriba",
+  "source": "single_alto",
+  "target": "pierna_arriba",
+  "nombre": "Sube su pierna",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Empuja tu cabeza o baja la pierna con fuerza.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Con las dos manos en la pierna y la cabeza arriba, lleva su rodilla a tu pecho y asegura el pie contra tu costado o entre tus piernas.",
+  "visual_ref": "svg:pierna_arriba",
+  "desgaste": {
+   "tu": 2,
+   "rival": 4,
+   "motivo": "Tu postura sostiene la pierna. Él salta en un pie para no caer."
+  }
+ },
+ {
+  "id": "single_alto__top_guardia",
+  "source": "single_alto",
+  "target": "top_guardia",
+  "nombre": "Dump: gira y siéntalo",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "single_leg",
+  "reaccion_oponente": "Salta girando para seguirte o se sienta a guardia.",
+  "tasa_exito_adcc": 14.9,
+  "tasa_exito_ibjjf": 7.5,
+  "evidencia_adcc": {
+   "exitos": 57,
+   "intentos": 382,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 40,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Da un paso atrás en arco y baja el hombro hacia el muslo. La fuerza viene del giro, no de jalar con los brazos.",
+  "visual_ref": "svg:single",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "Usas el giro del cuerpo. Si sólo jalas con los brazos, el gasto sube mucho."
+  }
+ },
+ {
+  "id": "single_alto__control_lateral",
+  "source": "single_alto",
+  "target": "control_lateral",
+  "nombre": "Barre el pie de apoyo",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "single_leg",
+  "reaccion_oponente": "Abre la base o engancha con whizzer para no caer.",
+  "tasa_exito_adcc": 14.9,
+  "tasa_exito_ibjjf": 7.5,
+  "evidencia_adcc": {
+   "exitos": 57,
+   "intentos": 382,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 40,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Empuja con la cabeza hasta que salte. Barre el pie de apoyo justo cuando aterriza o quita peso.",
+  "visual_ref": "svg:single_alto_barrido",
+  "desgaste": {
+   "tu": 2,
+   "rival": 4,
+   "motivo": "Es cuestión de tiempo, no de fuerza. Él ya gastaba energía saltando."
+  }
+ },
+ {
+  "id": "single_alto__bodylock",
+  "source": "single_alto",
+  "target": "bodylock",
+  "nombre": "Cambia a la cintura",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Mete underhooks o echa la cadera atrás.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si defiende bien la pierna, suéltala con una mano y sube a la cintura sin separar el pecho. El fallo se vuelve otra entrada.",
+  "visual_ref": "svg:cintura",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "Evitas pelear por una pierna que ya está perdida."
+  }
+ },
+ {
+  "id": "single_alto__underhook",
+  "source": "single_alto",
+  "target": "underhook",
+  "nombre": "Suelta y quédate con el underhook",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Cierra el codo o responde con overhook.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Sube el brazo interior desde la pierna hasta su axila. Desde ahí tienes knee pick, duck under o bodylock.",
+  "visual_ref": "svg:cintura",
+  "desgaste": {
+   "tu": 1,
+   "rival": 2,
+   "motivo": "Es la salida más barata: sigues de pie y con ventaja de agarre."
+  }
+ },
+ {
+  "id": "single_alto__double_leg",
+  "source": "single_alto",
+  "target": "double_leg",
+  "nombre": "Cambia a double leg",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Hace sprawl o te frena con los antebrazos.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Cuando carga todo en el pie de apoyo y se cuadra frente a ti, lleva una mano a la otra pierna y empuja en diagonal.",
+  "visual_ref": "svg:double",
+  "desgaste": {
+   "tu": 4,
+   "rival": 3,
+   "motivo": "Vuelves a bajar de nivel y a empujar. Úsalo sólo si el camino está libre."
+  }
+ },
+ {
+  "id": "single_alto__front_headlock",
+  "source": "single_alto",
+  "target": "front_headlock",
+  "nombre": "Cadera muy atrás: snapdown",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "snapdown",
+  "reaccion_oponente": "Endereza la espalda o te sigue para agarrar tus piernas.",
+  "tasa_exito_adcc": 16.3,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 7,
+   "intentos": 43,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 4,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Si echa la cadera muy atrás para salvar la pierna, su cabeza queda adelante. Suelta la pierna y jálalo hacia abajo.",
+  "visual_ref": "svg:snapdown",
+  "desgaste": {
+   "tu": 2,
+   "rival": 4,
+   "motivo": "Usas su propia reacción. Él sostiene tu peso en el cuello."
+  }
+ },
+ {
+  "id": "single_alto__overhook_rival",
+  "source": "single_alto",
+  "target": "overhook_rival",
+  "nombre": "Whizzer contra tu high single",
+  "tipo": "defensa",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Engancha tu brazo y carga el peso de la cadera sobre tu hombro.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "El rival pasa su brazo por encima del tuyo y mete la cadera. Mantén la cabeza arriba y no dejes que te doble hacia adelante.",
+  "visual_ref": "svg:overhook",
+  "desgaste": {
+   "tu": 3,
+   "rival": 2,
+   "motivo": "Su cadera pesa sobre tu hombro. Sostener la posición sin avanzar te cansa a ti."
+  }
+ },
+ {
+  "id": "single_alto__sprawl_rival",
+  "source": "single_alto",
+  "target": "sprawl_rival",
+  "nombre": "El rival te baja la cabeza y hace sprawl",
+  "tipo": "defensa",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Empuja tu cabeza hacia abajo y lleva la cadera lejos.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si tu cabeza baja, tu espalda se redondea y él puede llevar las piernas atrás. Es la señal de soltar o recuperar postura.",
+  "visual_ref": "svg:sprawl_rival",
+  "desgaste": {
+   "tu": 5,
+   "rival": 2,
+   "motivo": "Es el peor caso: cargas su peso en la nuca y los hombros."
+  }
+ },
+ {
+  "id": "single_alto__pierna_libre",
+  "source": "single_alto",
+  "target": "pierna_libre",
+  "nombre": "El rival saca la pierna",
+  "tipo": "defensa",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Gira la rodilla hacia afuera y tira del pie hacia atrás.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Relaja la pierna y gira la cadera para deslizarla. Al hacerlo te da un costado o la espalda.",
+  "visual_ref": "svg:pierna_libre",
+  "desgaste": {
+   "tu": 2,
+   "rival": 2,
+   "motivo": "Los dos gastan poco. Gana quien reacciona primero."
+  }
+ },
+ {
+  "id": "single_alto__top_guardia_2",
+  "source": "single_alto",
+  "target": "top_guardia",
+  "nombre": "El rival se sienta a guardia",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Se sienta y busca enredar tus piernas.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Se sienta para no regalar el derribo. Conserva la pierna y avanza de inmediato a pasar.",
+  "visual_ref": "svg:guardia_rival",
+  "desgaste": {
+   "tu": 1,
+   "rival": 1,
+   "motivo": "Bajo para ambos. Cuida tus pies: en No-Gi puede entrar a tus piernas."
+  }
+ },
+ {
+  "id": "pierna_arriba__control_lateral",
+  "source": "pierna_arriba",
+  "target": "control_lateral",
+  "nombre": "De ashi harai con su pierna arriba",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "single_leg",
+  "reaccion_oponente": "Salta alejándose o busca tu cabeza para una guillotine.",
+  "tasa_exito_adcc": 14.9,
+  "tasa_exito_ibjjf": 7.5,
+  "evidencia_adcc": {
+   "exitos": 57,
+   "intentos": 382,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 40,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Camina en círculo para que salte y barre el pie de apoyo con la planta de tu pie. Conserva la pierna al caer.",
+  "visual_ref": "svg:single_alto_barrido",
+  "desgaste": {
+   "tu": 2,
+   "rival": 5,
+   "motivo": "Él salta en un pie y tú sólo caminas."
+  }
+ },
+ {
+  "id": "pierna_arriba__tortuga",
+  "source": "pierna_arriba",
+  "target": "tortuga",
+  "nombre": "Palanca al muslo: manos al piso",
+  "tipo": "derribo",
+  "dificultad": 3,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "single_leg",
+  "reaccion_oponente": "Apoya las manos y trata de alejarse gateando.",
+  "tasa_exito_adcc": 14.9,
+  "tasa_exito_ibjjf": 7.5,
+  "evidencia_adcc": {
+   "exitos": 57,
+   "intentos": 382,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 3,
+   "intentos": 40,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Mete el hombro detrás de su muslo, usa la mano en la otra rodilla como palanca y gira hacia su espalda hasta que apoye las manos.",
+  "visual_ref": "svg:muslo",
+  "desgaste": {
+   "tu": 3,
+   "rival": 4,
+   "motivo": "Hace falta un giro completo, pero no levantas su peso."
+  }
+ },
+ {
+  "id": "pierna_arriba__overhook_rival",
+  "source": "pierna_arriba",
+  "target": "overhook_rival",
+  "nombre": "Whizzer con su pierna arriba",
+  "tipo": "defensa",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Mete el whizzer y patea la pierna hacia el piso.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Engancha tu brazo para bajar la pierna. Avanza con la cabeza o cambia a la cintura.",
+  "visual_ref": "svg:overhook",
+  "desgaste": {
+   "tu": 3,
+   "rival": 4,
+   "motivo": "Él pelea en un pie, así que también paga."
+  }
+ },
+ {
+  "id": "pierna_libre__espalda_pie",
+  "source": "pierna_libre",
+  "target": "espalda_pie",
+  "nombre": "Sigue su cadera a la espalda",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Intenta girar para volver a mirarte de frente.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Cuando gira, pega el pecho a su cadera y da un paso detrás. Cierra las manos en la cintura.",
+  "visual_ref": "svg:espalda_pie",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "Sigues su giro en lugar de frenarlo."
+  }
+ },
+ {
+  "id": "pierna_libre__bodylock",
+  "source": "pierna_libre",
+  "target": "bodylock",
+  "nombre": "Cierra la cintura",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Pone los antebrazos en tu cadera.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si sólo libera media pierna, sube los brazos y cierra el bodylock antes de que se cuadre.",
+  "visual_ref": "svg:cintura",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "La distancia ya está cerrada."
+  }
+ },
+ {
+  "id": "pierna_libre__collar_tie",
+  "source": "pierna_libre",
+  "target": "collar_tie",
+  "nombre": "Vuelve al control de cabeza",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Aprovecha para disparar a tus piernas.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si perdiste todo, pon una mano en su nuca y un codo por dentro. No te quedes agachado persiguiendo el pie.",
+  "visual_ref": "svg:agarre",
+  "desgaste": {
+   "tu": 1,
+   "rival": 1,
+   "motivo": "Reinicias en lugar de gastar en una posición perdida."
+  }
+ },
+ {
+  "id": "guardia_abierta__slx",
+  "source": "guardia_abierta",
+  "target": "slx",
+  "nombre": "Entra a single leg X",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Retrocede, baja la rodilla o empuja tu pie fuera de su cadera.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Desde sentado: agarra su tobillo, levanta la cadera y lleva tu pie de afuera a su cadera.",
+  "visual_ref": "svg:slx",
+  "desgaste": {
+   "tu": 2,
+   "rival": 2,
+   "motivo": "Es un cambio de posición corto. Tus piernas hacen el trabajo."
+  }
+ },
+ {
+  "id": "guardia_abierta__guardia_cerrada",
+  "source": "guardia_abierta",
+  "target": "guardia_cerrada",
+  "nombre": "Cierra la guardia",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Se para o mete un codo para abrirla.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Cuando el rival se arrodilla cerca, cruza los tobillos detrás de su espalda y rompe su postura. Es la guardia más segura para un blanco.",
+  "visual_ref": "svg:barrido"
+ },
+ {
+  "id": "slx__top_guardia",
+  "source": "slx",
+  "target": "top_guardia",
+  "nombre": "Barre desde single leg X",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Se sienta sobre tu pierna o agarra tu cabeza para no caer.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Estira las piernas y empuja su cadera hacia atrás y hacia el lado de la pierna atrapada. Sube con su tobillo en la mano.",
+  "visual_ref": "svg:slx_barrido",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "Tus piernas mueven su peso. Tus brazos sólo sostienen el tobillo."
+  }
+ },
+ {
+  "id": "slx__enredo_piernas",
+  "source": "slx",
+  "target": "enredo_piernas",
+  "nombre": "Desequilibra y pasa a ashi garami",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Apoya las manos y trata de volver a ponerse de pie.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Empuja con el pie de la cadera hasta que se siente. Sin cambiar las piernas, ya estás en ashi garami.",
+  "visual_ref": "svg:slx_barrido",
+  "desgaste": {
+   "tu": 2,
+   "rival": 3,
+   "motivo": "Él pelea por su equilibrio mientras tú sólo empujas."
+  }
+ },
+ {
+  "id": "slx__single_leg",
+  "source": "slx",
+  "target": "single_leg",
+  "nombre": "Technical stand-up al single leg",
+  "tipo": "transicion",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Hace sprawl o empuja tu cabeza.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si aleja la cadera, conserva el tobillo y levántate con la pierna. Conecta con tu juego de pie.",
+  "visual_ref": "svg:levantarse",
+  "desgaste": {
+   "tu": 3,
+   "rival": 2,
+   "motivo": "Levantarte con su pierna cuesta más que barrer desde abajo."
+  }
+ },
+ {
+  "id": "slx__guardia_abierta",
+  "source": "slx",
+  "target": "guardia_abierta",
+  "nombre": "El rival retrocede y sale",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Empuja tu pie fuera de su cadera y retrocede.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si pierdes el pie de la cadera, no persigas la pierna estirado. Siéntate y vuelve a entrar.",
+  "visual_ref": "svg:guardia"
+ },
+ {
+  "id": "enredo_piernas__bota",
+  "source": "enredo_piernas",
+  "target": "bota",
+  "nombre": "El rival patea para sacar el pie",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Flexiona el pie y empuja hacia ti para sentarse.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Es la defensa más común. Mientras tenga el pie flexionado y empuje hacia ti, estirar más no funciona.",
+  "visual_ref": "svg:bota"
+ },
+ {
+  "id": "enredo_piernas__slx",
+  "source": "enredo_piernas",
+  "target": "slx",
+  "nombre": "El rival se para",
+  "tipo": "defensa",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Se pone de pie para sacar la pierna.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "No cambies nada: de pie es single leg X. Ahí tiene menos base y puedes barrer.",
+  "visual_ref": "svg:slx"
+ },
+ {
+  "id": "enredo_piernas__guardia_abierta",
+  "source": "enredo_piernas",
+  "target": "guardia_abierta",
+  "nombre": "El rival libera la línea de la rodilla",
+  "tipo": "defensa",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "rival",
+  "tecnica": null,
+  "reaccion_oponente": "Pisa tu pierna de afuera y saca la rodilla por encima de tus rodillas.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Sin su rodilla controlada no hay llave. Suelta el pie y recupera tu guardia.",
+  "visual_ref": "svg:guardia"
+ },
+ {
+  "id": "bota__fin_pierna",
+  "source": "bota",
+  "target": "fin_pierna",
+  "nombre": "Sube el agarre y termina boca abajo",
+  "tipo": "sumision",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Rueda contigo o saca la rodilla.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Camina el codo hacia atrás hasta que sus dedos queden en tu axila. Gira boca abajo hacia afuera, lejos de su otra pierna, y extiende la cadera. No gires hacia su otra pierna: tuerce la rodilla.",
+  "visual_ref": "svg:ankle_lock",
+  "desgaste": {
+   "tu": 3,
+   "rival": 3,
+   "motivo": "Girar y extender usa todo el cuerpo. Vale la pena sólo si el agarre ya está alto."
+  }
+ },
+ {
+  "id": "bota__top_guardia",
+  "source": "bota",
+  "target": "top_guardia",
+  "nombre": "Sube arriba",
+  "tipo": "transicion",
+  "dificultad": 1,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Retira la pierna y recompone la guardia.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Si empuja hacia ti, su peso ya viene. Suelta el tobillo, apoya una mano y sube arriba con su pierna.",
+  "visual_ref": "svg:slx_barrido",
+  "desgaste": {
+   "tu": 2,
+   "rival": 2,
+   "motivo": "Usas su empuje en vez de pelear contra él."
+  }
+ },
+ {
+  "id": "collar_tie__control_lateral",
+  "source": "collar_tie",
+  "target": "control_lateral",
+  "nombre": "De ashi barai",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "deashi_barai",
+  "reaccion_oponente": "Levanta el pie antes de que llegues o lo apoya firme y recupera la base.",
+  "tasa_exito_adcc": 7.4,
+  "tasa_exito_ibjjf": 0,
+  "evidencia_adcc": {
+   "exitos": 6,
+   "intentos": 81,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 0,
+   "intentos": 2,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Barres el pie justo cuando va a apoyarlo o recién lo levanta, con la planta de tu pie pegada a su tobillo. Tus manos lo jalan hacia el lado contrario al que va el pie.",
+  "visual_ref": "svg:proyeccion"
+ },
+ {
+  "id": "collar_tie__control_lateral_2",
+  "source": "collar_tie",
+  "target": "control_lateral",
+  "nombre": "Kouchi gari",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": "kouchi_gari",
+  "reaccion_oponente": "Retira el pie hacia atrás o salta y vuelve a apoyarlo.",
+  "tasa_exito_adcc": 10.4,
+  "tasa_exito_ibjjf": 50,
+  "evidencia_adcc": {
+   "exitos": 8,
+   "intentos": 77,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_adcc22",
+    "gc_adcc24"
+   ],
+   "alcance": "ADCC Mundial 2022 y 2024, todas las divisiones"
+  },
+  "evidencia_ibjjf": {
+   "exitos": 1,
+   "intentos": 2,
+   "nivel": "confirmado",
+   "fuentes": [
+    "gc_ng24",
+    "gc_ng25",
+    "gc_ng26"
+   ],
+   "alcance": "IBJJF No-Gi Worlds 2024 a 2026, sólo finales de cinturón negro"
+  },
+  "notas": "Siegas su talón por dentro cuando carga el peso en ese pie, y con la mano en la nuca lo empujas hacia atrás al mismo tiempo. Sin el empuje, salta y se recupera.",
+  "visual_ref": "svg:proyeccion"
+ },
+ {
+  "id": "collar_tie__control_lateral_3",
+  "source": "collar_tie",
+  "target": "control_lateral",
+  "nombre": "Osoto gari",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Echa el pie atacado atrás o te contraataca con la misma siega.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Lo sacas de balance hacia su talón, das un paso al lado de su pie y siegas su pierna por fuera. Sin conteo propio en las fuentes de ADCC.",
+  "visual_ref": "svg:proyeccion"
+ },
+ {
+  "id": "dos_en_uno__top_guardia",
+  "source": "dos_en_uno",
+  "target": "top_guardia",
+  "nombre": "Ouchi gari (inside trip)",
+  "tipo": "derribo",
+  "dificultad": 2,
+  "modalidad": "nogi",
+  "actor": "tu",
+  "tecnica": null,
+  "reaccion_oponente": "Saca la pierna enganchada hacia atrás y se endereza.",
+  "tasa_exito_adcc": null,
+  "tasa_exito_ibjjf": null,
+  "evidencia_adcc": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "evidencia_ibjjf": {
+   "exitos": null,
+   "intentos": null,
+   "nivel": "sin_dato",
+   "fuentes": [],
+   "alcance": "No hay dato público por técnica"
+  },
+  "notas": "Con su brazo controlado, enganchas su pierna por dentro y empujas con el pecho hasta sentarlo. Caes dentro de su guardia. Sin conteo propio en las fuentes de ADCC.",
+  "visual_ref": "svg:proyeccion"
+ }
+]

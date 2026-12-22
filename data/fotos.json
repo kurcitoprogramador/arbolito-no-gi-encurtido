@@ -1,0 +1,203 @@
+{
+  "fotos": {
+    "ankle_lock": {
+      "archivo": "ankle_lock.jpg",
+      "pie": "Straight ankle lock en una demostración de combatives militar: el pie del rival queda atrapado bajo la axila y las piernas controlan su pierna.",
+      "autor": "autor no indicado",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Leglock_straight_ankle_lock.jpg"
+    },
+    "heel_hook": {
+      "archivo": "heel_hook.jpg",
+      "pie": "Wikimedia Commons cataloga esta foto de un entrenamiento de marines como heel hook. Sirve para reconocerlo, no para empezar por él.",
+      "autor": "Cpl. Joel A. Chaverri",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:040901-M-2789C-004heel_hook.jpg"
+    },
+    "kneebar": {
+      "archivo": "kneebar.jpg",
+      "pie": "Kneebar en un seminario de Neil Melanson (2012): la pierna del rival queda estirada contra la cadera.",
+      "autor": "MartialArtsNomad.com",
+      "licencia": "CC BY 2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Kneebar_1-Neil_Melanson_Seminar_March_2012.jpg"
+    },
+    "x_guard": {
+      "archivo": "x_guard.jpg",
+      "pie": "X-guard en un entrenamiento: desde abajo, las piernas controlan una pierna del rival que está de pie. La single leg X parte de la misma idea.",
+      "autor": "Matthew Walsh",
+      "licencia": "CC BY-SA 2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:XGuard.jpg"
+    },
+    "rnc": {
+      "archivo": "rnc.jpg",
+      "pie": "Rear naked choke en un torneo de submission grappling (Canadá, 2010).",
+      "autor": "MartialArtsNomad.com",
+      "licencia": "CC BY 2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Submission_Grappling_-_rear_naked_choke.jpg"
+    },
+    "back_mount": {
+      "archivo": "back_mount.jpg",
+      "pie": "Control de espalda sobre un rival en cuatro apoyos, torneo de submission grappling (Canadá, 2010).",
+      "autor": "MartialArtsNomad.com",
+      "licencia": "CC BY 2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Back_mount_-_Submission_grappling_at_2010_Western_Canadian_Martial_Arts_Championships.jpg"
+    },
+    "turtle": {
+      "archivo": "turtle.jpg",
+      "pie": "Rival en turtle con el atacante encima controlando la cabeza, torneo No-Gi entre marines (2011).",
+      "autor": "Lance Cpl. Lisa M. Tourtelot",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:USMC-110124-M-2306T-160.jpg"
+    },
+    "guillotine": {
+      "archivo": "guillotine.jpg",
+      "pie": "Guillotine choke en un torneo de pankration entre marines.",
+      "autor": "Cpl. Nicole A. LaVine",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:USMC-04165.jpg"
+    },
+    "arm_triangle": {
+      "archivo": "arm_triangle.jpg",
+      "pie": "Arm triangle choke en un día de entrenamiento con Neil Melanson.",
+      "autor": "MartialArtsNomad.com",
+      "licencia": "CC BY 2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Neil_Melanson_Training_Day-Arm_triangle_choke.jpg"
+    },
+    "triangle": {
+      "archivo": "triangle.jpg",
+      "pie": "Triangle choke desde la guardia en una competencia No-Gi.",
+      "autor": "Zoran.jerkovic",
+      "licencia": "CC BY-SA 4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Triangle_choke.jpeg"
+    },
+    "armbar": {
+      "archivo": "armbar.jpg",
+      "pie": "Armbar en un torneo de submission wrestling en una base militar.",
+      "autor": "Lance Corporal C. Warren Peace",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Submission_wrestling.jpg"
+    },
+    "kimura": {
+      "archivo": "kimura.jpg",
+      "pie": "Kimura en un seminario de Neil Melanson.",
+      "autor": "MartialArtsNomad.com",
+      "licencia": "CC BY 2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Neil_Melanson_Kimura_armlock_02.jpg"
+    },
+    "mount": {
+      "archivo": "mount.jpg",
+      "pie": "Mount: el de arriba sentado sobre el torso del rival, torneo de pankration entre marines.",
+      "autor": "Cpl. Nicole A. LaVine",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:USMC-04218.jpg"
+    },
+    "side_control": {
+      "archivo": "side_control.jpg",
+      "pie": "Control desde arriba, cruzado sobre el torso del rival, en un torneo No-Gi militar (2011).",
+      "autor": "Lance Cpl. Andrew D. Thorburn",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:USMC-110122-M-9595T-457.jpg"
+    },
+    "closed_guard": {
+      "archivo": "closed_guard.jpg",
+      "pie": "Closed guard: el de abajo cierra las piernas alrededor de la cintura del rival (torneo militar, 2011).",
+      "autor": "Lance Cpl. Andrew D. Thorburn",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:USMC-110122-M-9595T-148.jpg"
+    },
+    "open_guard": {
+      "archivo": "open_guard.jpg",
+      "pie": "Open guard: uno sentado y el otro de pie buscando pasar, torneo No-Gi militar (2011).",
+      "autor": "Lance Cpl. Andrew D. Thorburn",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:USMC-110122-M-9595T-512.jpg"
+    },
+    "guard_pass": {
+      "archivo": "guard_pass.jpg",
+      "pie": "Intento de guard pass en un entrenamiento de combatives del ejército de EE. UU.",
+      "autor": "The U.S. Army",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Wolfhounds_go_head_to_head.jpg"
+    },
+    "single_leg": {
+      "archivo": "single_leg.jpg",
+      "pie": "Ataque a una pierna (single leg) en un campeonato de lucha libre de las fuerzas armadas de EE. UU.",
+      "autor": "Jamie Cameron",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:FreestyleWrestling3.jpg"
+    },
+    "neutral": {
+      "archivo": "neutral.jpg",
+      "pie": "Posición neutral de pie con pelea de manos, lucha entre marines.",
+      "autor": "Randy Stuperd",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:010622-sanford-cooper.jpg"
+    },
+    "front_headlock": {
+      "archivo": "front_headlock.jpg",
+      "pie": "Front headlock con underhook en lucha universitaria (Cliff Keen Las Vegas Invitational).",
+      "autor": "Chris Hunkeler",
+      "licencia": "CC BY-SA 4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Front_headlock_with_underhook_in_wrestling.jpg"
+    },
+    "sprawl": {
+      "archivo": "sprawl.jpg",
+      "pie": "Sprawl: las caderas caen hacia atrás para frenar el tiro a las piernas (práctica entre marines).",
+      "autor": "Cpl. Thomas A. Bricker",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:USMC_grappling_sprawl.jpg"
+    },
+    "rear_bodylock": {
+      "archivo": "rear_bodylock.jpg",
+      "pie": "Control de la espalda de pie con agarre a la cintura, lucha militar.",
+      "autor": "Cpl. Sarah M. Maynard",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Clinching_getting_the_back.jpg"
+    },
+    "shot": {
+      "archivo": "shot.jpg",
+      "pie": "Tiro a las piernas en un torneo de combatives del ejército de EE. UU. (2010).",
+      "autor": "Spc. Erika Montano",
+      "licencia": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:2010_U.S._Army_Reserve_Best_Warrior_Competition_DVIDS305246.jpg"
+    }
+  },
+  "mapa": {
+    "svg:ankle_lock": "ankle_lock",
+    "nodo:fin_pierna": "ankle_lock",
+    "enredo_piernas__fin_pierna": "heel_hook",
+    "enredo_piernas__fin_pierna_2": "heel_hook",
+    "enredo_piernas__fin_pierna_4": "kneebar",
+    "nodo:slx": "x_guard",
+    "guardia_abierta__slx": "x_guard",
+    "guardia_abierta__top_guardia": "x_guard",
+    "espalda__fin_cuello": "rnc",
+    "nodo:fin_cuello": "rnc",
+    "nodo:espalda": "back_mount",
+    "tortuga__espalda": "back_mount",
+    "front_headlock__espalda": "back_mount",
+    "nodo:tortuga": "turtle",
+    "front_headlock__fin_cuello": "guillotine",
+    "tiro_rival__fin_cuello": "guillotine",
+    "montada__fin_cuello": "arm_triangle",
+    "guardia_cerrada__fin_cuello": "triangle",
+    "montada__fin_brazo": "armbar",
+    "nodo:fin_brazo": "armbar",
+    "control_lateral__fin_brazo": "kimura",
+    "nodo:montada": "mount",
+    "nodo:control_lateral": "side_control",
+    "nodo:guardia_cerrada": "closed_guard",
+    "nodo:guardia_abierta": "open_guard",
+    "nodo:top_guardia": "guard_pass",
+    "top_guardia__control_lateral": "guard_pass",
+    "top_guardia__control_lateral_2": "guard_pass",
+    "nodo:single_leg": "single_leg",
+    "pie_neutral__single_leg": "single_leg",
+    "nodo:pie_neutral": "neutral",
+    "nodo:front_headlock": "front_headlock",
+    "nodo:tiro_rival": "sprawl",
+    "nodo:sprawl_rival": "sprawl",
+    "nodo:espalda_pie": "rear_bodylock",
+    "nodo:double_leg": "shot"
+  }
+}

@@ -1,0 +1,3785 @@
+{
+  "nota": "Videos elegidos por título, canal y duración en búsquedas de YouTube del 21 de diciembre de 2026. El 22 de diciembre leí los subtítulos de todos para confirmar que tratan la técnica y cambié cuatro que no correspondían. Necesitan internet.",
+  "videos": {
+    "ankle_lock": [
+      {
+        "id": "ekbCh2-WJGM",
+        "t": "Secretos para ROMPER PIERNAS y DERRIBAR al mundo entero [Seminario Gratis]",
+        "by": "Spanish Jiujitsu",
+        "len": "39:02",
+        "s": 1020,
+        "cap": "Capítulo de la llave recta, minuto 17:00",
+        "es": true,
+        "hasta": 1775
+      },
+      {
+        "id": "0jr31Y7Ttds",
+        "t": "Very Efficient BJJ Straight Foot Lock (Straight Ankle Lock) No Gi by Masakazu Imanari",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "2:25"
+      },
+      {
+        "id": "x6mkAn6N5zk",
+        "t": "The Key Detail for an Unstoppable Achilles Lock | Gordon Ryan",
+        "by": "Gordon Ryan",
+        "len": "3:36"
+      },
+      {
+        "id": "OODhY1jlH3Q",
+        "t": "Straight Ankle Lock Finish by Brian Glick",
+        "by": "BJJ Fanatics",
+        "len": "1:56"
+      }
+    ],
+    "ashi": [
+      {
+        "id": "pYnp2_gJIoM",
+        "t": "Ashi Garami 101: Basic Mechanics and Drills for Leglocks (No Gi Jiu-Jitsu)",
+        "by": "Brian Glick",
+        "len": "5:31"
+      },
+      {
+        "id": "1xAFbNGMoa8",
+        "t": "Leg Locks for Dummies - Part 1",
+        "by": "Less Impressed More Involved BJJ",
+        "len": "9:02"
+      }
+    ],
+    "single_leg_x": [
+      {
+        "id": "s56p7sV6qE4",
+        "t": "This is how to play Single Leg X",
+        "by": "Absolute MMA St Kilda - Melbourne",
+        "len": "10:09"
+      },
+      {
+        "id": "y0C8vIeCrc0",
+        "t": "2 Single Leg X Entry and Sweep by Marcelo Garcia",
+        "by": "BJJ Fanatics",
+        "len": "2:59"
+      }
+    ],
+    "ankle_def": [
+      {
+        "id": "dLSbC8rJfAE",
+        "t": "LEGLOCK escapes | Counter the FOOTLOCK position",
+        "by": "Energia Martial Arts",
+        "len": "12:18"
+      }
+    ],
+    "single_leg": [
+      {
+        "id": "bXhGj3ssCTk",
+        "t": "Standing Single Leg Basics for No Gi BJJ",
+        "by": "Brian Glick",
+        "len": "8:28"
+      },
+      {
+        "id": "4HBVdF5AXc0",
+        "t": "The Best Single Leg Takedown For Brazilian Jiu Jitsu by Andre Galvao",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "10:50"
+      }
+    ],
+    "double_leg": [
+      {
+        "id": "7igJLHdcg1I",
+        "t": "No Gi Double leg takedown (Lachlan Giles)",
+        "by": "Absolute MMA St Kilda - Melbourne",
+        "len": "5:46"
+      }
+    ],
+    "mat_return": [
+      {
+        "id": "cVD1I43t0g4",
+        "t": "Mat Returns from Rear Bodylock (Dinu Bucalet)",
+        "by": "Dinu Bucalet BJJ",
+        "len": "4:07"
+      },
+      {
+        "id": "cGLbynQGQJo",
+        "t": "4 Simple Ways to Take Someone Down from the Rear Body Lock in BJJ & Wrestling",
+        "by": "Brandon Reed BJJ",
+        "len": "2:09"
+      }
+    ],
+    "bodylock": [
+      {
+        "id": "coa9MpcPFew",
+        "t": "3 Simple Takedowns from Rear Body Lock | Nicky Rod B-Team Technique",
+        "by": "The B-Team",
+        "len": "5:12"
+      },
+      {
+        "id": "Us3OqvjOgw4",
+        "t": "THE KING OF ALL TAKEDOWNS: THE BODY LOCK TAKEDOWN FOR ALL GRAPPLING SYSTEMS.",
+        "by": "Kata Jiu Jitsu",
+        "len": "15:01"
+      }
+    ],
+    "uchi_mata": [
+      {
+        "id": "DJ6Rs3Snjj4",
+        "t": "No Gi Judo uchimata",
+        "by": "Shintaro Higashi",
+        "len": "4:57"
+      }
+    ],
+    "kosoto_gari": [
+      {
+        "id": "snemIZSL4C0",
+        "t": "Kosoto Gari sin Gi",
+        "by": "BeyondGrappling",
+        "len": "2:12"
+      }
+    ],
+    "snapdown": [
+      {
+        "id": "EBfXDdRlXzk",
+        "t": "Front Headlock Fundamentals: Snap Down Entries & Control",
+        "by": "TRITAC Martial Arts",
+        "len": "3:16"
+      },
+      {
+        "id": "O0Wz6fbOV1I",
+        "t": "Basic snap-down to front-headlock",
+        "by": "Wrestling Reimagined",
+        "len": "0:32"
+      }
+    ],
+    "arm_drag": [
+      {
+        "id": "e_c7G5T_ZR8",
+        "t": "BJJ Techniques: Arm Drag to Back Take by Gordon Ryan",
+        "by": "BJJ Fanatics",
+        "len": "5:18"
+      }
+    ],
+    "kouchi_gari": [
+      {
+        "id": "_SQK1ckyNCQ",
+        "t": "No Gi Footsweep: Kouchi Gari Hand-Assisted Takedown (NO Gi BJJ)",
+        "by": "Brian Glick",
+        "len": "5:58"
+      },
+      {
+        "id": "GYiKtPS1iRI",
+        "t": "Kouchi Gari (No-Gi Judo)",
+        "by": "Earthbound Judo",
+        "len": "1:14"
+      }
+    ],
+    "ankle_pick": [
+      {
+        "id": "KzEoF49h-Ic",
+        "t": "Ankle Pick Takedown for No Gi BJJ",
+        "by": "Chewjitsu",
+        "len": "3:15"
+      }
+    ],
+    "deashi_barai": [
+      {
+        "id": "Z3j4q0UWvFc",
+        "t": "How to Hit a No Gi Foot sweep: De-Ashi Barai (BJJ/Judo/Jiu-Jitsu)",
+        "by": "Brian Glick",
+        "len": "4:51"
+      }
+    ],
+    "knee_tap": [
+      {
+        "id": "dg0zT8L5nGg",
+        "t": "Underhook + Knee Pick = EASY Takedown!!",
+        "by": "TeachMeGrappling Coach Brian",
+        "len": "3:48"
+      }
+    ],
+    "duck_under": [
+      {
+        "id": "AISUsFmPUMA",
+        "t": "THE FIRST SHOT EVERYONE SHOULD LEARN. THE DUCK UNDER!",
+        "by": "Kata Jiu Jitsu",
+        "len": "11:21"
+      },
+      {
+        "id": "bWn-zuvqYE4",
+        "t": "B Team - Duck Unders with Nicky Ryan",
+        "by": "The B-Team",
+        "len": "11:55",
+        "s": 69,
+        "hasta": 245
+      }
+    ],
+    "rnc": [
+      {
+        "id": "l8-JI7NND3E",
+        "t": "How To Perform The Perfect Rear Naked Choke by John Danaher",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "22:22"
+      },
+      {
+        "id": "aXgzv2Wy9OM",
+        "t": "Rear Naked Choke: Common Choke, Uncommon Details (No-Gi)",
+        "by": "Hayabusa",
+        "len": "12:20"
+      }
+    ],
+    "guillotina": [
+      {
+        "id": "XCiRr7TW2bk",
+        "t": "The High Elbow Guillotine by John Danaher",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "12:29"
+      },
+      {
+        "id": "l4FWC_kYKas",
+        "t": "High Elbow Guillotine from the Front Headlock",
+        "by": "Rich Castro",
+        "len": "4:08"
+      }
+    ],
+    "armbar": [
+      {
+        "id": "iUap4TaYVQc",
+        "t": "How To Do the Armbar From Mount in Jiu Jitsu | Jiu Jitsu Tutorial",
+        "by": "Matt Arroyo Jiu Jitsu",
+        "len": "13:18"
+      },
+      {
+        "id": "GshEzcqlUbY",
+        "t": "How To Do The Perfect Armbar by John Danaher",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "16:04"
+      }
+    ],
+    "triangulo": [
+      {
+        "id": "9pjdpFCr4UI",
+        "t": "No Gi Triangle Choke From Closed Guard",
+        "by": "Chewjitsu",
+        "len": "4:55"
+      }
+    ],
+    "arm_triangle": [
+      {
+        "id": "wrZCRBlAB3Y",
+        "t": "Head and Arm Choke from Mount Finishing Details",
+        "by": "Roger Gracie TV",
+        "len": "4:25"
+      },
+      {
+        "id": "P0cJJXW0XeE",
+        "t": "Arm Triangle Setup From Mount - ZombieProofBJJ (NoGi)",
+        "by": "ZombieProofBJJ",
+        "len": "3:10"
+      }
+    ],
+    "kimura": [
+      {
+        "id": "p-6lmaseoGI",
+        "t": "How To Do The Perfect Kimura From Side Control by John Danaher",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "10:03"
+      }
+    ],
+    "darce": [
+      {
+        "id": "MWMNq8DGHyo",
+        "t": "The PERFECT Darce Choke with Ruotolo Brothers",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "7:00"
+      },
+      {
+        "id": "M5f9kGxBqKQ",
+        "t": "ANACONDA Y D'ARCE CHOKE | TUTORIAL PARA PRINCIPIANTES | BJJ MMA NOGI | Escuela de grappling",
+        "by": "Escuela de Grappling - Certified Killers",
+        "len": "7:08",
+        "es": true
+      }
+    ],
+    "anaconda": [
+      {
+        "id": "OWVMvV4gmIo",
+        "t": "Best No-Gi Submission for Wrestlers: The Anaconda Choke | B-Team Technique",
+        "by": "The B-Team",
+        "len": "3:55"
+      }
+    ],
+    "heel_hook_int": [
+      {
+        "id": "w-W0ug7Edag",
+        "t": "Inside Heel Hook: Setup and Safety (Lachlan Giles)",
+        "by": "Absolute MMA St Kilda - Melbourne",
+        "len": "6:41"
+      }
+    ],
+    "heel_hook_ext": [
+      {
+        "id": "2WGoiVMGvrQ",
+        "t": "Outside Heel Hook Mechanics with Dr Lachlan Giles",
+        "by": "Absolute MMA St Kilda - Melbourne",
+        "len": "6:05"
+      }
+    ],
+    "kneebar": [
+      {
+        "id": "oBlMI4iKm3c",
+        "t": "The First Kneebar You Should Learn - BJJ Leglock Submission",
+        "by": "MMA Leech",
+        "len": "6:35"
+      }
+    ],
+    "toe_hold": [
+      {
+        "id": "2xlKKmi9MpA",
+        "t": "Unstoppable Toe Hold by Garry Tonon",
+        "by": "BJJ Fanatics",
+        "len": "7:05"
+      }
+    ],
+    "wrestle_up": [
+      {
+        "id": "iN2-KbM6cTA",
+        "t": "The Secret to Elite Wrestle Ups from Guard - BJJ Analysis",
+        "by": "Rob Houghton BJJ",
+        "len": "15:18"
+      },
+      {
+        "id": "BZbYrEONUxA",
+        "t": "Single Leg From Sit-Up Guard(No-Gi) ~ Cobrinha BJJ & Fitness Alliance Los Angeles",
+        "by": "Cobrinha Online",
+        "len": "2:17"
+      }
+    ],
+    "x_guard": [
+      {
+        "id": "m-ueyJXiShY",
+        "t": "Marcelo Garcia: No-Gi X-Guard sweep",
+        "by": "GRACIEMAG - The original BJJ magazine.",
+        "len": "2:06"
+      },
+      {
+        "id": "zNmrvurVcVE",
+        "t": "X guard No-GI System | Enter, sweep, submit",
+        "by": "Energia Martial Arts",
+        "len": "14:17"
+      }
+    ],
+    "half_guard_pass": [
+      {
+        "id": "iX8-uOU8xe8",
+        "t": "6 Ways To Pass Half Guard No-Gi | High Percentage Techniques |",
+        "by": "BIG OSS Jiu-Jitsu Channel",
+        "len": "14:30"
+      }
+    ],
+    "knee_slice": [
+      {
+        "id": "F1Nd4MmLuDk",
+        "t": "Very Efficient Knee Cut BJJ Guard Passing No Gi by JT Torres",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "16:10"
+      }
+    ],
+    "toreando": [
+      {
+        "id": "i9rA2rDb05k",
+        "t": "How to Toreando Pass Like Gordon Ryan",
+        "by": "Gordon Ryan",
+        "len": "5:01"
+      },
+      {
+        "id": "LGwa2fQwWYc",
+        "t": "3 Variations of the toreando pass (Lachlan Giles)",
+        "by": "Absolute MMA St Kilda - Melbourne",
+        "len": "11:53"
+      }
+    ],
+    "tres_cuartos": [
+      {
+        "id": "taWOzL4fKBE",
+        "t": "Easy 3 Quarters Mount Pass by Adam Wardzinski",
+        "by": "BJJ Fanatics",
+        "len": "3:51"
+      }
+    ],
+    "berimbolo": [
+      {
+        "id": "gTfgJ9nNwP0",
+        "t": "Miyao Brothers - Teaching No-Gi BERIMBOLO",
+        "by": "MiyaoVlogs",
+        "len": "9:12"
+      }
+    ],
+    "50_50": [
+      {
+        "id": "mKbMqB6I9FI",
+        "t": "Understanding the 50/50",
+        "by": "Kata Jiu Jitsu",
+        "len": "13:40"
+      }
+    ],
+    "front_headlock": [
+      {
+        "id": "HWpzOku7qC4",
+        "t": "The Front Headlock Might Be the Best System in No-Gi",
+        "by": "Grappling Theory",
+        "len": "9:22"
+      }
+    ],
+    "sprawl": [
+      {
+        "id": "iTsa30w30O8",
+        "t": "¡Defender derribos es fácil! Si sabes cómo",
+        "by": "Escuela de Grappling - Certified Killers",
+        "len": "17:42"
+      }
+    ],
+    "back_take_turtle": [
+      {
+        "id": "uFGGyYJgBaM",
+        "t": "Seat Belt Control, Taking the Back from Front Headlock, Turtle to Back Control, Rear Naked Choke",
+        "by": "Just Train",
+        "len": "4:52"
+      }
+    ],
+    "mount": [
+      {
+        "id": "sTn25xj9UGw",
+        "t": "No-Gi Mount Masterclass with Nicky Ryan | B-Team Technique",
+        "by": "The B-Team",
+        "len": "21:38"
+      },
+      {
+        "id": "kft2AkvKhWU",
+        "t": "Best Way To Control The Mount In Jiu Jitsu by Gordon Ryan",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "8:58"
+      }
+    ],
+    "side_control": [
+      {
+        "id": "yb6F7Dm50qw",
+        "t": "New Concept BJJ | NoGi Side Control Fundamentals | Coach Caleb Flippin",
+        "by": "New Concept BJJ",
+        "len": "4:39"
+      }
+    ],
+    "closed_guard": [
+      {
+        "id": "ypi3ie6hKTI",
+        "t": "John Danaher Explains Closed Guard Fundamentals",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "18:23"
+      }
+    ],
+    "open_guard": [
+      {
+        "id": "wvW-cQd1r64",
+        "t": "How to play seated open guard (BJJ Analysis)",
+        "by": "Less Impressed More Involved BJJ",
+        "len": "12:31"
+      }
+    ],
+    "half_top": [
+      {
+        "id": "RQf5WZNLmEA",
+        "t": "Gordon Ryan Explains Effective Half Guard Passing",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "8:27"
+      }
+    ],
+    "collar_tie": [
+      {
+        "id": "6M1dnqJOgEE",
+        "t": "The Collar Tie!",
+        "by": "Kata Jiu Jitsu",
+        "len": "12:48"
+      }
+    ],
+    "underhook": [
+      {
+        "id": "uZt4c2yEETc",
+        "t": "Learn to Underhook Like a Wrestler | Wrestling for BJJ",
+        "by": "Wrestling University - Takedowns for Jiu Jitsu",
+        "len": "6:15"
+      }
+    ],
+    "two_on_one": [
+      {
+        "id": "GF-xV5NYzoo",
+        "t": "DERRIBOS DESDE 2 EN 1 a.k.a. RUSSIAN TIE | TUTORIAL BJJ NOGI | Escuela de grappling",
+        "by": "Escuela de Grappling - Certified Killers",
+        "len": "9:20",
+        "es": true
+      }
+    ],
+    "whizzer": [
+      {
+        "id": "8dYzWHWrb2A",
+        "t": "Counter The Whizzer & Finish The Single Leg",
+        "by": "Merge Grappling",
+        "len": "7:34"
+      }
+    ],
+    "single_alto": [
+      {
+        "id": "ekbCh2-WJGM",
+        "t": "Secretos para ROMPER PIERNAS y DERRIBAR al mundo entero [Seminario Gratis]",
+        "by": "Spanish Jiujitsu",
+        "len": "39:02",
+        "s": 570,
+        "cap": "Capítulo del snatch single, minuto 9:30",
+        "es": true,
+        "hasta": 854
+      },
+      {
+        "id": "bXhGj3ssCTk",
+        "t": "Standing Single Leg Basics for No Gi BJJ",
+        "by": "Brian Glick",
+        "len": "8:28"
+      },
+      {
+        "id": "4HBVdF5AXc0",
+        "t": "The Best Single Leg Takedown For Brazilian Jiu Jitsu by Andre Galvao",
+        "by": "Bernardo Faria BJJ Fanatics",
+        "len": "10:50"
+      }
+    ],
+    "belly_down": [
+      {
+        "id": "ekbCh2-WJGM",
+        "t": "Secretos para ROMPER PIERNAS y DERRIBAR al mundo entero [Seminario Gratis]",
+        "by": "Spanish Jiujitsu",
+        "len": "39:02",
+        "s": 1485,
+        "cap": "Capítulo de la llave boca abajo, minuto 24:45",
+        "es": true,
+        "hasta": 1775
+      },
+      {
+        "id": "OODhY1jlH3Q",
+        "t": "Straight Ankle Lock Finish by Brian Glick",
+        "by": "BJJ Fanatics",
+        "len": "1:56"
+      }
+    ]
+  },
+  "nodos": {
+    "collar_tie": "collar_tie",
+    "underhook": "underhook",
+    "dos_en_uno": "two_on_one",
+    "tiro_rival": "sprawl",
+    "front_headlock": "front_headlock",
+    "bodylock": "bodylock",
+    "single_leg": "single_leg",
+    "double_leg": "double_leg",
+    "sprawl_rival": "sprawl",
+    "espalda_pie": "mat_return",
+    "overhook_rival": "whizzer",
+    "tortuga": "back_take_turtle",
+    "top_guardia": "toreando",
+    "media_top": "half_top",
+    "guardia_abierta": "open_guard",
+    "guardia_cerrada": "closed_guard",
+    "espalda": "rnc",
+    "montada": "mount",
+    "control_lateral": "side_control",
+    "enredo_piernas": "ashi",
+    "fin_cuello": "rnc",
+    "fin_brazo": "armbar",
+    "fin_pierna": "ankle_lock",
+    "single_alto": "single_alto",
+    "pierna_arriba": "single_leg",
+    "slx": "single_leg_x",
+    "bota": "ankle_def"
+  },
+  "aristas": {
+    "pie_neutral__collar_tie": "collar_tie",
+    "pie_neutral__underhook": "underhook",
+    "pie_neutral__dos_en_uno": "two_on_one",
+    "pie_neutral__single_leg": "single_leg",
+    "pie_neutral__double_leg": "double_leg",
+    "pie_neutral__guardia_abierta": "open_guard",
+    "pie_neutral__tiro_rival": "sprawl",
+    "pie_neutral__top_guardia": "open_guard",
+    "collar_tie__front_headlock": "snapdown",
+    "collar_tie__top_guardia": "ankle_pick",
+    "collar_tie__single_leg": "collar_tie",
+    "collar_tie__underhook": "underhook",
+    "underhook__bodylock": "bodylock",
+    "underhook__espalda_pie": "duck_under",
+    "underhook__top_guardia": "knee_tap",
+    "underhook__control_lateral": "uchi_mata",
+    "underhook__overhook_rival": "whizzer",
+    "dos_en_uno__espalda_pie": "arm_drag",
+    "dos_en_uno__single_leg": "two_on_one",
+    "tiro_rival__front_headlock": "sprawl",
+    "tiro_rival__underhook": "whizzer",
+    "tiro_rival__fin_cuello": "guillotina",
+    "front_headlock__tortuga": "back_take_turtle",
+    "front_headlock__espalda": "back_take_turtle",
+    "front_headlock__fin_cuello": "guillotina",
+    "front_headlock__fin_cuello_2": "darce",
+    "front_headlock__fin_cuello_3": "anaconda",
+    "single_leg__top_guardia": "single_leg",
+    "single_leg__control_lateral": "single_leg",
+    "single_leg__espalda_pie": "single_leg",
+    "single_leg__overhook_rival": "whizzer",
+    "single_leg__sprawl_rival": "sprawl",
+    "double_leg__top_guardia": "double_leg",
+    "double_leg__control_lateral": "double_leg",
+    "double_leg__single_leg": "single_leg",
+    "double_leg__sprawl_rival": "sprawl",
+    "bodylock__media_top": "bodylock",
+    "bodylock__espalda_pie": "bodylock",
+    "espalda_pie__tortuga": "mat_return",
+    "espalda_pie__espalda": "rnc",
+    "overhook_rival__espalda_pie": "whizzer",
+    "overhook_rival__bodylock": "bodylock",
+    "overhook_rival__control_lateral": "kosoto_gari",
+    "sprawl_rival__single_leg": "single_leg",
+    "sprawl_rival__pie_neutral": "sprawl",
+    "sprawl_rival__guardia_abierta": "open_guard",
+    "tortuga__espalda": "back_take_turtle",
+    "tortuga__front_headlock": "back_take_turtle",
+    "tortuga__pie_neutral": "back_take_turtle",
+    "top_guardia__control_lateral": "knee_slice",
+    "top_guardia__control_lateral_2": "toreando",
+    "top_guardia__media_top": "half_guard_pass",
+    "top_guardia__enredo_piernas": "ashi",
+    "top_guardia__pie_neutral": "toreando",
+    "media_top__control_lateral": "half_guard_pass",
+    "media_top__montada": "tres_cuartos",
+    "media_top__fin_cuello": "darce",
+    "control_lateral__montada": "mount",
+    "control_lateral__espalda": "rnc",
+    "control_lateral__fin_brazo": "kimura",
+    "montada__fin_brazo": "armbar",
+    "montada__fin_cuello": "arm_triangle",
+    "montada__espalda": "rnc",
+    "espalda__fin_cuello": "rnc",
+    "espalda__fin_brazo": "armbar",
+    "guardia_abierta__single_leg": "wrestle_up",
+    "guardia_abierta__top_guardia": "x_guard",
+    "guardia_abierta__espalda": "berimbolo",
+    "guardia_abierta__enredo_piernas": "ashi",
+    "guardia_cerrada__fin_cuello": "triangulo",
+    "guardia_cerrada__fin_brazo": "armbar",
+    "guardia_cerrada__fin_brazo_2": "kimura",
+    "guardia_cerrada__top_guardia": "closed_guard",
+    "enredo_piernas__fin_pierna": "heel_hook_int",
+    "enredo_piernas__fin_pierna_2": "heel_hook_ext",
+    "enredo_piernas__fin_pierna_3": "ankle_lock",
+    "enredo_piernas__fin_pierna_4": "kneebar",
+    "enredo_piernas__fin_pierna_5": "toe_hold",
+    "enredo_piernas__top_guardia": "50_50",
+    "pie_neutral__single_alto": "single_alto",
+    "collar_tie__single_alto": "single_alto",
+    "dos_en_uno__single_alto": "single_alto",
+    "underhook__single_alto": "single_alto",
+    "single_leg__single_alto": "single_alto",
+    "single_alto__pierna_arriba": "single_alto",
+    "single_alto__top_guardia": "single_alto",
+    "single_alto__control_lateral": "single_alto",
+    "single_alto__bodylock": "bodylock",
+    "single_alto__underhook": "underhook",
+    "single_alto__double_leg": "double_leg",
+    "single_alto__front_headlock": "snapdown",
+    "single_alto__overhook_rival": "single_alto",
+    "single_alto__sprawl_rival": "sprawl",
+    "single_alto__pierna_libre": "single_alto",
+    "single_alto__top_guardia_2": "toreando",
+    "pierna_arriba__control_lateral": "single_leg",
+    "pierna_arriba__tortuga": "single_leg",
+    "pierna_arriba__overhook_rival": "whizzer",
+    "pierna_libre__espalda_pie": "mat_return",
+    "pierna_libre__bodylock": "bodylock",
+    "pierna_libre__collar_tie": "collar_tie",
+    "guardia_abierta__slx": "single_leg_x",
+    "slx__top_guardia": "single_leg_x",
+    "slx__enredo_piernas": "ashi",
+    "slx__single_leg": "single_leg",
+    "slx__guardia_abierta": "open_guard",
+    "enredo_piernas__bota": "ankle_def",
+    "enredo_piernas__slx": "single_leg_x",
+    "enredo_piernas__guardia_abierta": "ankle_def",
+    "bota__fin_pierna": "belly_down",
+    "bota__top_guardia": "toreando",
+    "control_lateral__fin_cuello": "darce",
+    "control_lateral__fin_cuello_2": "arm_triangle",
+    "control_lateral__tortuga": "back_take_turtle",
+    "control_lateral__top_guardia": "side_control",
+    "montada__media_top": "mount",
+    "guardia_abierta__guardia_cerrada": "closed_guard",
+    "guardia_cerrada__fin_cuello_2": "guillotina",
+    "guardia_cerrada__guardia_abierta": "closed_guard"
+  },
+  "canal": {
+    "nombre": "Spanish Jiujitsu",
+    "url": "https://www.youtube.com/@SpanishJiuJitsu",
+    "dato": "5.39 K suscriptores al 21 de diciembre de 2026",
+    "nota": "Canal en español. Elegí estos videos por su título y sus marcas de capítulo, y leí sus subtítulos para escribir los consejos. Revisa tú si son los seminarios que recuerdas.",
+    "videos": [
+      {
+        "id": "ekbCh2-WJGM",
+        "t": "Secretos para ROMPER PIERNAS y DERRIBAR al mundo entero [Seminario Gratis]",
+        "len": "39:02",
+        "nota": "Seminario con capítulos de snatch single (9:30), llave recta (17:00), llave boca abajo (24:45) y cross ashi (32:13).",
+        "marcas": [
+          [
+            570,
+            "Snatch single"
+          ],
+          [
+            1020,
+            "Llave recta"
+          ],
+          [
+            1485,
+            "Boca abajo"
+          ],
+          [
+            1933,
+            "Cross ashi"
+          ]
+        ]
+      },
+      {
+        "id": "XuYiEclSr_0",
+        "t": "DERRIBAR 200% MÁS en JIU-JITSU",
+        "nota": "Derribos de cadera, sasae y barridos de pie."
+      },
+      {
+        "id": "4Y24Vj4ebvU",
+        "t": "Los 10 errores que cometemos todos",
+        "nota": "Errores típicos de cinturón blanco."
+      },
+      {
+        "id": "BSeTklJKUVI",
+        "t": "10 cosas que saber antes de empezar el jiu-jitsu",
+        "nota": "Para quien recién empieza."
+      },
+      {
+        "id": "pUF8N7m-IAc",
+        "t": "Las mejores técnicas del ADCC 2026",
+        "nota": "Repaso del último mundial ADCC."
+      }
+    ]
+  },
+  "claves": {
+    "ekbCh2-WJGM": {
+      "idioma": "es",
+      "quien": "Instructor invitado del seminario (lo presentan como Pablo)",
+      "capitulos": [
+        [
+          420,
+          "Intro del seminario"
+        ],
+        [
+          570,
+          "Snatch single"
+        ],
+        [
+          1020,
+          "Llave recta"
+        ],
+        [
+          1485,
+          "Boca abajo"
+        ],
+        [
+          1933,
+          "Cross ashi"
+        ]
+      ],
+      "puntos": [
+        [
+          469,
+          "Trabaja por conceptos: una técnica es la forma en que se expresa un concepto, y los conceptos valen igual para quien empieza que para un avanzado."
+        ],
+        [
+          528,
+          "Dedica la parte de piernas a las llaves rectas porque son las que un principiante puede usar desde ya."
+        ],
+        [
+          580,
+          "Elige el single leg porque, según los datos de competencia que cita, es la entrada con más éxito."
+        ],
+        [
+          595,
+          "No lo usa para terminar el derribo, sino como puerta de entrada a sus ataques del tren superior, sobre todo para llegar al underhook."
+        ],
+        [
+          609,
+          "Sus costos: expones el cuello y controlas poco la caída."
+        ],
+        [
+          635,
+          "La señal para tirar es la postura abierta, en espejo: tu pie adelantado frente al suyo."
+        ],
+        [
+          685,
+          "Si de pie no sabes qué hacer, lo primero es emparejar su pierna adelantada."
+        ],
+        [
+          701,
+          "La pierna tiene que estar desprotegida. Finge lucha de agarres arriba y empuja para separar su codo de su rodilla."
+        ],
+        [
+          730,
+          "Snatch single: con buena distancia, cabeza a su pecho y recoges la pierna con las dos manos, sin apoyar la rodilla y avanzando."
+        ],
+        [
+          745,
+          "La entrada es casi todo el trabajo. Terminar el single cuesta mucha energía y deja poco control."
+        ],
+        [
+          797,
+          "Al recoger la pierna no la jales hacia ti: empuja hacia él."
+        ],
+        [
+          808,
+          "Funciona a distancia, sin agarre previo. Útil si el rival te gana en la lucha de agarres."
+        ],
+        [
+          828,
+          "Cabeza por dentro y postura atlética, sin romper la espalda."
+        ],
+        [
+          1024,
+          "Antes se tiraba desde single leg X con el hueso del antebrazo bajo el tendón de Aquiles. La mecánica actual es otra y por eso la llave volvió."
+        ],
+        [
+          1071,
+          "La presenta como una llave que sirve de cinturón blanco a negro."
+        ],
+        [
+          1082,
+          "Empieza por la finalización ya encajada: con más control, las reacciones del rival se vuelven predecibles. Las entradas vienen después."
+        ],
+        [
+          1106,
+          "Si confías en tu finalización, el trabajo es encontrar muchas formas de llegar a tu posición favorita."
+        ],
+        [
+          1139,
+          "Qué ataca: hiperextiende los ligamentos del empeine."
+        ],
+        [
+          1161,
+          "El pie resiste bien el tirón recto y peor la tensión de lado. Agrega un poco de tensión lateral."
+        ],
+        [
+          1189,
+          "La single leg X es la puerta de entrada a todas las llaves de pierna."
+        ],
+        [
+          1217,
+          "Es buena para entrar y no tanto para finalizar: cambia la configuración de tus piernas antes de terminar."
+        ],
+        [
+          1245,
+          "El cambio: el pie que tenías en su cadera pasa por debajo como gancho de mariposa y el otro pie sube a su cadera."
+        ],
+        [
+          1274,
+          "Con eso controlas la distancia de su tronco y empujas con las piernas, que son mucho más fuertes que los brazos."
+        ],
+        [
+          1317,
+          "Al empujar, tu cadera retrocede y esa fuerza de cadera llega directo a su tobillo."
+        ],
+        [
+          1334,
+          "Aquí el video intercala una entrevista. La técnica sigue en el minuto 24:46."
+        ],
+        [
+          1486,
+          "Si no sale, desliza el agarre (lo llama shotgun) hasta el final de la palanca, hasta sentir que la pierna casi se te escapa."
+        ],
+        [
+          1501,
+          "Variante tipo Aoki: además de tirar, gira un poco de lado cuando sientas su talón en tus costillas. Sin exagerar, porque se convierte en heel hook."
+        ],
+        [
+          1541,
+          "Entra profundo, a la altura del codo. Un agarre superficial genera poca potencia."
+        ],
+        [
+          1555,
+          "El agarre shotgun también frena su giro hacia ti."
+        ],
+        [
+          1578,
+          "Termina de lado, con el hombro en el suelo."
+        ],
+        [
+          1595,
+          "La versión más potente es boca abajo (belly-down): sumas tu peso y la gravedad."
+        ],
+        [
+          1617,
+          "Avisa que seguir el giro del rival hasta quedar boca abajo tiene límites en IBJJF según el cinturón. Confirma la regla de tu torneo."
+        ],
+        [
+          1676,
+          "Llegas boca abajo de dos formas: girando tú o siguiendo al rival cuando gira hacia dentro."
+        ],
+        [
+          1720,
+          "Como en un armbar, prepárate para girar y seguirlo. Después de que te salga un par de veces, el rival va a girar."
+        ],
+        [
+          1736,
+          "Contra la finalización boca abajo, patear para sacar el pie no funciona."
+        ],
+        [
+          1752,
+          "Pregunta a tu compañero cuánta presión siente para afinar la mecánica."
+        ],
+        [
+          1928,
+          "Dice que se puede entrar a cross ashi desde cinturón blanco. Lo que describe como prohibido (cargar peso o atacar la pierna cruzada) es regla IBJJF."
+        ],
+        [
+          1964,
+          "El enfoque actual es el control: casi todos los escapes salen de la pierna libre, así que controlar las dos piernas resuelve mucho."
+        ],
+        [
+          1985,
+          "Desde cross ashi sigue disponible la llave recta, con el mismo agarre shotgun."
+        ],
+        [
+          2012,
+          "Cuida tus propios pies cuando uses estas posiciones."
+        ],
+        [
+          2016,
+          "Casi todas las entradas son desde abajo. Desde arriba, pasando guardia: entra profundo en knee cut y haz backstep."
+        ]
+      ]
+    },
+    "0jr31Y7Ttds": {
+      "idioma": "en",
+      "quien": "Masakazu Imanari demuestra y Bernardo Faria narra",
+      "aviso": "Los subtítulos de este video son muy imprecisos; revisa cada paso en la imagen.",
+      "puntos": [
+        [
+          34,
+          "Parte con los dos sentados (double pull)."
+        ],
+        [
+          42,
+          "Pasa su pie por debajo de la pierna del rival y la engancha."
+        ],
+        [
+          52,
+          "Abraza el pie con el brazo muy apretado sobre el empeine y une las dos manos."
+        ],
+        [
+          65,
+          "Pone el otro pie en el abdomen del rival."
+        ],
+        [
+          70,
+          "Gira de lado, arquea y empuja: ahí aparece la llave."
+        ],
+        [
+          96,
+          "El narrador insiste en lo mismo al repetirla: ponerse de lado es lo que la aprieta."
+        ]
+      ]
+    },
+    "x6mkAn6N5zk": {
+      "idioma": "en",
+      "quien": "Gordon Ryan",
+      "puntos": [
+        [
+          39,
+          "El problema: tienes el agarre de Achilles, el rival patea para sacar el pie y no logras fijarlo bien."
+        ],
+        [
+          46,
+          "La solución vale igual desde outside ashi o desde ashi garami."
+        ],
+        [
+          49,
+          "Pasa la mano libre por delante y sujeta su pierna mientras ajustas el agarre."
+        ],
+        [
+          55,
+          "El error: reajustar sin sujetar la pierna. El rival despega tus piernas, retira el pie y sale."
+        ],
+        [
+          80,
+          "Empuja su pierna hacia delante y arriba para doblarla un poco, mientras el otro brazo retrocede."
+        ],
+        [
+          98,
+          "Desliza la mano hasta que su pie tope como un nudo al final de una cuerda, donde tu mano se une a la muñeca."
+        ],
+        [
+          116,
+          "Con el codo abierto no siente nada. Al cerrarlo y llevarlo hacia tu cadera, la presión sube de inmediato."
+        ],
+        [
+          127,
+          "Agarres posibles: figura cuatro, sobre el dorso de tu mano o a su tibia. Lo que importa es que las manos queden altas."
+        ],
+        [
+          144,
+          "El orden: primero sube todo para fijar; después baja el codo para apretar."
+        ],
+        [
+          153,
+          "Bien fijado, se puede terminar cayendo sobre el hombro incluso antes de acomodar las piernas."
+        ]
+      ]
+    },
+    "OODhY1jlH3Q": {
+      "idioma": "en",
+      "quien": "Brian Glick",
+      "puntos": [
+        [
+          12,
+          "Prefiere el agarre de llave recta al de heel hook: el pie queda trabado como un nudo al final de una cuerda. Con heel hook el rival estira la punta y saca el talón."
+        ],
+        [
+          39,
+          "Apoyado en el codo, levanta su pie y coloca el empeine justo detrás de tu axila."
+        ],
+        [
+          52,
+          "Pivota sobre el codo y ahueca el cuerpo para pasar la mano lo más alto posible."
+        ],
+        [
+          60,
+          "Agarre: toma tus propios nudillos, como en una guillotina, con las manos altas."
+        ],
+        [
+          68,
+          "Todavía no termines: mete el codo profundo bajo tus costillas y lleva todo hacia atrás para quitar la holgura. Después estira."
+        ],
+        [
+          81,
+          "Si temes que te agarre el brazo y tire de tu codo, usa figura cuatro. La mecánica es la misma."
+        ],
+        [
+          96,
+          "Conecta las dos piernas, cae hacia fuera sobre tu costado y aleja tu cabeza del rival. Entonces extiende."
+        ]
+      ]
+    },
+    "pYnp2_gJIoM": {
+      "idioma": "en",
+      "quien": "Brian Glick",
+      "puntos": [
+        [
+          54,
+          "Lo común a todas las entradas: tus piernas envuelven una pierna suya, con una rodilla por dentro y otra por fuera."
+        ],
+        [
+          83,
+          "Pierna de dentro: empeine contra su isquiotibial, como un gancho que lo eleva."
+        ],
+        [
+          100,
+          "Pierna de fuera: talón en su cadera y rodilla arriba para cerrar. Las dos rodillas aprietan su pierna."
+        ],
+        [
+          126,
+          "Sube la cadera: tiene que despegarse del suelo."
+        ],
+        [
+          138,
+          "La punta del pie de arriba apunta hacia fuera. Si la giras hacia dentro te pueden hacer toe hold o empujarte la pierna."
+        ],
+        [
+          177,
+          "Tus rodillas van por detrás de su rodilla, más cerca de su cadera. Si quedan por delante, no controlas la rodilla."
+        ],
+        [
+          200,
+          "Drill: tu compañero retrocede y tú lo sujetas sólo con las piernas, manos tras la cabeza. Debería arrastrarte, no escaparse."
+        ],
+        [
+          245,
+          "Con el rival de pie es lo mismo, pero la cadera debe subir todavía más. Si se queda abajo, el ashi es débil."
+        ]
+      ]
+    },
+    "y0C8vIeCrc0": {
+      "idioma": "en",
+      "quien": "Marcelo Garcia",
+      "puntos": [
+        [
+          0,
+          "Antes de entrar, pelea las manos."
+        ],
+        [
+          17,
+          "Al deslizarte por debajo, levántalo con el impulso del movimiento. Si frenas y luego levantas, sientes todo su peso."
+        ],
+        [
+          39,
+          "Con el 2-on-1 puedes girar y elegir la entrada que prefieras."
+        ],
+        [
+          61,
+          "No descanses ni la cabeza ni la cadera en el piso: las dos arriba."
+        ],
+        [
+          70,
+          "Encierra su rodilla con tus piernas lo más alto que puedas, por encima de la rodilla, y aprieta."
+        ],
+        [
+          84,
+          "La barrida: derríbalo hacia atrás, de una vez o con dos o tres empujones, y sube."
+        ],
+        [
+          98,
+          "Controla sus dos piernas para que no vuelva a pararse."
+        ],
+        [
+          132,
+          "Antes de que baje las rodillas y se ponga pesado, pon el pie en su cadera y empuja."
+        ]
+      ]
+    },
+    "bXhGj3ssCTk": {
+      "idioma": "en",
+      "quien": "Brian Glick",
+      "puntos": [
+        [
+          137,
+          "Sentarse a guardia debe ser una decisión táctica, no la consecuencia de que tu single leg falle."
+        ],
+        [
+          150,
+          "Fíjate en la relación de guardias: misma pierna adelante o la contraria. Esta entrada sirve en las dos."
+        ],
+        [
+          172,
+          "Nivel: tus ojos a la altura de su mentón o más abajo."
+        ],
+        [
+          198,
+          "Entra primero con la cabeza: apóyala en su pecho y presiona con la cadera, como cayéndote un poco sobre él."
+        ],
+        [
+          237,
+          "Para qué: quitarle peso a su pierna adelantada. Si no lo desequilibras, esa pierna pesa una tonelada."
+        ],
+        [
+          263,
+          "El brazo de fuera va a la pierna y das el paso con la pierna de fuera. Cabeza por dentro."
+        ],
+        [
+          301,
+          "Cierra las manos, acorta los brazos y pon el hombro de fuera sobre su pierna para presionar."
+        ],
+        [
+          347,
+          "Espalda recta, sin mirar al piso."
+        ],
+        [
+          369,
+          "Si tu cabeza queda por fuera, a él le resulta fácil hacer sprawl y tus brazos quedan largos."
+        ],
+        [
+          401,
+          "La salida: lleva tu cadera debajo de tus hombros, hacia tus manos, en vez de jalar la pierna."
+        ],
+        [
+          430,
+          "Manos en agarre de diez dedos, síguelo hasta quedar a 90 grados, mete la cadera y levanta: sus manos van al piso."
+        ],
+        [
+          458,
+          "No te quedes ahí: con la cabeza por fuera crece el riesgo de guillotina."
+        ]
+      ]
+    },
+    "1xAFbNGMoa8": {
+      "idioma": "en",
+      "quien": "Less Impressed More Involved BJJ",
+      "puntos": [
+        [
+          67,
+          "Ashi garami sólo significa enredo de piernas: es el nombre de la familia, no de una posición."
+        ],
+        [
+          90,
+          "Si su pierna queda del mismo lado de tu cadera es un ashi recto: el básico es single leg X, con un pie tuyo por fuera y otro por dentro."
+        ],
+        [
+          106,
+          "Si su pierna cruza tu línea central se llama cross ashi."
+        ],
+        [
+          133,
+          "Según metas los dos pies por dentro o por fuera salen las otras cuatro: inside ashi, inside sankaku, outside ashi y 50/50."
+        ],
+        [
+          172,
+          "Reconocer rápido en cuál estás importa más que memorizar técnicas: el experto se distingue por reconocer posiciones."
+        ],
+        [
+          256,
+          "Cada enredo te expone distinto a dos riesgos: que te tomen la espalda y que te contraataquen la pierna."
+        ],
+        [
+          277,
+          "Single leg X es de las que menos espalda regala, aunque sí da algo de contraataque al pie."
+        ],
+        [
+          310,
+          "Outside ashi le parece la más arriesgada si aún no tienes el talón: da espalda y contraataques."
+        ],
+        [
+          455,
+          "50/50 es de doble filo: difícil que te tomen la espalda, pero los dos pueden atacar la pierna."
+        ]
+      ]
+    },
+    "2xlKKmi9MpA": {
+      "idioma": "en",
+      "quien": "Garry Tonon, en BJJ Fanatics",
+      "puntos": [
+        [
+          16,
+          "Conviene aprender la finalización por capas: primero la mecánica básica y después los detalles finos."
+        ],
+        [
+          88,
+          "Una mano toma el pie por la punta y la otra pasa por debajo de la canilla para agarrar tu propia muñeca, parecido a un kimura."
+        ],
+        [
+          135,
+          "Referencia exacta: tu dedo medio cubre el nudillo de su dedo meñique. Más allá pierdes los dedos."
+        ],
+        [
+          167,
+          "El brazo de abajo va lo más cerca posible del tobillo, porque ese antebrazo es el punto de apoyo y debe quedar donde quieres romper."
+        ],
+        [
+          223,
+          "Si el apoyo queda arriba en la canilla duele en la pantorrilla, pero no carga los ligamentos del tobillo."
+        ],
+        [
+          271,
+          "Empujar los dedos hacia abajo no basta: se necesitan dos fuerzas a la vez."
+        ],
+        [
+          313,
+          "Mientras empujas con una mano, jalas hacia ti y levantas el codo del otro brazo."
+        ],
+        [
+          371,
+          "Para que también cargue la rodilla, tus caderas empujan en sentido contrario al giro del pie."
+        ]
+      ]
+    },
+    "dLSbC8rJfAE": {
+      "idioma": "en",
+      "quien": "Energia Martial Arts",
+      "puntos": [
+        [
+          61,
+          "Primero sobrevive: pon la bota, es decir, flexiona el pie y recoge los dedos hacia ti para ganar tiempo."
+        ],
+        [
+          93,
+          "Antes de poner la bota estira el pie como bailarina y pásalo hasta que tus dedos queden detrás de su axila."
+        ],
+        [
+          140,
+          "No apuntes los dedos hacia su espalda: ahí pelea toda su espalda contra tu tobillo y además le dejas el talón para un heel hook."
+        ],
+        [
+          147,
+          "Gíralos hacia afuera, detrás de su hombro: al caer hacia atrás no encuentra nada y tu talón queda escondido."
+        ],
+        [
+          220,
+          "No empujes su pie desde el talón contra el hueso de tu cadera. Tómalo por el borde de afuera y gira tu cadera al mismo tiempo."
+        ],
+        [
+          266,
+          "Al quitar el pie espera que te siga boca abajo o que ponga el otro pie en tu cadera."
+        ],
+        [
+          302,
+          "Una mano quita el pie y la otra sujeta su rodilla para que no pueda girar boca abajo; de ahí sube a pasar."
+        ],
+        [
+          361,
+          "La salida más simple es temprana, mientras te barre: manos al suelo, pie en punta y lo sacas empujando su muslo con el otro pie."
+        ],
+        [
+          436,
+          "No es su salida favorita: alejarte le da palanca, como jalar el brazo de un armbar."
+        ],
+        [
+          651,
+          "Su preferida: bota puesta, pie libre atrás (no adelante), y te levantas técnico para quedar arriba."
+        ]
+      ]
+    },
+    "oBlMI4iKm3c": {
+      "idioma": "en",
+      "quien": "MMA Leech",
+      "puntos": [
+        [
+          19,
+          "La entrada es desde arriba en half guard, y la recomienda como primer kneebar por lo directa."
+        ],
+        [
+          39,
+          "Tu brazo entra por dentro de sus piernas, y sólo se puede cuando no tiene los tobillos cruzados."
+        ],
+        [
+          80,
+          "Versión básica: paso grande, pasas tu pierna por encima y caes ya en la posición."
+        ],
+        [
+          116,
+          "Versión combinada con pase: atrapas la pierna, rodilla sobre su estómago mirando a sus pies y te sientas en su pecho escondiendo tu pie."
+        ],
+        [
+          143,
+          "Si abre las piernas para salir, pasas la guardia. Si aprieta tu pierna, giras al kneebar."
+        ],
+        [
+          181,
+          "Tu cadera pegada a su cadera, igual que en un armbar va pegada al hombro."
+        ],
+        [
+          226,
+          "Controla el dedo gordo del pie, no el talón ni el tobillo: así no puede rotar la rodilla y escapar."
+        ],
+        [
+          265,
+          "Su pie bajo tu cabeza, empujas la cadera y te recuestas un poco para alinear su rodilla."
+        ],
+        [
+          306,
+          "Si defiende triangulando las piernas, toe hold a la otra pierna, y si suelta, vuelves al kneebar."
+        ]
+      ]
+    },
+    "s56p7sV6qE4": {
+      "idioma": "en",
+      "quien": "Absolute MMA St Kilda",
+      "puntos": [
+        [
+          3,
+          "La posición: su pie en tu axila, tu rodilla de dentro cerrándole el paso y tu otro pie en su cadera marcando distancia."
+        ],
+        [
+          29,
+          "Sube la cadera y cierra el lazo, como si tu rodilla quisiera tocar tu pie."
+        ],
+        [
+          54,
+          "Con el codo mete su talón hacia dentro: con base ancha es mucho más difícil barrerlo."
+        ],
+        [
+          86,
+          "Entrada: pie por dentro de su canilla, abrazas la pierna como en un double leg y la otra pierna te atornilla debajo."
+        ],
+        [
+          125,
+          "Si agarras el segundo tobillo ya no puede dar el paso atrás: sube la cadera y empuja recto hacia atrás."
+        ],
+        [
+          184,
+          "Mientras cae, recoge tu pierna para que caiga más allá de ella; si la dejas, su peso te impide subir."
+        ],
+        [
+          224,
+          "Sin el segundo tobillo, inclínalo hacia donde no tiene apoyo y usa el pie para frenarle el paso."
+        ],
+        [
+          283,
+          "Amaga a tomar la otra pierna: suele dar un paso atrás y abrirse, y eso facilita la barrida."
+        ],
+        [
+          324,
+          "Otro objetivo es que ponga las manos en el suelo pateando arriba del muslo: de ahí te levantas o atacas la pierna."
+        ],
+        [
+          457,
+          "Resumen: barrer atrás con el segundo tobillo, barrer atrás sin él, o llevar sus manos al suelo."
+        ],
+        [
+          471,
+          "Si te saca el pie de la cadera, pásalo por debajo y engancha por dentro: sigues teniendo las mismas opciones."
+        ]
+      ]
+    },
+    "M5f9kGxBqKQ": {
+      "idioma": "es",
+      "quien": "Escuela de Grappling",
+      "puntos": [
+        [
+          24,
+          "D'arce: el brazo entra por detrás de la axila y la parte dura del antebrazo queda en el cuello. Lo más profundo que puedas."
+        ],
+        [
+          33,
+          "Cierras en tu bíceps, con la mano de arriba por encima. Si la pones abajo no funciona."
+        ],
+        [
+          72,
+          "Anaconda: al revés. Entra por el cuello, la parte blanda queda en el cuello y la dura sale por la axila."
+        ],
+        [
+          87,
+          "La anaconda se termina con un giro: escondes la cabeza hacia su ombligo y te lo pasas por encima."
+        ],
+        [
+          120,
+          "Avisa que la anaconda es de sangre y duele menos, así que el rival aguanta de más. Suelta apenas palmee."
+        ],
+        [
+          133,
+          "Cierra hacia la mitad de su tríceps, no muy arriba."
+        ],
+        [
+          142,
+          "Su defensa es llevar la mano a la oreja, como quien contesta el teléfono. Pégale ese brazo hacia adentro antes de cerrar."
+        ],
+        [
+          198,
+          "Si no estrangula del todo, camina hacia él para doblarle el cuello."
+        ],
+        [
+          297,
+          "En la D'arce, si tiene el codo muy abierto, pon presión detrás de su cabeza, voltéalo y cierra desde arriba con tu pecho sobre su brazo."
+        ],
+        [
+          363,
+          "Agarrarte sólo con la punta de los dedos resbala al apretar: necesitas todo el bíceps."
+        ]
+      ]
+    },
+    "MWMNq8DGHyo": {
+      "idioma": "en",
+      "quien": "Hermanos Ruotolo, en BJJ Fanatics",
+      "puntos": [
+        [
+          52,
+          "La muestran desde abajo, contra alguien que pasa con presión."
+        ],
+        [
+          67,
+          "Antebrazos de freno y pies sobre él para aguantar la presión, mientras controlas una muñeca."
+        ],
+        [
+          83,
+          "Déjalo seguir empujando; mientras más se vaya hacia north-south, mejor."
+        ],
+        [
+          91,
+          "Sueltas todos los frenos a la vez, te sientas y jalas su brazo hacia abajo: su propio impulso lo mete en la D'arce."
+        ],
+        [
+          120,
+          "No basta con entrar profundo y apretar: busca el filo de la muñeca contra su cuello."
+        ],
+        [
+          160,
+          "Error común: rodar sobre tu propio codo. Le quita fuerza al cierre."
+        ],
+        [
+          247,
+          "Apunta el codo, sube la otra mano lo más alto posible para clavar el filo, y recién ahí jala el codo hacia atrás."
+        ]
+      ]
+    },
+    "OWVMvV4gmIo": {
+      "idioma": "en",
+      "quien": "B-Team",
+      "puntos": [
+        [
+          9,
+          "Sale del front headlock, por ejemplo después de un sprawl."
+        ],
+        [
+          18,
+          "La mano va por el hueco de su cuello hasta la axila: con un solo brazo controlas cabeza y axila."
+        ],
+        [
+          25,
+          "Une las manos palma con palma y úsalas para pegarle el codo hacia la cara, cortando la esquina con la rodilla."
+        ],
+        [
+          41,
+          "Recién entonces pasas al agarre en el bíceps."
+        ],
+        [
+          50,
+          "Cuando rueda para defender, rueda con él con las piernas estiradas (es más rápido) y luego encoge el cuerpo."
+        ],
+        [
+          65,
+          "La rodilla de arriba bloquea su codo. Si la relajas, abre el codo y defiende."
+        ],
+        [
+          102,
+          "Camina los dedos hacia su dorsal del otro lado y retrae el codo que estrangula hacia tu cadera."
+        ]
+      ]
+    },
+    "P0cJJXW0XeE": {
+      "idioma": "en",
+      "quien": "ZombieProofBJJ",
+      "puntos": [
+        [
+          2,
+          "Todo empieza levantándole la cabeza: así le cuesta arquear y sacarte."
+        ],
+        [
+          26,
+          "Entra bajo su codo y súbelo caminando con los dedos."
+        ],
+        [
+          47,
+          "No cruza los pies por dentro de sus piernas: los deja abrazando su cadera."
+        ],
+        [
+          63,
+          "Su primer ataque es el triangle. Cuando el rival lo espera y se defiende, cambia de lado, baja la cabeza y pasa al arm triangle."
+        ],
+        [
+          104,
+          "Para desmontar mete los dos pies antes de salir al costado, para no quedar en half guard."
+        ],
+        [
+          122,
+          "Sale al costado, se acomoda y aprieta, o baja la cadera y aprieta."
+        ]
+      ]
+    },
+    "wrZCRBlAB3Y": {
+      "idioma": "en",
+      "quien": "Roger Gracie",
+      "puntos": [
+        [
+          24,
+          "Sin tela todo resbala: quédate en mount bajo, abrazando la cabeza y con las piernas por debajo."
+        ],
+        [
+          63,
+          "No intentes subirle el brazo con el tuyo. Contra alguien fuerte no sale."
+        ],
+        [
+          79,
+          "Pon su brazo sobre tu hombro: apoya la mano en el suelo y muévete hacia atrás para crear ángulo."
+        ],
+        [
+          112,
+          "Así es todo tu cuerpo el que empuja su brazo, y sube aunque resista."
+        ],
+        [
+          146,
+          "Bíceps y antebrazo detrás de su cuello, y el hombro por debajo del mentón. Sobre la cara sólo molesta."
+        ],
+        [
+          170,
+          "Mete la cabeza sin soltar el brazo. Mientras más te pegues a su axila, más aprieta."
+        ],
+        [
+          209,
+          "La mano de atrás con la palma hacia abajo, y cierras palma con palma."
+        ],
+        [
+          218,
+          "Para desmontar estira las dos piernas y saca primero el pie, así no te atrapa en half guard."
+        ],
+        [
+          242,
+          "Gira tu cadera hacia él y lleva la rodilla detrás de su cadera antes de apretar."
+        ]
+      ]
+    },
+    "2WGoiVMGvrQ": {
+      "idioma": "en",
+      "quien": "Lachlan Giles, Absolute MMA",
+      "puntos": [
+        [
+          16,
+          "Sólo para entender la mecánica. Con cinturones blancos y en la academia, deja los heel hooks para más adelante."
+        ],
+        [
+          33,
+          "Para que funcione hay que llevar la pierna al final de su rotación. Si le queda recorrido, no siente nada."
+        ],
+        [
+          63,
+          "La rotación disponible no es sólo del tobillo: suman la rodilla y la cadera."
+        ],
+        [
+          86,
+          "Con la pierna estirada, gira toda la cadera y se escapa rotando."
+        ],
+        [
+          118,
+          "Con la rodilla doblada esa rotación se puede bloquear, por ejemplo con tu rodilla."
+        ],
+        [
+          216,
+          "Si su rodilla queda por fuera de su línea media, levantar la cadera ya no lo alivia: le aumenta la presión."
+        ],
+        [
+          281,
+          "Con la rodilla hacia afuera se termina arqueando; con la rodilla hacia adentro tienes que rodar con él."
+        ]
+      ]
+    },
+    "w-W0ug7Edag": {
+      "idioma": "en",
+      "quien": "Lachlan Giles, Absolute MMA",
+      "puntos": [
+        [
+          21,
+          "Es el heel hook que lesiona más rápido. Aquí sirve para reconocerlo y saber defenderte, no para aplicarlo a principiantes."
+        ],
+        [
+          46,
+          "Antes que el talón, controla la pierna: que no libere la rodilla."
+        ],
+        [
+          87,
+          "Una pierna jala hacia atrás y la otra corta hacia abajo. Cruzar los pies y estirar deja espacio."
+        ],
+        [
+          147,
+          "Dobla su rodilla; con la rodilla doblada no la puede retirar."
+        ],
+        [
+          174,
+          "El talón no va en lo más alto de la axila ni en el pliegue del codo: se pinza entre el tríceps y las costillas, con el antebrazo."
+        ],
+        [
+          277,
+          "Para practicar, hazlo con una sola mano: el compañero tiene más tiempo para palmear."
+        ],
+        [
+          330,
+          "El talón se mueve muy poco antes de lesionar, así que casi no hay tiempo para palmear. En un armbar hay mucho más recorrido."
+        ],
+        [
+          370,
+          "Quien lo aplica tiene que cuidar tanto como quien palmea."
+        ]
+      ]
+    },
+    "mKbMqB6I9FI": {
+      "idioma": "en",
+      "quien": "Kata Jiu Jitsu",
+      "puntos": [
+        [
+          58,
+          "Se llama 50/50 porque los dos están igual: cada uno con las piernas cerradas alrededor de una pierna del otro."
+        ],
+        [
+          82,
+          "El jiu-jitsu busca posiciones con ventaja; quedarse a pelear en una posición pareja es arriesgado."
+        ],
+        [
+          127,
+          "Repasa cómo se ataca el heel hook desde ahí, para que sepas qué te buscan."
+        ],
+        [
+          209,
+          "Si quieres atacar: cierra los pies para esconder tu talón y gira la cadera hacia adentro. Eso rompe la igualdad."
+        ],
+        [
+          273,
+          "Su consejo para quien empieza es otro: no pelear ahí, sino subir la cadera y salir."
+        ],
+        [
+          322,
+          "Para salir, gira la rodilla hacia adentro, apunta los dedos del pie hacia afuera y mete la pierna más profundo mientras jalas su rodilla."
+        ],
+        [
+          348,
+          "Sube la cadera: con altura ya no es 50/50, mandas tú."
+        ],
+        [
+          422,
+          "Sobre las puntas de los pies, pasa los brazos por debajo de sus dos piernas: su cadera ya no puede pegarse a la tuya."
+        ],
+        [
+          455,
+          "Nunca te vayas de frente. Sube de costado y camina hasta separar sus piernas."
+        ],
+        [
+          502,
+          "Si no suelta, siéntate, mete la rodilla como cuña entre las caderas y saca el pie; de ahí leg drag."
+        ]
+      ]
+    },
+    "iTsa30w30O8": {
+      "idioma": "es",
+      "quien": "Escuela de Grappling",
+      "puntos": [
+        [
+          25,
+          "Postura: nunca recto. Una pierna atrás, rodillas flexionadas, y la mano de adelante abajo cuidando la pierna adelantada."
+        ],
+        [
+          93,
+          "Primera línea de defensa, la cabeza: adelante, baja y mirando al rival. Mirar al suelo te cuesta un snapdown."
+        ],
+        [
+          125,
+          "Segunda línea, las manos. Con cabeza y manos bien puestas se defienden muchísimos tiros."
+        ],
+        [
+          221,
+          "Primer ejercicio: retirar la pierna que ataca y meter esa mano como underhook."
+        ],
+        [
+          283,
+          "Tercera línea, el sprawl: sacas la pierna y golpeas con la cadera hacia él."
+        ],
+        [
+          323,
+          "No te encojas como una C: estira las piernas y carga un lado de la cadera, un poco encima y un poco adelante."
+        ],
+        [
+          352,
+          "Ejercicio: defender con las manos atrás, sólo con la cadera, al 50 %."
+        ],
+        [
+          422,
+          "Empuja su cabeza hacia abajo o hacia afuera. Con tu peso en su cabeza no recupera la postura."
+        ],
+        [
+          551,
+          "El sprawl es de reacción. Si lo haces ante una finta, lo tienes encima; hay que repetirlo mucho."
+        ],
+        [
+          631,
+          "Si no pusiste underhook, apoya los empeines en el suelo para que al jalarte resbale y no te doble las piernas."
+        ],
+        [
+          886,
+          "Sin underhook pon whizzer, o se va a tu espalda."
+        ],
+        [
+          919,
+          "Si sólo quieres salir: sprawl, manos en sus omóplatos, te apartas y te paras."
+        ]
+      ]
+    },
+    "RQf5WZNLmEA": {
+      "idioma": "en",
+      "quien": "Gordon Ryan, en BJJ Fanatics",
+      "puntos": [
+        [
+          39,
+          "Lo primero al pasar half guard es llegar pecho con pecho, contra knee shield alto, bajo o butterfly."
+        ],
+        [
+          55,
+          "El de abajo te frena con las manos en tus hombros; el más usado es el freno cruzado a un hombro."
+        ],
+        [
+          86,
+          "El problema a resolver es su pierna de arriba y los frenos de su tren superior."
+        ],
+        [
+          110,
+          "Dos salidas: pecho con pecho, o cambiar la cadera para rebasar el knee shield y agarrar por encima de su espalda."
+        ],
+        [
+          135,
+          "El agarre de arriba depende de la situación; usar el equivocado hace que te volteen."
+        ],
+        [
+          279,
+          "Cita a Roger Gracie: forzar el half guard y pasar directo a mount."
+        ],
+        [
+          296,
+          "Pecho con pecho agota al de abajo: carga tu peso mientras intenta recuperar los frenos."
+        ],
+        [
+          389,
+          "Casi todos sus pases terminan en half guard, y ahí no se apura."
+        ],
+        [
+          446,
+          "Espera a que el de abajo se equivoque y avanza sobre ese error."
+        ]
+      ]
+    },
+    "bWn-zuvqYE4": {
+      "idioma": "en",
+      "quien": "Nicky Ryan, B-Team",
+      "puntos": [
+        [
+          77,
+          "Parte con un agarre por dentro y otro por fuera cada uno, y lleva la cabeza hacia el lado de su agarre interior."
+        ],
+        [
+          95,
+          "Antes de agacharse a un lado, amaga hacia el otro: empuja, da un paso y finge ir a esa pierna."
+        ],
+        [
+          112,
+          "Cuando el rival retira la pierna, baja a una rodilla y se pasa el tríceps del rival por encima de la cabeza."
+        ],
+        [
+          120,
+          "De inmediato busca la cadera lejana, pega la oreja a su espalda y sube la otra pierna."
+        ],
+        [
+          178,
+          "Segunda opción: amaga el duck under y cambia de nivel a la pierna."
+        ],
+        [
+          192,
+          "Agarra detrás del tobillo con la cabeza por dentro de su rodilla, gira en la esquina y busca la segunda pierna."
+        ]
+      ]
+    },
+    "XuYiEclSr_0": {
+      "idioma": "es",
+      "quien": "Spanish Jiujitsu, con un cinturón negro de judo invitado",
+      "puntos": [
+        [
+          54,
+          "Derribos de judo llevados a No-Gi. Los dos que más le sirven: harai goshi y uchi mata."
+        ],
+        [
+          98,
+          "Se inician desde el overhook, que hace el papel de la mano dominante del judo."
+        ],
+        [
+          139,
+          "Idea central: carga su peso en una pierna para que por reflejo lo pase a la otra, y ahí entras."
+        ],
+        [
+          198,
+          "Para tirar hacia adelante, primero amenaza hacia atrás con un kouchi gari: se va a los talones y al corregir vuelve a las puntas."
+        ],
+        [
+          247,
+          "En jiu-jitsu nadie está obligado a empujar, así que el rival espera con el peso atrás. Por eso hay que camuflar la entrada."
+        ],
+        [
+          441,
+          "Lo que haces antes de entrar importa más que la entrada misma."
+        ],
+        [
+          500,
+          "Si el uchi mata no sale de golpe, quédate saltando sobre la pierna de apoyo y girando en círculo hasta que caiga."
+        ],
+        [
+          573,
+          "Sin mangas, el mejor agarre para estos derribos es el del tríceps."
+        ],
+        [
+          615,
+          "Hay una pelea por meter la cadera por dentro. Quien la gana, tira."
+        ],
+        [
+          726,
+          "Bloqueo y barrido no son lo mismo: en el bloqueo (sasae) cargas su peso sobre ese pie; en el barrido el pie tiene que ir sin peso."
+        ],
+        [
+          1306,
+          "Combina siempre líneas opuestas: una técnica de pierna con una de cadera, una dirección con la contraria."
+        ],
+        [
+          1666,
+          "Si está encorvado, snapdowns hasta que se enderece. Cuando se endereza, llegan los barridos y los derribos de cadera."
+        ]
+      ]
+    },
+    "4Y24Vj4ebvU": {
+      "idioma": "es",
+      "quien": "Spanish Jiujitsu, con un campeón europeo No-Gi invitado",
+      "puntos": [
+        [
+          58,
+          "Error 1: luchar con los codos abiertos. Con los codos pegados eres fuerte y no regalas el underhook ni la posición interior."
+        ],
+        [
+          175,
+          "Error 2: estirarte de más, sea con las piernas, los brazos o la cabeza. La cabeza estirada invita a la guillotine."
+        ],
+        [
+          278,
+          "Error 3: descuidar la cabeza. En el single leg, cabeza por dentro; en el double leg, cadera a un lado y cabeza al otro."
+        ],
+        [
+          490,
+          "Error 4: el agarre del pánico. Abrazar a quien te pasó la guardia no te salva: para defender se crea espacio empujando."
+        ],
+        [
+          557,
+          "Error 5: buscar la finalización antes que la posición. Un cuerpo que no se mueve es mucho más fácil de finalizar."
+        ],
+        [
+          750,
+          "Error 6: mala postura dentro de la guardia del rival. La zona media es donde te finalizan; mantén la cabeza lejos de tu cadera."
+        ],
+        [
+          921,
+          "Error 7: espalda plana en el suelo. Al defender, quédate de lado, con un solo hombro apoyado."
+        ],
+        [
+          1070,
+          "Error 8: visión de túnel con una finalización. Guillotine y Kimura también sirven para controlar y avanzar de posición."
+        ],
+        [
+          1312,
+          "Error 9: cruzar los tobillos cuando tienes la espalda. Te pueden hacer una llave al pie."
+        ],
+        [
+          1430,
+          "En ADCC la espalda vale tres puntos y sólo cuenta con los dos ganchos puestos; con triángulo de cuerpo no puntúa."
+        ],
+        [
+          1592,
+          "Error 10: no combinar. Ataca con dos técnicas hermanas, de modo que defender una abra la otra."
+        ],
+        [
+          1952,
+          "Extra: saber qué quieres romper o estrangular. En la recta de pie son los ligamentos del empeine."
+        ]
+      ]
+    },
+    "BSeTklJKUVI": {
+      "idioma": "es",
+      "quien": "Spanish Jiujitsu",
+      "puntos": [
+        [
+          7,
+          "1. Es una carrera larga. No se aprende viendo tres videos."
+        ],
+        [
+          132,
+          "2. Va a ser frustrante: siempre habrá alguien mejor, incluso con menos tiempo que tú."
+        ],
+        [
+          166,
+          "El síndrome del impostor es normal en cada cambio de cinturón. Si tu profesor te subió, respeta su decisión."
+        ],
+        [
+          281,
+          "3. No te obsesiones con las técnicas vistosas. Las luchas se ganan con lo básico, que se perfecciona toda la vida."
+        ],
+        [
+          401,
+          "4. La técnica rinde más que la nutrición, el cardio y las pesas, sobre todo en los primeros cinturones."
+        ],
+        [
+          454,
+          "Una técnica regular en el momento justo le gana a una técnica perfecta a destiempo."
+        ],
+        [
+          524,
+          "Empujar con los brazos todo el tiempo cansa. Usa las piernas."
+        ],
+        [
+          550,
+          "5. Te va a cambiar la forma de ver las cosas."
+        ],
+        [
+          637,
+          "6. Te vas a obsesionar."
+        ],
+        [
+          675,
+          "7. A casi nadie le importa si ganas o pierdes. Sirve para quitarte presión cuando compitas."
+        ],
+        [
+          803,
+          "9. Vas a descubrir lo difícil y lo bonito que es enseñar. Aprende a hacer preguntas precisas."
+        ],
+        [
+          996,
+          "Aprende a palmear rápido."
+        ],
+        [
+          1053,
+          "10. A pesar de todo, vale la pena."
+        ]
+      ]
+    },
+    "pUF8N7m-IAc": {
+      "idioma": "es",
+      "quien": "Spanish Jiujitsu",
+      "puntos": [
+        [
+          30,
+          "Empieza con una llave de pierna nueva desde half guard y 50/50. Él mismo dice que aún no conoce bien los detalles. Es avanzada: mírala por curiosidad."
+        ],
+        [
+          350,
+          "Front headlock: mano en la barbilla o manos unidas, siempre con control de cabeza y brazo."
+        ],
+        [
+          373,
+          "Desde ahí quieres girar hacia su espalda. Cuando te sigue y empuja, lo lanzas en esa dirección y llegas a la espalda o a la guillotine."
+        ],
+        [
+          496,
+          "Slide by: nace de un collar tie cuando el rival empuja. Jalas de la nuca y del bíceps, sacas la cabeza de su camino y quedas cadera con cadera, en su espalda."
+        ],
+        [
+          639,
+          "Underhook: gira la muñeca del rival para que abra el codo y entra. De ahí knee tap, y si no sale, uchi mata."
+        ],
+        [
+          775,
+          "El pase de guardia como escalera: primero pasas la línea de los pies, luego la de las rodillas y al final conectas pecho con pecho."
+        ],
+        [
+          830,
+          "Luego muestra una llave desde cross ashi. No es para principiantes."
+        ],
+        [
+          1009,
+          "Duck under desde las rodillas: controla las muñecas, amenaza un lado, suelta y pasa por debajo del otro brazo. Deja la espalda."
+        ],
+        [
+          1135,
+          "Debajo de side control, tu salvavidas es el antebrazo por delante. Si lo perdiste, recupéralo antes que cualquier otra cosa."
+        ],
+        [
+          1308,
+          "Overhook con las dos manos sobre su brazo: le quita base para los derribos de cadera."
+        ]
+      ]
+    },
+    "4HBVdF5AXc0": {
+      "idioma": "en",
+      "quien": "Andre Galvao, en BJJ Fanatics",
+      "puntos": [
+        [
+          33,
+          "Es un single leg pensado para jiu-jitsu: cuida la guillotine, el sprawl y cómo caes."
+        ],
+        [
+          110,
+          "Dos reglas suyas: evitar que el rival haga sprawl y no apoyar las rodillas en el suelo al entrar."
+        ],
+        [
+          133,
+          "Empuja fuerte su hombro con el brazo rígido y da un paso: su peso se va a la pierna de atrás y la de adelante queda liviana."
+        ],
+        [
+          181,
+          "Empuja con la mano de tu lado atrasado, para no abrirle el camino a tu propia pierna adelantada."
+        ],
+        [
+          199,
+          "Al atrapar la pierna aprieta tus rodillas alrededor de ella en vez de levantarla: descalzo, resbala."
+        ],
+        [
+          245,
+          "Postura: cabeza en su hombro y nariz en su pecho, nunca tu pecho sobre su pierna."
+        ],
+        [
+          340,
+          "No termina como en lucha, con el pecho abajo y la cabeza por fuera: en jiu-jitsu eso regala el cuello."
+        ],
+        [
+          394,
+          "Se pone a 90 grados de él, con su pierna entre las suyas, y actúa rápido para que no le enreden las piernas."
+        ],
+        [
+          441,
+          "Al girar apoya el bíceps sobre el muslo y carga peso ahí: la presión lo sienta."
+        ]
+      ]
+    },
+    "8dYzWHWrb2A": {
+      "idioma": "en",
+      "quien": "Merge Grappling",
+      "puntos": [
+        [
+          30,
+          "Con el single leg agarrado no te quedes de frente: gira hacia su espalda."
+        ],
+        [
+          54,
+          "Baja el codo por detrás de su pierna y carga la cadera de ese lado: así ya no puede girar para alejarse."
+        ],
+        [
+          78,
+          "Después planta tu rodilla detrás de su tobillo."
+        ],
+        [
+          156,
+          "Mete el hombro detrás de su muslo. Cuanto más se te sale el hombro hacia adelante, más fuerte es su whizzer."
+        ],
+        [
+          179,
+          "Sujeta la rodilla y saca su tobillo hacia afuera: carga su rodilla y su cadera y le suelta el agarre."
+        ],
+        [
+          229,
+          "Toma el pie por el empeine y súbelo encima de tu muslo; cierra el abdomen sobre la pierna para que no se salga."
+        ],
+        [
+          250,
+          "Con la pierna arriba su peso se va hacia la cabeza y el whizzer pierde fuerza."
+        ],
+        [
+          289,
+          "Error grave: no abraces su cadera, porque te vuelve a meter el whizzer."
+        ],
+        [
+          327,
+          "Lo correcto: una mano al muslo y la otra persigue el tobillo lejano; te pones de pie y giras para terminar."
+        ]
+      ]
+    },
+    "7igJLHdcg1I": {
+      "idioma": "en",
+      "quien": "Lachlan Giles, Absolute MMA",
+      "puntos": [
+        [
+          13,
+          "Lo primero es bajar el nivel. Tira double leg cuando los dos tienen la misma pierna adelante; si no, single leg."
+        ],
+        [
+          47,
+          "Al hacer contacto debes ir hacia arriba. Si te lanzas hacia abajo, su sprawl te lleva al suelo."
+        ],
+        [
+          83,
+          "Tu pie de adelante debe llegar por lo menos a la línea de su pie adelantado, y se mueve primero porque es el más rápido."
+        ],
+        [
+          107,
+          "Rodilla de adelante al suelo y cadera baja, pero el hombro hace contacto antes de que la rodilla toque."
+        ],
+        [
+          131,
+          "Une las manos abajo, a la altura de sus rodillas, para quitarle la base; arriba puede abrir las piernas."
+        ],
+        [
+          163,
+          "Sube enseguida la pierna de atrás, cabeza pegada, y corre hacia adelante en diagonal."
+        ],
+        [
+          197,
+          "Cae por fuera de sus piernas y junta sus rodillas para que no arme guardia."
+        ],
+        [
+          228,
+          "Necesita un engaño: manos por dentro, jalas su cabeza y cuando la levanta para resistir, entras."
+        ]
+      ]
+    },
+    "6M1dnqJOgEE": {
+      "idioma": "en",
+      "quien": "Kata Jiu Jitsu",
+      "puntos": [
+        [
+          32,
+          "Si vas a tomar el collar tie con la derecha, párate con el pie izquierdo adelante y la mano de adelante baja para bloquear tiros."
+        ],
+        [
+          55,
+          "La mano de atrás no entra directo a la nuca: primero toca y empuja el hombro."
+        ],
+        [
+          133,
+          "Prefiere pies cruzados (uno izquierdo adelante y el otro derecho): le quitas dos de sus tres entradas."
+        ],
+        [
+          188,
+          "Si agarras la nuca de frente, tensa el cuello y no lo mueves, peor si hay sudor."
+        ],
+        [
+          212,
+          "Empuja hasta sentir que empuja de vuelta; ahí el antebrazo va a su clavícula, sales al costado y lo desequilibras."
+        ],
+        [
+          280,
+          "Lo que haga después del desequilibrio decide tu ataque."
+        ],
+        [
+          319,
+          "Si estira la mano, bloquéale el bíceps, baja a la muñeca, gana el ángulo y arm drag a la espalda."
+        ],
+        [
+          455,
+          "Si se apoya en tu hombro: mano por dentro del bíceps, jalas, y cuando se endereza limpias el agarre y entras al double leg."
+        ],
+        [
+          514,
+          "Si gira para no darte el ángulo: duck under por debajo de su brazo."
+        ],
+        [
+          606,
+          "Si responde con su propio collar tie es lo más fácil: pasas por el costado encogiendo el hombro y vas a la espalda."
+        ]
+      ]
+    },
+    "uZt4c2yEETc": {
+      "idioma": "en",
+      "quien": "Wrestling University",
+      "puntos": [
+        [
+          16,
+          "Cuando te toma collar tie, mete el hombro por dentro, da un paso y ya tienes el underhook."
+        ],
+        [
+          41,
+          "Underhook firme: codo alto, apuntando al techo, y la mano cerrando sobre su hombro. Flojo, se escapa girando."
+        ],
+        [
+          65,
+          "Si te frena con la mano en tu hombro, golpea su codo hacia el lado y entra."
+        ],
+        [
+          106,
+          "Si pega el codo al cuerpo, toma su muñeca por dentro, jala su cabeza al lado y levanta la muñeca para abrir espacio."
+        ],
+        [
+          138,
+          "El underhook le quita la defensa de la pierna cercana: pie con pie, empujas hacia arriba y esa pierna se te viene a las manos."
+        ],
+        [
+          170,
+          "Si retrasa esa pierna, knee pick a la otra."
+        ],
+        [
+          187,
+          "Si aleja las dos, snapdown al front headlock."
+        ],
+        [
+          202,
+          "Para terminar desde ahí sube su brazo, mete tu underhook hasta su cadera lejana y controla el mentón."
+        ],
+        [
+          235,
+          "Después empuja en diagonal hacia su hombro lejano mientras traes su cabeza: caes directo en side control."
+        ]
+      ]
+    },
+    "GF-xV5NYzoo": {
+      "idioma": "es",
+      "quien": "Escuela de Grappling",
+      "puntos": [
+        [
+          9,
+          "El two-on-one es ir con tus dos manos a un solo brazo suyo, y se entra cuando te busca el collar tie."
+        ],
+        [
+          23,
+          "Entrada con la mano contraria: controlas su muñeca, miras hacia ese lado con un golpe de hombro para soltarte y la otra mano sube al brazo."
+        ],
+        [
+          46,
+          "Hombro contra hombro y presión hacia abajo, su brazo pegado a tu pecho y tu cabeza hacia él. Sin presión, saca el brazo."
+        ],
+        [
+          102,
+          "Entrada con la misma mano: golpeas su brazo hacia arriba y quedas con las dos manos ya en el bíceps."
+        ],
+        [
+          142,
+          "Las finalizaciones cambian, pero la entrada es siempre la misma: eso es lo que hay que practicar."
+        ],
+        [
+          232,
+          "Si da un tirón y deja el pie cerca, recoges ese pie y lo empujas: ankle pick."
+        ],
+        [
+          287,
+          "Si se levanta tirando hacia arriba, cambias al double leg."
+        ],
+        [
+          311,
+          "Si con la otra mano agarra la tuya, cambias a su otro tríceps y le cruzas los dos brazos: queda sin apoyo y cae con un snapdown."
+        ],
+        [
+          408,
+          "No dejes que meta el underhook: su codo debe quedar siempre delante de tu pecho."
+        ]
+      ]
+    },
+    "AISUsFmPUMA": {
+      "idioma": "en",
+      "quien": "Kata Jiu Jitsu",
+      "puntos": [
+        [
+          40,
+          "Propone el duck under como primer cambio de nivel a aprender: enseña la mecánica de un tiro y expone menos el cuello."
+        ],
+        [
+          106,
+          "En un tiro la cabeza va recta y el cuello queda a la vista. En el duck under la cabeza dibuja una U por debajo de su brazo."
+        ],
+        [
+          163,
+          "Primero empuja hasta que empuje de vuelta: ese es el mejor momento para cualquier cambio de nivel."
+        ],
+        [
+          194,
+          "Con las manos por dentro, abres la ventana levantando su brazo y haces sentadilla debajo de su empuje."
+        ],
+        [
+          227,
+          "Al agacharte cambia los pies: el de adelante va atrás y el de atrás adelante, y giras la esquina abrazando su cadera."
+        ],
+        [
+          299,
+          "El final más simple es quedarte en su espalda con el rear body lock."
+        ],
+        [
+          347,
+          "Final avanzado: enganchas la pierna por fuera, metes la cadera debajo y lo levantas."
+        ],
+        [
+          420,
+          "Si abre la base y no puedes levantarlo, mano al hombro y giras corriendo; si se dobla hacia adelante, vas a la espalda."
+        ],
+        [
+          496,
+          "Contra alguien erguido que evita el agarre: acércate hasta que te toque, mete las manos por dentro y empuja."
+        ]
+      ]
+    },
+    "e_c7G5T_ZR8": {
+      "idioma": "en",
+      "quien": "Gordon Ryan, en BJJ Fanatics",
+      "puntos": [
+        [
+          0,
+          "Lo muestra desde closed guard: el objetivo es llevar su brazo al otro lado de la línea central."
+        ],
+        [
+          58,
+          "Casi todo el resultado sale de la pelea de agarres: quien la gana domina los ataques."
+        ],
+        [
+          137,
+          "Con sus muñecas controladas, subes tu codo y empujas su mano por debajo de él, jalando con las rodillas."
+        ],
+        [
+          183,
+          "Error típico: quedar con el pecho mirando al techo. Así se endereza y saca el brazo."
+        ],
+        [
+          191,
+          "Mete el codo detrás de su tríceps y cuélgate de su cuerpo: carga tu peso y ya no puede subir la postura."
+        ],
+        [
+          222,
+          "Vale para cualquier arm drag, de pie o sentado: peso sobre su brazo y pecho girado hacia el suelo."
+        ],
+        [
+          247,
+          "Agarra alto, cerca de la axila. Más abajo, si estira el brazo, se resbala."
+        ]
+      ]
+    },
+    "coa9MpcPFew": {
+      "idioma": "en",
+      "quien": "Nicky Rod, B-Team",
+      "puntos": [
+        [
+          0,
+          "Desde el rear body lock de pie el rival casi siempre intenta caminar para alejarse."
+        ],
+        [
+          7,
+          "Pon tu pie delante de su rodilla y gira: lo llevas a apoyar las manos, luego la rodilla y por último la cadera."
+        ],
+        [
+          23,
+          "Ya en el suelo mete el primer gancho y busca el power half del lado lejano para abrirlo."
+        ],
+        [
+          63,
+          "Mantén la rodilla alta y los dedos del pie fuera del suelo hasta que sus manos toquen la lona."
+        ],
+        [
+          156,
+          "Segunda opción, levantarlo: mismo paso al frente, manos más profundas y tu cadera por debajo de la suya."
+        ],
+        [
+          197,
+          "Al levantarlo sube tu rodilla y acompáñalo en la caída: quedas pegado a su pierna y más seguro ante un contraataque."
+        ],
+        [
+          264,
+          "Si te rompe el agarre, baja el nivel y vuelve a atacar con una mano en el tobillo lejano y la otra en la cadera."
+        ]
+      ]
+    },
+    "cGLbynQGQJo": {
+      "idioma": "en",
+      "quien": "Brandon Reed BJJ",
+      "puntos": [
+        [
+          31,
+          "Traba por delante: con las manos cerradas sales al frente, enganchas su pierna y apoyas una mano al caer."
+        ],
+        [
+          54,
+          "Traba por detrás: tu pie queda plantado detrás del suyo y lo jalas por encima de tu rodilla, sin patear."
+        ],
+        [
+          72,
+          "Knee shovel: tu rodilla mete la suya hacia dentro mientras tu torso lo empuja al otro lado."
+        ],
+        [
+          96,
+          "Mat return, el que considera más efectivo: manos cerradas al costado, metes la cadera y lo bajas."
+        ],
+        [
+          120,
+          "Además de bajarlo lo cansa, y por eso tiende a quedarse en el suelo."
+        ]
+      ]
+    },
+    "cVD1I43t0g4": {
+      "idioma": "en",
+      "quien": "Dinu Bucalet BJJ",
+      "puntos": [
+        [
+          15,
+          "Detrás del rival, cierra las manos lo más apretado posible y llévalas a una de sus caderas."
+        ],
+        [
+          40,
+          "Ve hacia el lado donde tienes las manos (el lado corto): con cadera y piernas lo levantas casi sin fuerza."
+        ],
+        [
+          67,
+          "Que caiga de lado sobre la cadera; cuando intente levantarse pasas al seat belt."
+        ],
+        [
+          83,
+          "Tu cabeza va entre sus omóplatos y el brazo bien profundo."
+        ],
+        [
+          128,
+          "Si gira hacia ti, mantén el agarre, baja a sus rodillas y termina como un double leg."
+        ],
+        [
+          152,
+          "Si se aleja hacia el otro lado, deja caer tus rodillas y jálalo hacia abajo."
+        ]
+      ]
+    },
+    "dg0zT8L5nGg": {
+      "idioma": "en",
+      "quien": "TeachMeGrappling",
+      "puntos": [
+        [
+          51,
+          "Empieza golpeando la nuca con un collar tie y mete el underhook del otro lado."
+        ],
+        [
+          80,
+          "Tira de frente hacia el rival, no hacia el costado."
+        ],
+        [
+          106,
+          "Con el underhook da un pasito atrás, cambia los pies y empuja recto hacia él."
+        ],
+        [
+          155,
+          "Si se cuelga con el overhook, jala y a la vez sube fuerte el underhook: jalar y empujar al mismo tiempo lo desequilibra."
+        ],
+        [
+          174,
+          "Suele caer de espaldas, así que queda listo para pasar la guardia."
+        ]
+      ]
+    },
+    "DJ6Rs3Snjj4": {
+      "idioma": "en",
+      "quien": "Shintaro Higashi",
+      "puntos": [
+        [
+          5,
+          "Parte con pies cruzados (tu derecho contra su izquierdo) y con underhook. Es una serie segura: si fallas no regalas la espalda."
+        ],
+        [
+          38,
+          "Para ganar el underhook jala su cabeza con el otro brazo: al reaccionar deja el hueco."
+        ],
+        [
+          69,
+          "No dejes que cierre el brazo sobre tu underhook: brazo pegado y mano sobre el frente de su hombro."
+        ],
+        [
+          77,
+          "La cabeza decide. Si su frente entra por dentro de tu sien, tu hombro queda débil; pon tú la cabeza por dentro."
+        ],
+        [
+          103,
+          "Controla también su muñeca del otro lado antes de lanzar."
+        ],
+        [
+          124,
+          "Primero amenaza la pierna por dentro para moverlo, luego pasas la pierna y subes al uchi mata."
+        ],
+        [
+          180,
+          "Contra alguien atlético combina: uchi mata, y si resiste, kouchi o ankle pick a la pierna lejana."
+        ],
+        [
+          253,
+          "Con collar tie en lugar de underhook, si fallas le das la espalda. Con underhook no puede tomarla."
+        ]
+      ]
+    },
+    "EBfXDdRlXzk": {
+      "idioma": "en",
+      "quien": "TRITAC Martial Arts",
+      "puntos": [
+        [
+          24,
+          "El snapdown es pelea de manos: estar siempre pesado sobre su cabeza lo frustra y provoca errores."
+        ],
+        [
+          76,
+          "Primera forma: con la mano de adelante, el filo de la mano en la base del cráneo, lo arrastras hacia ti y caes sobre su cabeza."
+        ],
+        [
+          94,
+          "Al caer, bíceps y hombro doblan su nuca. La otra mano toma el mentón por debajo, con el pulgar en la mandíbula."
+        ],
+        [
+          117,
+          "La mano libre vigila su brazo (muñeca, codo o tríceps) para que no te agarre las piernas."
+        ],
+        [
+          125,
+          "La pierna del lado del front headlock va atrás: pesas más y no puede agarrarla."
+        ],
+        [
+          149,
+          "Su favorita: las dos manos en la cabeza y bajarla de golpe, entrando con los codos cerrados para no regalar un tiro."
+        ]
+      ]
+    },
+    "O0Wz6fbOV1I": {
+      "idioma": "en",
+      "quien": "Wrestling Reimagined",
+      "puntos": [
+        [
+          0,
+          "Los dos brazos a la vez: uno golpea la nuca y el otro la axila, tan fuerte como puedas."
+        ],
+        [
+          24,
+          "Para bajarlo del todo repite el tirón hasta que sus manos queden clavadas en la lona."
+        ]
+      ]
+    },
+    "HWpzOku7qC4": {
+      "idioma": "en",
+      "quien": "Grappling Theory",
+      "puntos": [
+        [
+          44,
+          "Front headlock: su cabeza bajo tu pecho, una mano en el mentón y la otra en el tríceps o buscando underhook."
+        ],
+        [
+          57,
+          "Hombro pesado sobre su nuca y tu cabeza baja sobre su espalda. Tres amenazas: sumisión, voltearlo o ir a la espalda."
+        ],
+        [
+          73,
+          "Primer objetivo: mantenerlo sobre rodillas y codos. Una rodilla tuya en el suelo y la otra pierna arriba para moverte."
+        ],
+        [
+          135,
+          "Vale tanto en No-Gi porque controla la postura y saca la columna de línea, sin depender de agarres de tela."
+        ],
+        [
+          176,
+          "Se llega desde casi todo: snapdown, un mal tiro del rival, pasando guardia o en un scramble."
+        ],
+        [
+          276,
+          "El guillotine con la muñeca alta, nudillos más allá de su hombro, es de los que mejor cierran."
+        ],
+        [
+          341,
+          "En el guillotine su cabeza y su cuerpo deben quedar del mismo lado que los tuyos; la pierna sobre su espalda lo impide cruzar."
+        ],
+        [
+          407,
+          "D'arce entra por la axila y sale junto al cuello. Anaconda entra por el cuello y sale por la axila."
+        ],
+        [
+          470,
+          "Si defiende el cuello con las manos, se abre voltearlo o girar a la espalda; si cuida la espalda, vuelve el cuello."
+        ]
+      ]
+    },
+    "KzEoF49h-Ic": {
+      "idioma": "en",
+      "quien": "Chewjitsu",
+      "puntos": [
+        [
+          16,
+          "Todo empieza ganando el control por dentro de sus brazos."
+        ],
+        [
+          39,
+          "Collar tie con la mano envolviendo la nuca y el codo cerrado hacia dentro, no sólo la mano apoyada."
+        ],
+        [
+          62,
+          "La otra mano baja hasta la muñeca: dedo medio y pulgar justo en la articulación."
+        ],
+        [
+          94,
+          "No retrocedas en línea recta porque te empuja. Muévete en círculo hasta que adelante el pie que quieres."
+        ],
+        [
+          118,
+          "Cuando pisa, bajas, tomas el tobillo, empujas hacia adelante y jalas el tobillo."
+        ],
+        [
+          126,
+          "En jiu-jitsu suelta la cabeza cuando se sienta: si te quedas colgado te expones a un armbar."
+        ]
+      ]
+    },
+    "Us3OqvjOgw4": {
+      "idioma": "en",
+      "quien": "Kata Jiu Jitsu",
+      "puntos": [
+        [
+          23,
+          "Para quien empieza sin base de lucha ni judo, recomienda partir por derribos de tren superior, y el primero es el body lock."
+        ],
+        [
+          66,
+          "El underhook es el agarre más fuerte del clinch; con dos tienes la posición más dominante."
+        ],
+        [
+          130,
+          "Entrada simple: codos cerrados, chocas contra él, quedas en over-under y de ahí buscas el segundo underhook."
+        ],
+        [
+          188,
+          "Cierra las manos en la espalda alta. Él va a pegar los codos y echar la cadera atrás."
+        ],
+        [
+          218,
+          "Toma ángulo hacia el lado donde está su cabeza, como si fueras a su espalda."
+        ],
+        [
+          276,
+          "El error más común es estirarse con el pecho adelante: te lanza. Avanza con la cadera."
+        ],
+        [
+          338,
+          "No lo jales hacia ti: jálate tú hacia él, cadera adentro, y queda erguido o arqueado hacia atrás."
+        ],
+        [
+          369,
+          "Final básico: saltito de cadera, tu pierna de atrás empuja la suya y lo acompañas al suelo soltando las manos."
+        ],
+        [
+          416,
+          "Si dobla el pecho hacia adelante y pesa, paso al frente y le sacas la pierna jalándola."
+        ],
+        [
+          484,
+          "Si da un paso atrás, llena el hueco con tu cadera, gira y persigue su pierna de apoyo."
+        ],
+        [
+          797,
+          "Para entrenar de pie sin miedo, lo primero es aprender a caer sin ponerse rígido."
+        ]
+      ]
+    },
+    "GYiKtPS1iRI": {
+      "idioma": "en",
+      "quien": "Earthbound Judo",
+      "puntos": [
+        [
+          0,
+          "Agarre de partida: collar tie y control de la muñeca."
+        ],
+        [
+          16,
+          "Sin tela no jalas: das un paso y llevas el peso de su cabeza hacia el pie que vas a atacar."
+        ],
+        [
+          34,
+          "Con todo su peso en ese pie, entras y lo enganchas con un gancho corto."
+        ],
+        [
+          50,
+          "Lleva su brazo cruzando su cintura, no la tuya, y con tu brazo estirado."
+        ]
+      ]
+    },
+    "_SQK1ckyNCQ": {
+      "idioma": "en",
+      "quien": "Brian Glick",
+      "puntos": [
+        [
+          27,
+          "Dos formas de kouchi: barrer un pie sin peso en la dirección de sus dedos, o bloquear poniendo tu pie detrás del suyo."
+        ],
+        [
+          65,
+          "Esta versión suma la mano: toca su rodilla para completar la caída."
+        ],
+        [
+          96,
+          "Antes del underhook gana la posición interior con manos y cabeza."
+        ],
+        [
+          126,
+          "Underhook con la mano en su hombro jalando un poco hacia abajo y el codo alto, para que no recupere el interior."
+        ],
+        [
+          184,
+          "Jálalo hacia adelante: su reacción de irse atrás es el momento de entrar."
+        ],
+        [
+          192,
+          "Al bloquear, talón abajo y dedos arriba; con los dedos abajo saca el pie con un pasito."
+        ],
+        [
+          217,
+          "Baja la cabeza por debajo de la suya para alcanzar mejor su pie."
+        ],
+        [
+          232,
+          "No barres: bloqueas, y cuando intenta sacar el pie tu mano ya espera en la rodilla."
+        ],
+        [
+          291,
+          "Al caer acorta el brazo del underhook hacia sus costillas o cadera, para no regalar un armbar o un triangle."
+        ]
+      ]
+    },
+    "snemIZSL4C0": {
+      "idioma": "en",
+      "quien": "BeyondGrappling",
+      "puntos": [
+        [
+          16,
+          "Lo usa contra quien tiene el pie izquierdo adelante; con el derecho adelante prefiere double y single leg."
+        ],
+        [
+          24,
+          "Amaga un agarre alto a la cabeza para que suba las manos."
+        ],
+        [
+          32,
+          "Baja el nivel y pasa el brazo por su cintura, quedando a 90 grados de él con tu pierna por fuera de la suya."
+        ],
+        [
+          79,
+          "Mantén las rodillas bien dobladas: erguido pierdes la fuerza."
+        ],
+        [
+          87,
+          "La otra mano va sobre su hombro o cuello, y tu pierna bloquea o engancha la parte de atrás de su rodilla."
+        ]
+      ]
+    },
+    "Z3j4q0UWvFc": {
+      "idioma": "en",
+      "quien": "Brian Glick",
+      "puntos": [
+        [
+          8,
+          "Las barridas de pie sirven sobre todo para desequilibrar, y dependen de que el rival se esté moviendo."
+        ],
+        [
+          31,
+          "Antes de barrer necesitas tres cosas: underhook, buena posición de cabeza y control de la muñeca."
+        ],
+        [
+          64,
+          "El primer ataque es un ouchi gari, con la cadera un poco girada; de frente casi no sale."
+        ],
+        [
+          93,
+          "Cuando da el paso atrás para defender, su pie de adelante queda sin peso un instante."
+        ],
+        [
+          125,
+          "Ese pie se barre con la planta de tu pie en su tobillo, empujándolo cruzado."
+        ],
+        [
+          217,
+          "Sólo funciona sobre un pie sin peso. Si está cargado, no hay barrida."
+        ]
+      ]
+    },
+    "BZbYrEONUxA": {
+      "idioma": "en",
+      "quien": "Cobrinha",
+      "puntos": [
+        [
+          16,
+          "Es para el rival que no quiere entrar a tu guardia y se mantiene lejos."
+        ],
+        [
+          33,
+          "El engaño: apoya la espalda en el suelo para invitarlo a acercarse."
+        ],
+        [
+          57,
+          "Cuando viene, usa ese impulso para sentarte y salir hacia un costado, no de frente."
+        ],
+        [
+          73,
+          "Al salir de lado lo obligas a girar la rodilla hacia tu pecho, y ahí subes con el single leg."
+        ],
+        [
+          82,
+          "Arriba, presión sobre el muslo y lo bajas con control, abriendo la base para no pasarte de largo."
+        ]
+      ]
+    },
+    "iN2-KbM6cTA": {
+      "idioma": "en",
+      "quien": "Rob Houghton BJJ",
+      "puntos": [
+        [
+          73,
+          "Desde guardia sentada busca estar siempre atacando: si esperas, te rodea y sólo defiendes."
+        ],
+        [
+          105,
+          "La meta de ese ataque es controlar una extremidad suya estirada."
+        ],
+        [
+          128,
+          "Levántate a luchar cuando el rival retrocede o no quiere entrar."
+        ],
+        [
+          206,
+          "Empujar y jalar: si empuja, úsalo para acostarte y enredarlo; si se aleja, ve hacia él."
+        ],
+        [
+          288,
+          "Cambia de lado: si protege una pierna o se apoya en tu hombro, ataca el otro brazo y la otra pierna."
+        ],
+        [
+          378,
+          "Arriba y abajo: atacar su cabeza o brazos lo endereza y deja las piernas; atacar las piernas le baja la cabeza."
+        ],
+        [
+          453,
+          "El agarre más fuerte que encontró es el two-on-one al codo: controla el brazo y le da dirección a su peso."
+        ],
+        [
+          478,
+          "Postura: cabeza por delante de la cadera, una pierna recogida y el talón clavado para que no te bajen de un tirón."
+        ],
+        [
+          683,
+          "Para subir no uses el levantamiento técnico clásico: te aleja y le regala tu pierna. Sube sobre el pie recogido."
+        ],
+        [
+          824,
+          "También se puede desde acostado, cada vez que logras que apoye las manos en el suelo."
+        ]
+      ]
+    },
+    "wvW-cQd1r64": {
+      "idioma": "en",
+      "quien": "Less Impressed More Involved BJJ",
+      "puntos": [
+        [
+          14,
+          "Empieza por el riesgo: si tu guardia sentada falla y caes de espaldas, ¿en qué guardia quieres quedar?"
+        ],
+        [
+          53,
+          "Con un pie tuyo atrapado por dentro quedas clavado en una cadera y el que pasa manda."
+        ],
+        [
+          84,
+          "Con los dos pies por fuera puedes cambiar de cadera cuando quieras: ahí mandas tú."
+        ],
+        [
+          147,
+          "Juega apoyado en una cadera con una mano en el suelo, no de frente: así tu movimiento lo obliga a caminar hacia un lado."
+        ],
+        [
+          200,
+          "El que pasa tiende a alejarse de tu pie, así que la posición de tu pie lo vuelve predecible."
+        ],
+        [
+          246,
+          "Cuando adelanta la pierna que esperabas, sube al single leg alcanzándola por dentro."
+        ],
+        [
+          262,
+          "Alcanza con el brazo contrario a tu pierna adelantada: tu cabeza queda por dentro."
+        ],
+        [
+          386,
+          "La mano libre pelea agarres: si le atas una mano, la pierna de ese lado queda más fácil."
+        ],
+        [
+          500,
+          "Controlar su mano del lado de tu pie libre también evita que te agarre ese pie."
+        ]
+      ]
+    },
+    "m-ueyJXiShY": {
+      "idioma": "en",
+      "quien": "Marcelo Garcia, en GRACIEMAG",
+      "puntos": [
+        [
+          4,
+          "Antes de entrar controla sus manos para que no te agarre él primero."
+        ],
+        [
+          11,
+          "Acércate sentado, abraza la pierna y súbela lo más alto que puedas."
+        ],
+        [
+          28,
+          "Métete debajo de su pierna: el primer gancho se queda y el segundo entra por detrás para formar la X."
+        ],
+        [
+          43,
+          "Sin agarres de tela todo tiene que hacerse con más impacto y por sorpresa: lo tumbas hacia atrás de golpe."
+        ],
+        [
+          68,
+          "Trae su pierna hacia ti antes de perder el control y levántate sin soltarla ni apoyar las manos."
+        ],
+        [
+          100,
+          "Al caer arriba, cierra la distancia enseguida."
+        ]
+      ]
+    },
+    "zNmrvurVcVE": {
+      "idioma": "en",
+      "quien": "Energia Martial Arts",
+      "puntos": [
+        [
+          49,
+          "Entrada desde single leg X: bloqueas su rodilla, levantas y tu pierna cruza hasta la cadera lejana."
+        ],
+        [
+          65,
+          "La X: un pie arriba en su cadera, el otro detrás de su rodilla, y las rodillas abiertas con tensión. Con las rodillas juntas es inestable."
+        ],
+        [
+          113,
+          "Su pierna puede ir abrazada por encima o cargada sobre tu hombro (por debajo)."
+        ],
+        [
+          153,
+          "Si te quita el pie del single leg X, no dejes caer la cadera: mantenla alta y cambia a X guard."
+        ],
+        [
+          210,
+          "Su criterio: por debajo para barrer o ir a la espalda; por encima para atacar la pierna y frenar escapes."
+        ],
+        [
+          227,
+          "El escape que más preocupa es que quite el gancho de abajo y dé el paso atrás."
+        ],
+        [
+          304,
+          "Desde butterfly: llevas sus manos al suelo, empujas la axila y te metes debajo."
+        ],
+        [
+          394,
+          "Desde half guard la señal es que apoye la pierna para hacer base: ahí te metes debajo."
+        ],
+        [
+          442,
+          "Antes de cualquier barrida, desequilibra. Parado firme en dos piernas no cae."
+        ],
+        [
+          548,
+          "Barrida de levantarte: estiras las piernas y te sientas a la vez, haces base y subes con su pierna al hombro."
+        ],
+        [
+          610,
+          "Al subir no te lances con el torso hacia él: te mete en un triangle."
+        ],
+        [
+          668,
+          "Barrida de tijera: la pierna de arriba va a un lado y la de abajo al otro, justo cuando está desequilibrado."
+        ]
+      ]
+    },
+    "gTfgJ9nNwP0": {
+      "idioma": "en",
+      "quien": "Hermanos Miyao",
+      "puntos": [
+        [
+          139,
+          "Casi no hay explicación hablada y el audio es pobre: es para mirar el movimiento. Fuera del foco de cinturón blanco."
+        ],
+        [
+          147,
+          "Mano lejos en su cadera y tu canilla bajo su rodilla para traerlo hacia ti."
+        ],
+        [
+          156,
+          "Mientras lo traes, abre la pierna y esconde tu pie."
+        ],
+        [
+          203,
+          "Pecho pegado a su espalda antes de buscar los ganchos."
+        ],
+        [
+          317,
+          "Cuida el brazo: codo adentro, porque ahí te puede atacar un kimura."
+        ],
+        [
+          444,
+          "Primero el seat belt y un gancho; después el segundo."
+        ]
+      ]
+    },
+    "ypi3ie6hKTI": {
+      "idioma": "en",
+      "quien": "John Danaher, en BJJ Fanatics",
+      "puntos": [
+        [
+          216,
+          "Primera ventaja del closed guard: controlas la distancia. En guardia abierta dependes de que él quiera acercarse."
+        ],
+        [
+          270,
+          "Segunda: tienes la iniciativa. Él casi no puede atacarte hasta que abra tu guardia."
+        ],
+        [
+          316,
+          "Tercera: tu cadera está por encima de la suya. Si sales por fuera de su codo estás a medio camino de su espalda; si lo tumbas caes montado."
+        ],
+        [
+          372,
+          "Desventaja: cuando te abre la guardia hay un instante con las dos rodillas arriba en que puede entrar a tus piernas."
+        ],
+        [
+          404,
+          "Para piernas cortas propone atar el torso con doble underhook en vez de depender del largo."
+        ],
+        [
+          467,
+          "La idea central: toda pelea desde closed guard es una pelea por la postura."
+        ],
+        [
+          539,
+          "Señales de que la ganaste: sus manos en el suelo, su cadera en el suelo, o su pecho contra el tuyo."
+        ],
+        [
+          620,
+          "Segundo paso: salir de lo neutral hacia una posición ventajosa, como quedar por fuera de sus codos o con doble underhook."
+        ],
+        [
+          857,
+          "Sin tela es difícil cerrar la guardia directo: pie en su cadera, lo desequilibras hasta que apoye la mano y ahí cierras."
+        ],
+        [
+          991,
+          "Él la enseña al final, después de half guard y butterfly, aunque es la guardia más fácil de ordenar en pasos."
+        ]
+      ]
+    },
+    "F1Nd4MmLuDk": {
+      "idioma": "en",
+      "quien": "JT Torres, en BJJ Fanatics",
+      "puntos": [
+        [
+          54,
+          "Controla los tobillos y pega sus talones a sus muslos: así sus piernas tienen menos recorrido."
+        ],
+        [
+          79,
+          "Entra con la cadera sobre tus manos, baja el pecho y mete las palmas en sus axilas."
+        ],
+        [
+          95,
+          "Quédate sobre los dedos de los pies para empujar siempre hacia él. Es lo que hace que peses."
+        ],
+        [
+          126,
+          "Decide el lado antes de pasar. Para pasar a tu derecha trabajas primero con el brazo izquierdo."
+        ],
+        [
+          134,
+          "El antebrazo baja por dentro de su muslo, con la mano en su cadera: debilita su gancho de butterfly."
+        ],
+        [
+          199,
+          "Inclínate fuerte a ese lado para girar su cadera al lado contrario de donde vas a pasar: vas un paso adelante."
+        ],
+        [
+          271,
+          "Mano sobre su hombro, pasas el talón por encima y giras al knee cut."
+        ],
+        [
+          335,
+          "Separa sus piernas: una empujada hacia afuera y la otra clavada con tu canilla. Es más fácil pelear con una que con dos."
+        ],
+        [
+          533,
+          "Tu rodilla apunta siempre hacia él; si apunta afuera, mete la rodilla o el underhook."
+        ],
+        [
+          583,
+          "Cross face con la palma en su columna y el hombro en la mandíbula, y lo traes hacia ti para que mire al otro lado."
+        ],
+        [
+          670,
+          "Al terminar, cadera con cadera y sobre los dedos de los pies, sin rodillas en el suelo."
+        ]
+      ]
+    },
+    "i9rA2rDb05k": {
+      "idioma": "en",
+      "quien": "Gordon Ryan",
+      "puntos": [
+        [
+          30,
+          "Sin tela no puedes sostener el agarre de las piernas: sólo tocas y sueltas. Lo que importa son los pies."
+        ],
+        [
+          59,
+          "Primero un paso corto hacia afuera."
+        ],
+        [
+          66,
+          "Después un paso cruzado que debe pasar la línea de su cadera. Si sólo llegas a ella no le pones presión."
+        ],
+        [
+          83,
+          "Luego pivotas para que tu rodilla apunte a su cadera lejana: así le cuesta entrar a tus piernas y tus manos quedan listas."
+        ],
+        [
+          141,
+          "Si recoge las rodillas y cierra ese lado, repite los tres pasos hacia el otro."
+        ],
+        [
+          206,
+          "Si no pasas esa línea, mantiene la guardia empujándote con los pies. Si la pasas, sólo le queda recoger las rodillas, y eso cansa mucho más."
+        ]
+      ]
+    },
+    "LGwa2fQwWYc": {
+      "idioma": "en",
+      "quien": "Lachlan Giles, Absolute MMA",
+      "puntos": [
+        [
+          60,
+          "Para que funcione hay que alejar su rodilla de su pecho; con la rodilla pegada no hay hueco."
+        ],
+        [
+          84,
+          "No dejes que ningún pie suyo toque tu torso ni tus muslos: con un pie apoyado te empuja y todo vuelve a empezar."
+        ],
+        [
+          116,
+          "Contra el brazo que te frena no vayas en línea recta: hay que hacerlo ceder."
+        ],
+        [
+          147,
+          "Tu mano no vence a su pierna. Camina, baja el nivel y empuja esa pierna con las tuyas."
+        ],
+        [
+          200,
+          "Camina hacia atrás hasta alinear tu cadera con la suya; desde ahí su brazo estirado ya no te frena."
+        ],
+        [
+          295,
+          "La pierna de arriba se controla por dentro de la canilla, cerca de la rodilla, empujando hacia afuera; nunca sobre la rodilla."
+        ],
+        [
+          435,
+          "Variante dos: si está de espaldas y cuadrado, entra directo con la rodilla sobre su abdomen."
+        ],
+        [
+          498,
+          "Variante tres: paso cruzado y vas a north-south, llevando el pecho hacia adelante para vencer sus brazos."
+        ]
+      ]
+    },
+    "iX8-uOU8xe8": {
+      "idioma": "en",
+      "quien": "BIG OSS Jiu-Jitsu",
+      "puntos": [
+        [
+          56,
+          "Contra el knee shield, lo primero es ocupar el espacio entre su codo y su rodilla."
+        ],
+        [
+          89,
+          "Cambia la base hacia sus piernas, pero sin acercar tu cuerpo a su cadera, porque ahí te toma la espalda."
+        ],
+        [
+          121,
+          "Con tu rodilla bloquea su pierna de abajo, mueve la cadera atrás y saca la pierna atrapada."
+        ],
+        [
+          280,
+          "Base de trípode: manos unidas, tu pierna pegada a la suya, subes con las rodillas juntas hasta liberar la rodilla."
+        ],
+        [
+          413,
+          "Con underhook y pecho con pecho: camina hasta poner su rodilla en el suelo, sube tu rodilla y patea para sacar el pie."
+        ],
+        [
+          485,
+          "Alternativa: con el pie libre empuja por dentro de su pantorrilla hasta soltar el tuyo."
+        ],
+        [
+          519,
+          "Si él gana el underhook: baja tu peso, mete tu propio brazo por debajo, frente al suelo y knee cut al otro lado."
+        ],
+        [
+          621,
+          "El doble underhook es de lo más fuerte contra half guard, porque no puede meterse debajo."
+        ]
+      ]
+    },
+    "taWOzL4fKBE": {
+      "idioma": "en",
+      "quien": "Adam Wardzinski, en BJJ Fanatics",
+      "puntos": [
+        [
+          0,
+          "Es su opción más segura para liberar el pie desde three-quarter mount, sin riesgo de que recupere la guardia."
+        ],
+        [
+          35,
+          "Primero asegura el underhook."
+        ],
+        [
+          42,
+          "Baja: abre la rodilla y desliza la otra pierna por debajo del nivel de su cadera."
+        ],
+        [
+          76,
+          "No puedes mirar cómo cruza las piernas, así que lo tanteas con el pie."
+        ],
+        [
+          99,
+          "Cuando encuentras un hueco, metes los dedos y con un gancho activo le separas las piernas."
+        ],
+        [
+          122,
+          "Sacas el pie hasta el suelo, traes la rodilla a su cadera y subes al mount."
+        ]
+      ]
+    },
+    "kft2AkvKhWU": {
+      "idioma": "en",
+      "quien": "Gordon Ryan, en BJJ Fanatics",
+      "puntos": [
+        [
+          39,
+          "Casi todos atacan desde mount esperando a que el de abajo se estire al escapar."
+        ],
+        [
+          90,
+          "Si el de abajo sólo quiere no ser finalizado, cierra los codos y esa espera no sirve."
+        ],
+        [
+          123,
+          "Su enfoque es deliberado: separar los brazos del cuerpo paso a paso."
+        ],
+        [
+          204,
+          "Empujar su muñeca recto hacia el suelo es chocar contra pecho y espalda, sus músculos grandes."
+        ],
+        [
+          226,
+          "Agarre cruzado, con tu palma hacia arriba: al llevar su mano hacia afuera peleas contra el hombro, que es mucho más débil."
+        ],
+        [
+          251,
+          "Puedes cruzar los dos agarres. Si arquea a un lado para recuperar una mano, se pasa de largo y clavas la otra."
+        ],
+        [
+          275,
+          "Con una mano clavada: si no reacciona, sube ese brazo sobre su cabeza con underhook; si cruza el codo para soltarse, te da la espalda."
+        ],
+        [
+          452,
+          "Sus manos empiezan ya en ese agarre: cuando el rival empuja tu cadera o tu pecho para arquear, te facilita clavarle la mano."
+        ]
+      ]
+    },
+    "sTn25xj9UGw": {
+      "idioma": "en",
+      "quien": "Nicky Ryan, B-Team",
+      "puntos": [
+        [
+          25,
+          "Hay dos escapes principales: el de codo y rodilla, y el de empujarte por encima de su cabeza. Cada uno pide otra postura tuya."
+        ],
+        [
+          124,
+          "Contra el de codo y rodilla: no lo dejes ponerse de lado. Mano apoyada junto a su cabeza, o cross face girándole la cara al otro lado."
+        ],
+        [
+          202,
+          "Contra el otro: echa tu peso hacia atrás, sobre su cadera, o levántale la cabeza con un collar tie."
+        ],
+        [
+          235,
+          "Rodillas apretadas y dedos de los pies casi juntos, sin cruzar los tobillos: cruzarlos te tira el peso hacia adelante."
+        ],
+        [
+          266,
+          "Las sumisiones nacen de subir sus codos por encima de su cabeza."
+        ],
+        [
+          353,
+          "Camina con los dedos bajo su codo; cuando no avanzas, alejas la cabeza, estiras el brazo y vuelves a bajar."
+        ],
+        [
+          450,
+          "Cuando intenta el escape de codo y rodilla despega el codo de las costillas: ahí metes la mano y luego todo el brazo."
+        ],
+        [
+          631,
+          "Con los dos codos arriba, sube una rodilla bajo su cabeza y siéntate en su pecho (S mount). Tu cadera lejos de la suya le quita el arqueo."
+        ],
+        [
+          727,
+          "Con un solo codo arriba: triangle desde mount, levantándole la cabeza para pasar la pierna."
+        ],
+        [
+          938,
+          "Arm triangle: baja primero, hombro por debajo de su mentón, cabeza apretando su tríceps, y luego desmonta con la rodilla en su cadera."
+        ]
+      ]
+    },
+    "yb6F7Dm50qw": {
+      "idioma": "en",
+      "quien": "New Concept BJJ",
+      "puntos": [
+        [
+          43,
+          "Al llegar, rodilla a su axila para subirle el brazo, y giras hasta quedar pecho con pecho."
+        ],
+        [
+          66,
+          "Brazo bajo su cabeza y hombro en la línea de su mandíbula."
+        ],
+        [
+          90,
+          "Una rodilla pegada a su cadera para que no meta la suya."
+        ],
+        [
+          123,
+          "Él quiere girar hacia ti, ganar underhook y meter antebrazo y rodilla. Tu trabajo es impedir ese giro."
+        ],
+        [
+          153,
+          "Si te empuja y mete los brazos, cruza la rodilla, entra más profundo y vuelve a acomodarte."
+        ],
+        [
+          169,
+          "Tu cadera va sobre tus talones, no encima de su pecho: así no te voltea."
+        ],
+        [
+          209,
+          "La presión viene del pecho sobre su pecho. Si la sientes poca, revisa eso antes que apretar con los brazos."
+        ]
+      ]
+    },
+    "uFGGyYJgBaM": {
+      "idioma": "en",
+      "quien": "Just Train",
+      "puntos": [
+        [
+          16,
+          "Con el rival en turtle no te quedes sobre su cabeza: ahí no hay mucho que hacer."
+        ],
+        [
+          38,
+          "Corre a su espalda por el lado donde le tienes el brazo atrapado."
+        ],
+        [
+          51,
+          "Seat belt: del lado donde estás, el brazo va sobre su hombro; del otro, bajo la axila; manos cerradas sin soltar."
+        ],
+        [
+          68,
+          "El primer gancho entra del lado del brazo que va sobre el hombro, metiendo la rodilla."
+        ],
+        [
+          121,
+          "Déjate caer siempre hacia el lado del brazo de arriba. Hacia el otro se te escapa."
+        ],
+        [
+          180,
+          "Si sigue de rodillas y ya tienes los ganchos, estira el cuerpo para aplastarlo: sin rodillas no puede girar."
+        ],
+        [
+          215,
+          "Sólo cuando deja de moverse sueltas las manos, le subes la frente y pasas el brazo al cuello."
+        ]
+      ]
+    },
+    "aXgzv2Wy9OM": {
+      "idioma": "en",
+      "quien": "Hayabusa",
+      "puntos": [
+        [
+          50,
+          "Posición del cuerpo: tus hombros alineados con los suyos y tu cabeza pegada a su hombro, no por encima de la suya."
+        ],
+        [
+          89,
+          "No cambies las manos del agarre: al cambiar le regalas la mano que estrangula."
+        ],
+        [
+          112,
+          "Espalda y hombros redondeados para más contacto, y apretando. No es una posición para descansar."
+        ],
+        [
+          144,
+          "Gira el pulgar hacia su pecho para esconder el hueso de la muñeca y entrar más fácil."
+        ],
+        [
+          191,
+          "Al entrar, la mano va lo más atrás posible, tu mentón encima de ella y tu mejilla pegada a su cara para que no gire la cabeza."
+        ],
+        [
+          252,
+          "Aprieta el codo contra su esternón: tu hombro avanza y le empuja la cabeza hacia el estrangulamiento."
+        ],
+        [
+          300,
+          "Si te quita la mano de arriba, entra la otra; controlas una muñeca suya y la llevas a su cadera."
+        ],
+        [
+          511,
+          "Si pelea tus manos sin parar, dale una muñeca que agarrar: atrapas la suya y pasas tu brazo al cuello."
+        ],
+        [
+          603,
+          "El cross face va sobre la mandíbula, no sobre la parte alta de la cara. Cuando baja tu brazo para aliviarse, queda bajo el mentón."
+        ]
+      ]
+    },
+    "l8-JI7NND3E": {
+      "idioma": "en",
+      "quien": "John Danaher, en BJJ Fanatics",
+      "puntos": [
+        [
+          40,
+          "El objetivo es cortar la sangre al cerebro, no el aire: hace efecto en segundos, mientras que sin aire se aguanta mucho más."
+        ],
+        [
+          274,
+          "Primero controla el giro: un brazo por encima del hombro y otro por debajo. Con los dos por encima gira y se escapa."
+        ],
+        [
+          399,
+          "Para entrar hace falta, entre su mentón y su pecho, un hueco del ancho de tu muñeca."
+        ],
+        [
+          448,
+          "Si baja el mentón, piensa en un cuchillo: entra primero lo más fino y después lo grueso."
+        ],
+        [
+          527,
+          "Lo más fino es el nudillo del pulgar con el puño aplanado: entra por detrás de la oreja, bajo la mandíbula."
+        ],
+        [
+          567,
+          "Luego estiras los dedos y caminas con ellos hasta que pasa la muñeca; ahí levantas y entra todo el antebrazo."
+        ],
+        [
+          657,
+          "La mano que estrangula va detrás de su nuca, no sobre su hombro, donde puede despegarla."
+        ],
+        [
+          681,
+          "No agarres tu bíceps a la vista: cruza las muñecas y lleva la segunda mano a tu propio hombro, escondida."
+        ],
+        [
+          728,
+          "Se termina rotando: tu codo pasa por encima de su hombro y usas la espalda. Apretar sólo con los brazos cansa y no vence unas manos que defienden."
+        ],
+        [
+          1112,
+          "El control arriba es entre tus dos codos y abajo entre tus dos rodillas."
+        ]
+      ]
+    },
+    "l4FWC_kYKas": {
+      "idioma": "en",
+      "quien": "Rich Castro",
+      "puntos": [
+        [
+          8,
+          "Las manos se juntan sólo para atacar; separadas sirven para manejarlo. Juntarlas antes de tiempo le da de dónde agarrarse."
+        ],
+        [
+          40,
+          "Una mano en el mentón y la otra detrás de la axila o del codo."
+        ],
+        [
+          71,
+          "El hombro va sobre su nuca, no sobre su espalda. Si cargas la espalda, se levanta como en una sentadilla."
+        ],
+        [
+          141,
+          "Baja la mano a su codo y jálalo mientras giras hacia ese lado."
+        ],
+        [
+          165,
+          "No le gusta tener el brazo estirado adelante y lo recoge: ese es el momento."
+        ],
+        [
+          174,
+          "Sueltas el codo, juntas las manos y subes el tuyo. Si hace falta, te vas a guardia para terminar."
+        ],
+        [
+          191,
+          "El antebrazo queda paralelo al suelo y la cabeza se inclina mucho al otro lado para que el codo pase arriba."
+        ]
+      ]
+    },
+    "XCiRr7TW2bk": {
+      "idioma": "en",
+      "quien": "John Danaher, en BJJ Fanatics",
+      "puntos": [
+        [
+          102,
+          "Mucha gente cree que no le sale por falta de flexibilidad. Dice que casi no influye."
+        ],
+        [
+          151,
+          "Parte con la mano que estrangula en el mentón. El problema real es la distancia entre su hombro y tu pecho."
+        ],
+        [
+          168,
+          "La mano de apoyo tiene que entrar en el espacio entre su hombro y su cuello. Si la muñeca queda por fuera del hombro, no hay high elbow."
+        ],
+        [
+          224,
+          "Mantén la cabeza adelante y empuja tu hombro de ese lado sobre su nuca, para que no pegue su hombro a tu pecho."
+        ],
+        [
+          248,
+          "Al unir las manos lleva el codo hacia atrás, así no lo tapa con el suyo."
+        ],
+        [
+          299,
+          "La clave es la cabeza: pasa de estar sobre uno de sus hombros a estar sobre el otro. Ese movimiento sube el codo."
+        ],
+        [
+          322,
+          "Engancha con un pie, y la otra pierna sube hasta tocar tu propio codo y cruza su espalda."
+        ],
+        [
+          407,
+          "Con el codo alto, aunque salte al otro lado de tus piernas, el estrangulamiento sigue."
+        ],
+        [
+          509,
+          "En un high elbow de verdad el codo termina apuntando al techo."
+        ],
+        [
+          582,
+          "Tres peleas: distancia entre su hombro y tu pecho, manos dentro del hueco de hombro y cuello, y la cabeza cambiando de hombro."
+        ]
+      ]
+    },
+    "GshEzcqlUbY": {
+      "idioma": "en",
+      "quien": "John Danaher, en BJJ Fanatics",
+      "puntos": [
+        [
+          95,
+          "Para girar al armbar su codo tiene que estar dentro de la línea de tu cadera. Con los codos pegados a las costillas no se puede."
+        ],
+        [
+          136,
+          "Regla: no intentes el armbar desde mount hasta sacar su codo por encima de la línea de sus hombros."
+        ],
+        [
+          168,
+          "Cross face y tu muñeca bajo su codo; caminas la mano hacia afuera, nunca en línea recta, guiando con el pulgar."
+        ],
+        [
+          233,
+          "Cuando no avanzas más, pasas la cabeza sobre la suya y ganas un poco más. La palma en el suelo impide que el codo regrese."
+        ],
+        [
+          306,
+          "Con el codo en tu línea media, rodilla arriba y giro hasta quedar perpendicular, sobre la línea de sus hombros."
+        ],
+        [
+          344,
+          "Para pasar la pierna sobre su cabeza, inclínate hasta tocar con la oreja tu propio muslo: esa pierna queda sin peso."
+        ],
+        [
+          361,
+          "No te sientes en el suelo hasta que la pierna del cross face esté puesta."
+        ],
+        [
+          440,
+          "Para separar sus manos no jales codo con codo: sube a su muñeca y cruza su antebrazo sobre tu pecho."
+        ],
+        [
+          528,
+          "Antes de separar, tu mano libre une su codo con tu cadera para que no gire y se salga."
+        ],
+        [
+          581,
+          "Con el brazo estirado, agarre mitad muñeca y mitad mano: un codo jala hacia abajo y el otro empuja."
+        ]
+      ]
+    },
+    "iUap4TaYVQc": {
+      "idioma": "en",
+      "quien": "Matt Arroyo",
+      "puntos": [
+        [
+          40,
+          "Al montar, primero asegura: pies enganchados bajo su cadera, tu cadera baja sobre su plexo y base ancha."
+        ],
+        [
+          90,
+          "Deja que gaste energía intentando salir. Cuando se rinde, atacas."
+        ],
+        [
+          120,
+          "No intentes levantarle el brazo a la fuerza. Tiene que subirlo él solo."
+        ],
+        [
+          158,
+          "En No-Gi lo provocas con el filo del antebrazo contra su mandíbula o con presión de hombro: sube la mano para quitárselo."
+        ],
+        [
+          222,
+          "En cuanto el codo se despega, tu rodilla sube bajo su axila, al menos al nivel de su cabeza (S mount)."
+        ],
+        [
+          257,
+          "Empuja su cabeza hacia su hombro y tu cadera contra ese hombro; el otro pie entra bajo su axila. Así el codo ya no vuelve al suelo."
+        ],
+        [
+          326,
+          "Inclina el peso sobre la rodilla de arriba para que la otra pierna quede liviana y pase sobre su cabeza."
+        ],
+        [
+          365,
+          "Rodillas juntas, talones apretados y su pulgar apuntando al techo; jalas la muñeca y subes la cadera."
+        ],
+        [
+          551,
+          "No lo apures. Es un proceso, y si saltas pasos pierdes el mount."
+        ]
+      ]
+    },
+    "p-6lmaseoGI": {
+      "idioma": "en",
+      "quien": "John Danaher, en BJJ Fanatics",
+      "puntos": [
+        [
+          59,
+          "En toda Kimura hay una mano que empuja o inmoviliza la muñeca y otra que jala."
+        ],
+        [
+          105,
+          "Conviene que mande el jalón. Si mandas con el empuje, el hombro tiene mucha holgura y no pasa nada."
+        ],
+        [
+          157,
+          "El error común es trabajar perpendicular, a la altura de su pecho: ahí su brazo no tiene tensión."
+        ],
+        [
+          199,
+          "Trabaja en diagonal: tu cadera sobre su hombro y tu cabeza hacia su cadera contraria. La llama línea de poder."
+        ],
+        [
+          314,
+          "El obstáculo es su antebrazo contra tu cadera. Gira hacia sus costillas, paso atrás y trípode para vencerlo."
+        ],
+        [
+          347,
+          "Avanza la rodilla hasta encerrar su cabeza, cruza su línea media con un paso y separa las piernas."
+        ],
+        [
+          370,
+          "Tu codo al final de la palanca. Tu codo marca hacia dónde va la fuerza."
+        ],
+        [
+          378,
+          "La cabeza se aleja de su codo. Si la tienes encima, el jalón sale débil."
+        ],
+        [
+          483,
+          "No empujes la mano: la dejas quieta en el suelo y jalas el codo. Bastan milímetros, así que aplícala despacio."
+        ]
+      ]
+    },
+    "9pjdpFCr4UI": {
+      "idioma": "en",
+      "quien": "Chewjitsu",
+      "puntos": [
+        [
+          23,
+          "Sin tela, desde closed guard se trabaja con overhooks y underhooks."
+        ],
+        [
+          39,
+          "Rompe la postura con las piernas y toma un overhook apretando por detrás de su tríceps."
+        ],
+        [
+          55,
+          "Cuando apoya la otra mano en tu abdomen para levantarse, atrapa esa muñeca con las dos manos."
+        ],
+        [
+          72,
+          "Sube la cadera y pasa la pierna por encima de ese brazo."
+        ],
+        [
+          96,
+          "Cruza su brazo, y agarra tu canilla y su cabeza a la vez antes de cortar el ángulo."
+        ],
+        [
+          120,
+          "Para terminar no jales y aprietes solamente: gira la rodilla hacia adentro y el pie hacia afuera, así trabaja el isquiotibial."
+        ],
+        [
+          136,
+          "Punta del pie hacia arriba, para proteger tu tobillo si se estira."
+        ],
+        [
+          211,
+          "Segunda entrada: empújale la muñeca al pecho y, cuando se echa atrás, pasas la pierna."
+        ],
+        [
+          220,
+          "La pierna que sale por su axila va por encima, haciendo presión hacia abajo."
+        ]
+      ]
+    }
+  },
+  "nota_claves": "Resumen propio de lo que se dice en el video, hecho leyendo sus subtítulos automáticos el 21 y 22 de diciembre de 2026. No es una transcripción y los subtítulos automáticos tienen errores: el minuto te lleva al momento exacto para comprobarlo."
+}
