@@ -222,3 +222,7 @@ button.video-mini:hover .video-play { background: #c4302b; }
 .combos li { display: grid; grid-template-columns: 150px minmax(0, 1fr) minmax(0, 1.2fr) auto; gap: 14px; align-items: center; padding: 10px 14px; border: 1px solid #3a2e38; border-radius: 10px; background: #1b161b; font-size: 14px; }
 .combos small { display: block; font-size: 11px; color: var(--color-tenue); }
 @media (max-width: 760px) { .combos li { grid-template-columns: 1fr; gap: 6px; } }
+
+.respuesta { display: grid; gap: 3px; width: 100%; text-align: left; padding: 10px 14px; border: 1px solid var(--color-linea); border-radius: 10px; background: var(--color-panel); }
+.respuesta:hover { background: var(--color-realce); }
+.respuesta[aria-pressed='true'] { border-color: #f6a8c6; background: #2a1c25; }

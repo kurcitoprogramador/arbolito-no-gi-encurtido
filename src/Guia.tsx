@@ -1,9 +1,12 @@
-import type { ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
+import Escena3D from './Escena3D'
+import { MODELOS } from './Modelo'
+import { encadenar } from './camino'
 import type { Seleccion } from './Grafo'
 import Medidor from './Medidor'
 import Visual from './Visual'
-import { fuentePorId, guias, nodoPorId, pct, sistemas, tecnicas } from './datos'
-import { canal, NOMBRE } from './anim'
+import { aristaPorId, fuentePorId, guias, nodoPorId, pct, sistemas, tecnicas, wilson } from './datos'
+import { canal, clipArista, NOMBRE } from './anim'
 import { Tarjeta } from './Video'
 
 type Ir = (s: Seleccion) => void
@@ -32,11 +35,16 @@ const Seccion = ({ titulo, children }: { titulo: string; children: ReactNode }) 
 /** Guía de una técnica. El contenido vive en data/sistemas.json. */
 export default function Guia({ ir, clave }: { ir: Ir; clave: string }) {
   const g = guias[clave]
+  const [resp, setResp] = useState(0)
+  const p1 = (x: number) => pct(Math.round(x * 10) / 10)
+  const secuencia = g.ruta ? encadenar(g.ruta.map((id) => aristaPorId.get(id)!)) : null
+  const elegida = g.respuestas[resp], clipResp = elegida?.arista ? clipArista(elegida.arista) : undefined
   return (
     <div className="mx-auto max-w-[1160px] space-y-10 px-4 py-6 lg:px-8">
       <div className="grid gap-8 lg:grid-cols-[1fr_400px]">
         <div>
           <h2 className="text-3xl font-semibold leading-tight">{g.titulo}</h2>
+          {g.alterno && <p className="mt-1 text-tenue">{g.alterno}</p>}
           <p className="mt-3 max-w-[65ch] leading-relaxed">{g.resumen}</p>
           <p className="mt-4 max-w-[65ch] text-sm leading-relaxed text-tenue"><strong className="font-semibold text-texto">{g.lectura_titulo}</strong> {g.lectura}</p>
           <button className="filtro mt-5" onClick={() => ir({ clase: 'nodo', id: g.boton_nodo })}>Ver en el árbol</button>
@@ -56,6 +64,31 @@ export default function Guia({ ir, clave }: { ir: Ir; clave: string }) {
             ))}
           </ul>
           <p className="mt-3 max-w-[70ch] text-sm text-tenue">{g.reglas_nota}</p>
+        </Seccion>
+      )}
+
+      {g.conceptos && (
+        <Seccion titulo="Los conceptos, en corto">
+          <dl className="grid gap-x-10 gap-y-4 md:grid-cols-2">
+            {g.conceptos.map(([t, x]) => <div key={t}><dt className="font-semibold">{t}</dt><dd className="mt-0.5 max-w-[58ch] text-sm leading-relaxed text-tenue">{x}</dd></div>)}
+          </dl>
+        </Seccion>
+      )}
+
+      {secuencia && (
+        <Seccion titulo="Míralo completo">
+          <div className="grid gap-6 lg:grid-cols-[minmax(0,520px)_1fr]">
+            <figure className="overflow-hidden rounded-lg border border-linea bg-fondo">
+              <Escena3D key={clave} clip={secuencia} alto={340} />
+              <figcaption className="border-t border-linea px-3 py-2 text-xs leading-snug text-tenue">Movimientos de GrappleMap (dominio público) unidos uno tras otro; puede haber saltos entre un paso y el siguiente.</figcaption>
+            </figure>
+            <div>
+              <p className="max-w-[55ch] leading-relaxed">{g.ruta_texto}</p>
+              <ol className="mt-3 max-w-[55ch] list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-tenue">
+                {g.ruta!.map((id) => <li key={id}><button className="enlace" onClick={() => ir({ clase: 'arista', id })}>{aristaPorId.get(id)!.nombre}</button></li>)}
+              </ol>
+            </div>
+          </div>
         </Seccion>
       )}
 
@@ -82,18 +115,33 @@ export default function Guia({ ir, clave }: { ir: Ir; clave: string }) {
       )}
 
       <Seccion titulo="Siguientes pasos según lo que haga el rival">
-        <ul className="divide-y divide-linea">
-          {g.respuestas.map((r) => (
-            <li key={r.reaccion} className="grid items-center gap-x-6 gap-y-2 py-3.5 md:grid-cols-[210px_1fr_210px_96px]">
-              <span className="text-sm text-tenue">{r.reaccion}</span>
-              <div><p className="font-semibold">{r.respuesta}</p><p className="text-sm text-tenue">{r.porque}</p></div>
-              <Medidor quien={NOMBRE} valor={r.tu} />
-              {r.arista
-                ? <button className="boton-mini justify-self-start" aria-label={`Ver en el árbol: ${r.respuesta}`} onClick={() => ir({ clase: 'arista', id: r.arista! })}>Ver en árbol</button>
-                : <span />}
-            </li>
-          ))}
-        </ul>
+        <p className="mb-4 max-w-[70ch] text-sm text-tenue">Toca una reacción para ver la respuesta animada.</p>
+        <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
+          <ul className="space-y-2">
+            {g.respuestas.map((r, n) => (
+              <li key={r.reaccion}>
+                <button className="respuesta" aria-pressed={n === resp} onClick={() => setResp(n)}>
+                  <span className="text-sm text-tenue">Si… {r.reaccion.charAt(0).toLowerCase() + r.reaccion.slice(1)}</span>
+                  <span className="font-semibold">{r.respuesta}</span>
+                  {n === resp && <span className="text-sm leading-relaxed text-tenue">{r.porque}</span>}
+                </button>
+              </li>
+            ))}
+          </ul>
+          <figure className="visor-fijo overflow-hidden rounded-lg border border-linea bg-fondo">
+            {clipResp
+              ? <Escena3D key={elegida.arista} clip={clipResp} alto={300} />
+              : <p className="p-6 text-sm text-tenue">Esta respuesta no tiene animación.</p>}
+            <figcaption className="space-y-2 border-t border-linea px-3 py-2.5">
+              <p className="font-semibold">{elegida.respuesta}</p>
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <Medidor quien={NOMBRE} valor={elegida.tu} />
+                {elegida.arista && <button className="boton-mini" aria-label={`Ver en el árbol: ${elegida.respuesta}`} onClick={() => ir({ clase: 'arista', id: elegida.arista! })}>Ver en árbol</button>}
+              </div>
+              {clipResp?.nota && <p className="text-xs leading-snug text-tenue">{clipResp.nota}</p>}
+            </figcaption>
+          </figure>
+        </div>
       </Seccion>
 
       <Seccion titulo="Qué tanto cansa">
@@ -114,7 +162,7 @@ export default function Guia({ ir, clave }: { ir: Ir; clave: string }) {
         <p className="mb-5 max-w-[70ch] leading-relaxed">{g.tasas_texto}</p>
         <dl className="grid gap-x-8 gap-y-6 sm:grid-cols-2 xl:grid-cols-4">
           {g.tasas.map(([k, serie, nota]) => { const e = tecnicas[k][serie]; return (
-            <div key={k + serie}><dt className="font-titulo text-2xl font-semibold">{pct(e.tasa!)}</dt><dd className="mt-1 text-sm leading-relaxed"><strong className="font-semibold">{tecnicas[k].nombre}</strong>, {e.exitos} de {e.intentos}<br /><span className="text-tenue">{nota}</span></dd></div>
+            <div key={k + serie}><dt className="font-titulo text-2xl font-semibold">{pct(e.tasa!)}</dt><dd className="mt-1 text-sm leading-relaxed"><strong className="font-semibold">{tecnicas[k].nombre}</strong>, {e.exitos} de {e.intentos}<br /><span className="text-tenue">{nota}</span><br /><span className="text-xs text-tenue">Intervalo de confianza al 95%: {p1(wilson(e.exitos!, e.intentos!)[0])} a {p1(wilson(e.exitos!, e.intentos!)[1])}{serie === 'adcc' && (MODELOS.derribo.filas.find((f) => f.k === k) ?? MODELOS.sumision.filas.find((f) => f.k === k)) ? `. Tasa ajustada: ${p1((MODELOS.derribo.filas.find((f) => f.k === k) ?? MODELOS.sumision.filas.find((f) => f.k === k))!.aj)}` : ''}</span></dd></div>
           ) })}
         </dl>
         <p className="mt-4 text-xs text-tenue">{g.tasas_pie}</p>

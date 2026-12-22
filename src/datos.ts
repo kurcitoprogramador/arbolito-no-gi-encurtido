@@ -34,6 +34,7 @@ export interface GuiaDatos {
   tasas_titulo: string; tasas_texto: string; tasas_pie: string; tasas: [string, 'adcc' | 'ibjjf', string][]
   reglas?: { org: string; estado: string; texto: string; fuente: string }[]; reglas_nota?: string; seguridad?: string[]
   practica: { titulo: string; texto: string }[]; fuentes: string[]
+  alterno?: string; ruta?: string[]; ruta_texto?: string; conceptos?: [string, string][]
 }
 export interface Tecnica {
   nombre: string; grupo: string; zona?: string; ja?: string; en?: string

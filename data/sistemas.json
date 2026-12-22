@@ -180,12 +180,12 @@
    "spanias22",
    "avellan_pipe"
   ],
-  "resumen": "Un derribo de pie que usa tu cabeza como tercer brazo. Él queda en un solo apoyo y tú conservas la postura, así que puedes insistir o cambiar de ataque sin quedar debajo.",
+  "resumen": "Un takedown de pie que usa tu cabeza como tercer brazo. Él queda en un solo apoyo, o sea, ya sin base (kuzushi hecho), y tú conservas la postura. Por eso puedes insistir o cambiar de ataque sin quedar debajo.",
   "lectura_titulo": "Qué versión es esta.",
   "boton_nodo": "single_alto",
   "visual": "single_alto",
   "tasas_titulo": "Por qué conviene encadenarlo",
-  "tasas_texto": "En ADCC, el single leg solo se completa poco. Las salidas a la cintura y a la espalda se completan mucho más. Son muestras y situaciones distintas, pero apoyan la idea de no casarse con la pierna.",
+  "tasas_texto": "En ADCC, el single leg solo se completa poco, y su intervalo de confianza es angosto porque tiene 382 intentos: esa cifra es firme. Las salidas a la cintura y a la espalda se completan mucho más. Son situaciones distintas (selection bias), pero apoyan la idea de no casarse con la pierna.",
   "tasas_pie": "ADCC 2022 y 2024, conteo independiente.",
   "tasas": [
    [
@@ -207,6 +207,47 @@
     "mat_return",
     "adcc",
     "Tu remate si llegas a su espalda."
+   ]
+  ],
+  "alterno": "Kuchiki taoshi · single leg de pie",
+  "ruta": [
+   "pie_neutral__collar_tie",
+   "collar_tie__single_alto",
+   "single_alto__top_guardia"
+  ],
+  "ruta_texto": "Desde de pie: collar tie, recoges la pierna y rematas con el dump.",
+  "conceptos": [
+   [
+    "Level change",
+    "Bajar tu cadera doblando las rodillas, con la espalda recta. En el high single es corto: no te arrodillas."
+   ],
+   [
+    "Head inside (cabeza por dentro)",
+    "Tu cabeza va entre su pecho y la pierna que agarraste, empujando hacia arriba. Con la mirada abajo le regalas la guillotine."
+   ],
+   [
+    "Shelf (la repisa)",
+    "Subir su pierna y apoyarla sobre tu muslo o tu cadera para que no pueda bajarla. Su rodilla va a tu pecho."
+   ],
+   [
+    "Run the pipe · dump",
+    "El remate clásico: das un paso en arco hacia atrás mientras tu hombro clava su muslo hacia abajo. Su cadera cae al piso."
+   ],
+   [
+    "Kosoto gari al pie de apoyo",
+    "Cuando salta en una pierna, siegas por fuera el único pie que le queda. Es el remate de judo para esta posición."
+   ],
+   [
+    "Whizzer",
+    "Su overhook apretando hacia abajo tu brazo. Es la defensa clásica. Te abre el bodylock y el kosoto gari."
+   ],
+   [
+    "Sprawl",
+    "Sus piernas se van atrás y su cadera cae sobre tu cabeza. Con la cabeza arriba y por dentro es mucho más difícil que te lo haga."
+   ],
+   [
+    "Chain wrestling",
+    "No casarte con un remate. Si a los dos o tres segundos no sale, cambias: cintura, espalda o front headlock."
    ]
   ]
  },
@@ -566,7 +607,7 @@
  ],
  "ankle_lock": {
   "titulo": "Straight ankle lock desde ashi garami",
-  "resumen": "Una llave recta de tobillo: tu antebrazo va detrás de su tendón de Aquiles y tu cadera estira su pie. Es la primera llave de pierna que se enseña y la base de todo el juego de piernas.",
+  "resumen": "Una llave recta de tobillo: el filo de tu muñeca hace de fulcrum (punto de apoyo) detrás de su tendón de Aquiles y tu cadera estira su pie en plantar flexion. Es la primera llave de pierna que se enseña y la base de todo el juego de piernas.",
   "lectura_titulo": "Lo que debes saber antes.",
   "lectura": "En los ADCC Open la llave recta de tobillo es legal para adultos y masters en todos los niveles, según la tabla oficial de técnicas (revisión 12.26). Tu academia trabaja con reglas ADCC, así que esa es la referencia. No existen estadísticas de cinturón blanco: las cifras de esta página son de competidores de élite.",
   "boton_nodo": "enredo_piernas",
@@ -700,7 +741,7 @@
    }
   ],
   "tasas_titulo": "Qué dicen los números",
-  "tasas_texto": "Entre cinturones negros, la llave recta se intenta mucho y casi nunca termina el combate. Ahí sirve sobre todo para obligar al rival a moverse. Contra principiantes que no conocen la defensa suele funcionar mejor, pero eso es experiencia de academia, no un dato medido.",
+  "tasas_texto": "Entre cinturones negros, la straight ankle lock se intenta mucho y casi nunca termina el combate: ahí sirve sobre todo para obligar al rival a moverse. Fíjate en el intervalo de confianza: incluso en el mejor caso, en élite no pasa de 16%. Contra principiantes que no conocen la defensa suele funcionar mejor, pero eso es experiencia de academia, no un dato medido.",
   "tasas_pie": "Conteos independientes de ADCC 2022 y 2024 y de finales de cinturón negro en IBJJF No-Gi 2024 a 2026.",
   "tasas": [
    [
@@ -783,6 +824,47 @@
    "andreato13",
    "piekarski26",
    "adcc_tabla"
+  ],
+  "alterno": "Akiresu ken gatame · la llave al tendón de Aquiles",
+  "ruta": [
+   "guardia_abierta__slx",
+   "slx__enredo_piernas",
+   "enredo_piernas__fin_pierna_3"
+  ],
+  "ruta_texto": "Desde tu open guard: entras a single leg X, lo sientas en ashi garami y terminas.",
+  "conceptos": [
+   [
+    "Ashi garami",
+    "Enredo de piernas alrededor de una pierna suya. Es la posición; la llave viene después. Sin posición no hay llave."
+   ],
+   [
+    "Knee line (línea de la rodilla)",
+    "Si su rodilla sale de entre tus piernas, se escapó. Tus rodillas aprietan por encima de la suya, cerca de su cadera."
+   ],
+   [
+    "Fulcrum (punto de apoyo)",
+    "El filo del hueso de tu muñeca, pegado a su tendón de Aquiles y lo más cerca del talón que puedas. Más arriba, en la pantorrilla, sólo aprietas músculo."
+   ],
+   [
+    "Plantar flexion",
+    "El movimiento que fuerza la llave: la punta de su pie se va hacia abajo mientras tu cadera empuja. Por eso sus dedos van atrapados en tu axila."
+   ],
+   [
+    "Boot (la bota)",
+    "Su defensa número uno: flexiona el pie hacia arriba (dorsiflexion) y empuja el talón como si se calzara una bota. Tu respuesta es subir el agarre y terminar boca abajo."
+   ],
+   [
+    "Belly-down finish",
+    "Terminar girando boca abajo. Le quita espacio para la bota y suma el peso de tu cuerpo a la palanca."
+   ],
+   [
+    "Reaping",
+    "Cruzar tu pierna de afuera por encima de su cadera hacia adentro. Tuerce su rodilla. Aquí no se usa."
+   ],
+   [
+    "Tap temprano",
+    "En las llaves de pierna el dolor avisa tarde. Se toca cuando ya no puedes sacar el pie, no cuando duele."
+   ]
   ]
  },
  "adcc": {

@@ -45,6 +45,7 @@ for (const e of edges) {
 for (const id of ids) if (!conectados.has(id)) falla(`Nodo sin conexiones: ${id}`)
 for (const e of edges) if (e.desgaste) for (const k of ['tu', 'rival']) if (![1, 2, 3, 4, 5].includes(e.desgaste[k])) falla(`${e.id}: desgaste inválido`)
 const guias = [sis.single_alto, sis.ankle_lock]
+for (const g of guias) for (const id of g.ruta ?? []) if (!idsE.has(id)) falla(`Guía ${g.titulo}: la ruta usa una arista inexistente (${id})`)
 for (const g of guias) {
   for (const r of g.respuestas) if (r.arista !== null && !idsE.has(r.arista)) falla(`Guía: no existe la arista ${r.arista}`)
   if (!ids.has(g.boton_nodo)) falla(`Guía: no existe el nodo ${g.boton_nodo}`)
