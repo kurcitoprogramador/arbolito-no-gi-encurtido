@@ -1,4 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react'
+import { alterno } from './Modelo'
 import Escena3D from './Escena3D'
 import { caminoHasta, encadenar } from './camino'
 import { CATEGORIAS, type Seleccion } from './Grafo'
@@ -131,6 +132,7 @@ function DetalleArista({ a, filtros, ir, ruta }: { a: Arista; filtros: Filtros; 
           {a.actor === 'rival' && <span className="insignia">Acción del rival</span>}
         </div>
         <h2 className="text-2xl font-semibold leading-tight">{a.nombre}</h2>
+        {alterno(a.tecnica) && <p className="-mt-1 text-sm text-tenue">{alterno(a.tecnica)}</p>}
         <p className="mt-1 text-sm text-tenue">
           De <button className="enlace" onClick={() => ir({ clase: 'nodo', id: a.source })}>{origen.nombre}</button> a{' '}
           <button className="enlace" onClick={() => ir({ clase: 'nodo', id: a.target })}>{destino.nombre}</button>

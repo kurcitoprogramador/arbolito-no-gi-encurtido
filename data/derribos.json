@@ -1071,5 +1071,54 @@
    ]
   ],
   "nota": "Se usa el nombre japonés sólo donde hay uno establecido en judo. Mat return, duck under, arm drag, snapdown y bodylock no tienen uno, y no se inventó."
+ },
+ "combos": {
+  "titulo": "Renraku waza: si falla una, sigue la otra",
+  "texto": "Un ataque solo casi nunca entra. Lo que entra es el segundo, porque su reacción al primero te abre la puerta. Esto es action-reaction: amenazas, lees qué hace y rematas por donde se abrió.",
+  "lista": [
+   [
+    "Snapdown",
+    "Se endereza y sube la cabeza",
+    "Underhook y bodylock: al subir te regala la cintura.",
+    "underhook__bodylock"
+   ],
+   [
+    "Ouchi gari",
+    "Saca la pierna y da un paso atrás",
+    "Kouchi gari al pie que le quedó adelante.",
+    "collar_tie__control_lateral_2"
+   ],
+   [
+    "Kouchi gari",
+    "Retira el pie y se queda parado derecho",
+    "High single leg: bajas de nivel a esa misma pierna.",
+    "collar_tie__single_alto"
+   ],
+   [
+    "De ashi barai",
+    "Levanta el pie y lo vuelve a apoyar con peso",
+    "Osoto gari a esa pierna, que ahora sí carga peso.",
+    "collar_tie__control_lateral_3"
+   ],
+   [
+    "High single leg",
+    "Te mete whizzer y recarga su peso en ti",
+    "Kosoto gari al pie de apoyo.",
+    "overhook_rival__control_lateral"
+   ],
+   [
+    "Underhook",
+    "Aprieta el codo para que no llegues a su cintura",
+    "Duck under por debajo de ese brazo y sales a su espalda.",
+    "underhook__espalda_pie"
+   ],
+   [
+    "Arm drag",
+    "Gira para volver a encararte",
+    "Ouchi gari: su peso ya viene hacia ti.",
+    "dos_en_uno__top_guardia"
+   ]
+  ],
+  "nota": "Las combinaciones son criterio propio, a partir de cómo se encadenan estas técnicas en judo y wrestling. No hay conteos por combinación."
  }
 }

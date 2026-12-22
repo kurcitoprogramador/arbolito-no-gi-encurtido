@@ -41,7 +41,9 @@ Con eso también se comparan técnicas de frente: que el bodylock termine más q
 python scripts/modelo_bayes.py
 ```
 
-En la app lo ves en el capítulo de derribos. Las sumisiones y la pestaña Estadísticas muestran la tasa simple y su rango.
+En sumisiones el promedio del grupo sale 17.3% y `kappa` 20.5.
+
+En la app lo ves en dos sitios. El capítulo de derribos enseña la tasa ajustada de cada derribo. La pestaña Estadísticas trae dos tablas, una de derribos y otra de sumisiones, con la tasa, su rango y la tasa ajustada. Ahí mismo están los "duelos", que dicen qué tan seguro es que una técnica rinda más que otra: por ejemplo, que el rear naked choke (*hadaka jime*) termine más que la guillotine sale con más de 99%, y que el kouchi gari supere al de ashi barai se queda en 73%, o sea, no se puede decir.
 
 ## 3. El árbol
 

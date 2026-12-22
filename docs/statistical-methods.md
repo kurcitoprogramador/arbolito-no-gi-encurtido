@@ -37,7 +37,9 @@ The same posteriors give direct comparisons, such as the probability that bodylo
 python scripts/modelo_bayes.py
 ```
 
-In the app, the takedown chapter shows the modelled rates. Submissions and the Statistics tab show the raw rate and its Wilson interval.
+For submissions the fitted prior is `mu` = 17.3% and `kappa` = 20.5; for takedowns, 22.8% and 10.4.
+
+In the app, the takedown chapter shows the modelled rate of each takedown. The Statistics tab has two tables, one for takedowns and one for submissions, with the raw rate, its Wilson interval and the posterior mean, plus pairwise comparisons ("duels") that give the posterior probability that one technique has a higher underlying rate than another. For example, rear naked choke (*hadaka jime*) over guillotine comes out above 99%, while kouchi gari over de ashi barai is only 73%, which the app reports as inconclusive.
 
 ## 3. Decision graph
 

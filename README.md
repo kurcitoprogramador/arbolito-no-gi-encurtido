@@ -42,7 +42,7 @@ Elige una sumisión y mira el camino completo, desde que están de pie, en una s
 
 ### Ponerte a prueba
 
-El test te muestra un movimiento y te pregunta cómo se llama o qué harías ahí. Lo que ya sabes te lo pregunta cada vez menos; lo que fallas vuelve pronto. Eso es *spaced repetition*, repaso espaciado. También se fija en qué técnicas confundes entre sí y te las vuelve a poner juntas.
+El test te muestra un movimiento y te pregunta cómo se llama o qué harías ahí. Lo que ya sabes te lo pregunta cada vez menos; lo que fallas vuelve pronto. Eso es *spaced repetition*, repaso espaciado. Hay una categoría sólo para emparejar el nombre en japonés con el inglés. También se fija en qué técnicas confundes entre sí y te las vuelve a poner juntas.
 
 <img src="docs/img/test.png" alt="Pregunta del test con una animación 3D y cuatro alternativas" width="100%">
 
@@ -99,6 +99,7 @@ Lo que se saca de ahí:
 
 - **El bodylock termina más que el single leg**, y el modelo está casi seguro: más de 99.9% de probabilidad. Lo curioso es que el single leg se intenta casi ocho veces más.
 - **El duck under promete, pero falta verlo más.** El modelo lo baja a 30.9% y deja un rango enorme.
+- **Las combinaciones cuentan.** El capítulo de derribos tiene una sección de *renraku waza* (連絡技): amenazas con una técnica y rematas con otra según cómo reaccione. Esas son criterio propio, no salen de conteos.
 
 Ojo: son números de gente de élite. No te dicen cuánto te va a salir a ti el martes en la academia. Si quieres ver cómo funciona por dentro, está [explicado aquí](docs/metodos-estadisticos.md).
 

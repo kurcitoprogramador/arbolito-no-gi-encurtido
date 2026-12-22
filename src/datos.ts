@@ -112,5 +112,15 @@ export function contraccion(lista: { x: number; n: number }[]) {
     if (!movio) paso /= 2
   }
   const m = Math.exp(lk)
-  return { base: 100 * mu, m, ajustada: (x: number, n: number) => (100 * (x + m * mu)) / (n + m) }
+  return { base: 100 * mu, m, ajustada: (x: number, n: number) => (100 * (x + m * mu)) / (n + m), posterior: (x: number, n: number): [number, number] => [x + m * mu, n - x + m * (1 - mu)] }
+}
+/** Probabilidad de que la tasa real de A sea mayor que la de B, con posteriores Beta independientes (integración en rejilla). */
+export function probMayor([a1, b1]: [number, number], [a2, b2]: [number, number]): number {
+  const N = 4000, dens = (x: number, a: number, b: number) => Math.exp((a - 1) * Math.log(x) + (b - 1) * Math.log(1 - x) + lgamma(a + b) - lgamma(a) - lgamma(b))
+  let cdfB = 0, total = 0, norma = 0
+  for (let i = 0; i < N; i++) {
+    const x = (i + 0.5) / N, fa = dens(x, a1, b1), fb = dens(x, a2, b2)
+    total += fa * (cdfB + fb / 2); cdfB += fb; norma += fa
+  }
+  return total / (norma * cdfB)
 }

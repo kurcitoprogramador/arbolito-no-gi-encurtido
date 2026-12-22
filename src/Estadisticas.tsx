@@ -1,12 +1,13 @@
 import { useState, type ReactNode } from 'react'
 import { Bar, BarChart, CartesianGrid, Cell, LabelList, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import Ejemplo from './Ejemplo'
+import { Bosque, Duelos } from './Modelo'
 import type { Seleccion } from './Grafo'
 import { NIVELES, SERIES, fuentePorId, fuentes, intervalo, muestraBaja, num, pct, stats, tecnicas, type Nivel, type Serie } from './datos'
 
-const TENUE = '#a3adad', REJILLA = '#2f3738', SUPERFICIE = '#171b1c'
-const EXITO = SERIES.adcc.color, FALLO = '#3d4849'
-const RESULTADOS = { sumision: { nombre: 'Sumisión', color: '#e24d8b' }, puntos: { nombre: 'Puntos', color: '#8896d8' }, otros: { nombre: 'Decisión y otros', color: '#5a6667' } }
+const TENUE = '#b5a8b0', REJILLA = '#382d36', SUPERFICIE = '#1b161b'
+const EXITO = SERIES.adcc.color, FALLO = '#483944'
+const RESULTADOS = { sumision: { nombre: 'Sumisión', color: '#e24d8b' }, puntos: { nombre: 'Puntos', color: '#8896d8' }, otros: { nombre: 'Decisión y otros', color: '#6b5a66' } }
 const eje = { stroke: TENUE, fontSize: 12, tickLine: false, axisLine: false } as const
 const leyenda = (v: string) => <span style={{ color: TENUE, fontSize: 12.5 }}>{v}</span>
 
@@ -113,7 +114,7 @@ const tasas = (datos: Fila[], abrir: Abrir) => (
     <YAxis type="category" dataKey="tecnica" width={176} interval={0} {...eje} tick={marca(datos, abrir)} />
     <Tooltip cursor={cursor} content={(p) => <Globo active={p.active} payload={p.payload as never} render={globoTecnica} />} />
     <Bar dataKey="tasa" name="Tasa de éxito" fill={EXITO} radius={[0, 4, 4, 0]} barSize={16} isAnimationActive={false} onClick={alClic(abrir)}>
-      <LabelList dataKey="tasa" position="right" fill="#edefec" fontSize={12} formatter={(v: unknown) => pct(v as number)} />
+      <LabelList dataKey="tasa" position="right" fill="#f4eef1" fontSize={12} formatter={(v: unknown) => pct(v as number)} />
     </Bar>
   </BarChart>
 )
@@ -163,7 +164,7 @@ export default function Estadisticas({ ir }: { ir: (s: Seleccion) => void }) {
           grafico={
             <BarChart data={resultados} layout="vertical" margin={{ left: 0, right: 16 }}>
               <XAxis type="number" domain={[0, 100]} ticks={[0, 25, 50, 75, 100]} unit="%" {...eje} />
-              <YAxis type="category" dataKey="evento" width={128} {...eje} stroke="#edefec" />
+              <YAxis type="category" dataKey="evento" width={128} {...eje} stroke="#f4eef1" />
               <Tooltip cursor={cursor} content={(p) => <Globo active={p.active} payload={p.payload as never} render={(f) => <><strong>{f.evento}</strong>, {f.combates} combates<br />Sumisión: {f.sumision}<br />Puntos: {f.puntos}<br />Otros: {f.otros}<br /><span className="text-tenue">{f.nota}</span></>} />} />
               <Legend formatter={leyenda} iconType="circle" iconSize={9} itemSorter={null} />
               {(['sumision', 'puntos', 'otros'] as const).map((k) => (
@@ -181,7 +182,7 @@ export default function Estadisticas({ ir }: { ir: (s: Seleccion) => void }) {
             <BarChart data={ufc} layout="vertical" margin={{ left: 0, right: 48 }} barGap={2}>
               <CartesianGrid horizontal={false} stroke={REJILLA} />
               <XAxis type="number" unit="%" {...eje} />
-              <YAxis type="category" dataKey="tecnica" width={150} interval={0} {...eje} stroke="#edefec" />
+              <YAxis type="category" dataKey="tecnica" width={150} interval={0} {...eje} stroke="#f4eef1" />
               <Tooltip cursor={cursor} content={(p) => <Globo active={p.active} payload={p.payload as never} render={(f) => <><strong>{f.tecnica}</strong>{CIRCUITOS.map(([k, n]) => <span key={k}><br />{n}: {pct(f[k] as number)}</span>)}</>} />} />
               <Legend formatter={leyenda} iconType="circle" iconSize={9} itemSorter={null} />
               {CIRCUITOS.map(([k, n, c]) => (
@@ -199,7 +200,7 @@ export default function Estadisticas({ ir }: { ir: (s: Seleccion) => void }) {
             <BarChart data={reparto} layout="vertical" margin={{ left: 0, right: 44 }} barGap={2}>
               <CartesianGrid horizontal={false} stroke={REJILLA} />
               <XAxis type="number" unit="%" {...eje} />
-              <YAxis type="category" dataKey="tecnica" width={150} interval={0} {...eje} stroke="#edefec" />
+              <YAxis type="category" dataKey="tecnica" width={150} interval={0} {...eje} stroke="#f4eef1" />
               <Tooltip cursor={cursor} content={(p) => <Globo active={p.active} payload={p.payload as never} render={(f) => <><strong>{f.tecnica}</strong>{series.map((s) => <span key={s}><br />{SERIES[s].nombre}: {f[s] === null ? 'sin dato' : pct(f[s] as number)}</span>)}</>} />} />
               <Legend formatter={leyenda} iconType="circle" iconSize={9} itemSorter={null} />
               {series.map((s) => (
@@ -217,15 +218,37 @@ export default function Estadisticas({ ir }: { ir: (s: Seleccion) => void }) {
             <BarChart data={tasaVista} layout="vertical" margin={{ left: 0, right: 48 }}>
               <CartesianGrid horizontal={false} stroke={REJILLA} />
               <XAxis type="number" domain={[0, 60]} unit="%" {...eje} />
-              <YAxis type="category" dataKey="evento" width={150} interval={0} {...eje} stroke="#edefec" />
+              <YAxis type="category" dataKey="evento" width={150} interval={0} {...eje} stroke="#f4eef1" />
               <Tooltip cursor={cursor} content={(p) => <Globo active={p.active} payload={p.payload as never} render={(f) => <><strong>{f.evento}</strong><br />{f.sumisiones} de {f.combates} combates<br /><span className="text-tenue">{NIVELES[f.nivel as Nivel]}</span></>} />} />
               <Bar dataKey="tasa" radius={[0, 4, 4, 0]} barSize={20} isAnimationActive={false}>
                 {tasaVista.map((r) => <Cell key={r.evento as string} fill={SERIES[r.serie as Serie].color} />)}
-                <LabelList dataKey="tasa" position="right" fill="#edefec" fontSize={12} formatter={(v: unknown) => pct(v as number)} />
+                <LabelList dataKey="tasa" position="right" fill="#f4eef1" fontSize={12} formatter={(v: unknown) => pct(v as number)} />
               </Bar>
             </BarChart>
           } />
       </div>
+
+      <section className="border-t border-linea pt-6" aria-labelledby="modelo-titulo">
+        <h2 id="modelo-titulo" className="text-2xl font-semibold">El modelo: qué tan en serio tomar cada cifra</h2>
+        <p className="mt-2 max-w-[78ch] leading-relaxed text-tenue">Una tasa con 7 intentos no vale lo mismo que una con 382. Aquí cada técnica lleva su <strong className="font-medium text-texto">confidence interval</strong> (intervalo de confianza de Wilson al 95%) y una <strong className="font-medium text-texto">tasa ajustada</strong> con un modelo beta-binomial (empirical Bayes), que jala hacia el promedio del grupo a las técnicas con pocos intentos. Todo se calcula aquí mismo con los conteos de ADCC 2022 y 2024, que son de élite. Toca un nombre para ver el ejemplo real.</p>
+        <div className="mt-6 grid gap-x-10 gap-y-10 2xl:grid-cols-2">
+          <div>
+            <h3 className="mb-3 text-lg font-semibold">Derribos <span className="text-sm font-normal text-tenue">· tachi waza</span></h3>
+            <Bosque grupo="derribo" abrir={setEjemplo} />
+          </div>
+          <div>
+            <h3 className="mb-3 text-lg font-semibold">Sumisiones <span className="text-sm font-normal text-tenue">· shime waza y kansetsu waza</span></h3>
+            <Bosque grupo="sumision" abrir={setEjemplo} />
+          </div>
+        </div>
+        <h3 className="mt-10 text-lg font-semibold">Duelos: ¿de verdad una rinde más que la otra?</h3>
+        <p className="mt-2 max-w-[78ch] text-sm leading-relaxed text-tenue">Probabilidad, según el modelo, de que la tasa real de la primera sea mayor que la de la segunda. Cerca de 50% significa que los datos no alcanzan para decidir. Ojo con el selection bias: el modelo compara tasas, no dice que una técnica sea mejor en cualquier momento, porque cada una se intenta en situaciones distintas.</p>
+        <div className="mt-4 grid gap-x-10 gap-y-6 lg:grid-cols-2">
+          <Duelos grupo="derribo" pares={[['bodylock', 'single_leg'], ['mat_return', 'bodylock'], ['double_leg', 'single_leg'], ['duck_under', 'single_leg'], ['kosoto_gari', 'kouchi_gari'], ['kouchi_gari', 'deashi_barai']]} />
+          <Duelos grupo="sumision" pares={[['rnc', 'guillotina'], ['rnc', 'armbar'], ['armbar', 'triangulo'], ['kneebar', 'ankle_lock'], ['heel_hook_ext', 'ankle_lock'], ['darce', 'anaconda']]} />
+        </div>
+        <p className="mt-4 max-w-[78ch] text-xs leading-relaxed text-tenue">Límites: los intentos de un mismo atleta no son independientes y el modelo no ajusta por rival ni por categoría, así que la incertidumbre real es mayor. No hay datos de cinturones blancos. La straight ankle lock sale baja en élite porque todos la defienden; en cinturón blanco no hay conteos, y su lugar en la app es por seguridad y simpleza, que es criterio propio.</p>
+      </section>
 
       <section className="border-t border-linea pt-5">
         <h2 className="mb-1 text-lg font-semibold">Fuentes</h2>

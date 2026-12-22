@@ -149,8 +149,8 @@ function Lienzo({ filtros, seleccion, elegir, enfoque }: Props) {
       onNodeClick={(_, n) => { if (n.type !== 'posicion') return; setPanorama(false); elegir({ clase: 'nodo', id: n.id }); centrar(n.id) }} onEdgeClick={(_, e) => { setPanorama(false); elegir({ clase: 'arista', id: e.id }) }}>
       <Background color="#242b2c" gap={28} />
       <Controls showInteractive={false} showFitView={false} position="bottom-left" />
-      <MiniMap pannable zoomable position="bottom-right" className="mapa" style={{ width: 170, height: 108 }} bgColor="#171b1c" maskColor="#0e1112b0"
-        nodeColor={(n) => (n.type !== 'posicion' ? 'transparent' : (n.data as DatosNodo).elegido ? '#f2f0ea' : (n.data as DatosNodo).apagado ? '#333c3d' : '#7b8788')} />
+      <MiniMap pannable zoomable position="bottom-right" className="mapa" style={{ width: 170, height: 108 }} bgColor="#1b161b" maskColor="#120e12b0"
+        nodeColor={(n) => (n.type !== 'posicion' ? 'transparent' : (n.data as DatosNodo).elegido ? '#f2f0ea' : (n.data as DatosNodo).apagado ? '#3f323c' : '#7b8788')} />
       <Panel position="top-left">
         <button className="boton-mini" aria-pressed={panorama} onClick={() => { setPanorama(true); window.setTimeout(() => void flujo.fitView({ padding: 0.03, duration: 350 }), 80) }}>Ver todo</button>
         {panorama && <span className="ml-2 rounded-md bg-fondo/80 px-2 py-1 text-xs text-tenue">Toca una posición para ver sus opciones</span>}

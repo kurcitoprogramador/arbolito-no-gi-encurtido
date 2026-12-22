@@ -5,7 +5,7 @@ import { aristaPorId, aristas, guias, nodoPorId, nodos, tecnicas, type Arista } 
 import { CATEGORIAS, type Seleccion } from './Grafo'
 import { LENTA_MS, borrar, confundidaCon, estadoDe, leer, pares, persistente, registrar, sesion, type Estado } from './aprendizaje'
 
-type Clase = 'nombre' | 'posicion' | 'situacion'
+type Clase = 'nombre' | 'posicion' | 'situacion' | 'idioma'
 interface Pregunta {
   id: string; clase: Clase; zona: string; contexto: string; pregunta: string
   clip?: Clip; clipNota?: string
@@ -17,10 +17,10 @@ interface Pregunta {
 }
 
 const TAM = 12
-const CLASES: [Clase | 'todo', string][] = [['todo', 'Todo mezclado'], ['nombre', 'Nombres de técnicas'], ['posicion', 'Nombres de posiciones'], ['situacion', '¿Qué hago ahora?']]
-const ETIQUETA: Record<Clase, string> = { nombre: 'Nombre de la técnica', posicion: 'Nombre de la posición', situacion: 'Situación' }
+const CLASES: [Clase | 'todo', string][] = [['todo', 'Todo mezclado'], ['nombre', 'Nombres de técnicas'], ['posicion', 'Nombres de posiciones'], ['situacion', '¿Qué hago ahora?'], ['idioma', 'Japonés e inglés']]
+const ETIQUETA: Record<Clase, string> = { nombre: 'Nombre de la técnica', posicion: 'Nombre de la posición', situacion: 'Situación', idioma: 'Japonés e inglés' }
 const ESTADOS: Record<Estado, { nombre: string; color: string }> = {
-  dominada: { nombre: 'Dominadas', color: '#00a888' }, aprendiendo: { nombre: 'Aprendiendo', color: '#d9a01f' }, nueva: { nombre: 'Por ver', color: '#3a4445' },
+  dominada: { nombre: 'Dominadas', color: '#00a888' }, aprendiendo: { nombre: 'Aprendiendo', color: '#d9a01f' }, nueva: { nombre: 'Por ver', color: '#45363f' },
 }
 
 function mezclar<T>(lista: T[]): T[] {
@@ -94,6 +94,22 @@ function generar(blanco: boolean): Pregunta[] {
         clip: clipNodo(g.boton_nodo), correcta: r.respuesta, cercanos: g.respuestas.map((x) => x.respuesta), lejanos: [],
         explica: r.porque, clips: clipsGuia, ver: a ? { clase: 'arista', id: a.id } : undefined,
       })
+    })
+  }
+  // 4. Japonés e inglés: el otro nombre de cada técnica
+  const sinPar = (s: string) => s.replace(/ \(.*\)$/, '')
+  const conAlt = Object.entries(tecnicas).filter(([, t]) => t.ja || t.en)
+  for (const [k, t] of conAlt) {
+    const a = aristas.find((x) => x.tecnica === k && fiel(clipArista(x.id))) ?? aristas.find((x) => x.tecnica === k)
+    if (a && blanco && a.blanco === false) continue
+    const japones = !!t.ja, correcta = (t.ja ?? t.en)!
+    const otros = conAlt.filter(([, o]) => (japones ? o.ja : o.en))
+    out.push({
+      id: `idioma:${k}`, clase: 'idioma', zona: a ? zona(a.source) : 'Otras', contexto: japones ? 'Del inglés al japonés' : 'Del japonés al inglés',
+      pregunta: japones ? `¿Cuál es el nombre japonés de ${sinPar(t.nombre)}?` : `¿Qué significa ${sinPar(t.nombre)}?`,
+      clip: a ? clipArista(a.id) : undefined, correcta,
+      cercanos: otros.filter(([, o]) => o.grupo === t.grupo).map(([, o]) => (japones ? o.ja : o.en)!), lejanos: otros.map(([, o]) => (japones ? o.ja : o.en)!),
+      explica: `${sinPar(t.nombre)} es ${correcta}.${japones ? ' En judo es la técnica más cercana; puede variar algún detalle.' : ''}`, clips: {}, ver: a ? { clase: 'arista', id: a.id } : undefined,
     })
   }
   return out

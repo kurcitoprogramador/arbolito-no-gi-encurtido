@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Seleccion } from './Grafo'
 import Escena3D from './Escena3D'
+import { alterno } from './Modelo'
 import Videos from './Video'
 import { Cifras, Fuentes } from './Guia'
 import { encadenar } from './camino'
@@ -20,8 +21,6 @@ const filas = stats.orden_derribos
   .sort((x, y) => y.aj - x.aj)
 const ESCALA = 80
 const p1 = (v: number) => pct(Math.round(v * 10) / 10)
-/** Nombre alterno de una técnica: japonés si el nombre usual es inglés, inglés si es japonés. */
-const alterno = (k?: string | null) => (k ? tecnicas[k]?.ja ?? tecnicas[k]?.en : undefined)
 const total = stats.totales_derribos_adcc
 /** La acción del árbol que muestra cada técnica. */
 const aristaDe = (k: string) => { const l = aristas.filter((a) => a.tecnica === k && a.tipo === 'derribo'); return l.find((a) => ramaDe.has(a.id)) ?? l[0] }
@@ -255,6 +254,22 @@ export default function Derribos({ ir }: { ir: Ir }) {
           <h3 className="text-xl font-semibold">Asegura los puntos</h3>
           <ul className="mt-3 max-w-[62ch] list-disc space-y-1.5 pl-5 text-[15px] leading-relaxed">{d.sistema.cierre.map((t) => <li key={t}>{t}</li>)}</ul>
         </div>
+      </section>
+
+      <section className="border-t border-linea pt-6">
+        <h3 className="text-xl font-semibold">{d.combos.titulo}</h3>
+        <p className="mt-2 max-w-[70ch] text-[15px] leading-relaxed">{d.combos.texto}</p>
+        <ol className="combos mt-5">
+          {d.combos.lista.map(([a, r, b, id]) => (
+            <li key={a}>
+              <span><small>Amenazas</small><strong>{a}</strong></span>
+              <span><small>Si él…</small>{r}</span>
+              <span><small>Rematas</small>{b}</span>
+              <button className="boton-mini" onClick={() => ver(id)}>Ver</button>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-3 max-w-[75ch] text-xs leading-relaxed text-tenue">{d.combos.nota}</p>
       </section>
 
       <section className="border-t border-linea pt-6" aria-labelledby="tabla-titulo">
