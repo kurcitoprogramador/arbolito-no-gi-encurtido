@@ -116,7 +116,7 @@ npm install
 npm run dev
 ```
 
-¿Quieres meterle mano? La [guía técnica](docs/guia-tecnica.md) cuenta cómo está armada y cómo agregar posiciones, videos o fotos. Usa React, TypeScript, three.js, React Flow, Recharts, Tailwind CSS y Vite.
+acá puedes mover a tu antojo: La [guía técnica](docs/guia-tecnica.md) cuenta cómo está armada y cómo agregar posiciones, videos o fotos. usando React, TypeScript, three.js, React Flow, Recharts, Tailwind CSS y Vite. pero tú puedes meter lo que quieras la verdad.
 
 ## Antes de probar esto con alguien
 
