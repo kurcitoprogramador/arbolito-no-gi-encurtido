@@ -10,7 +10,7 @@ Finished and attempted counts per technique from the ADCC World Championships of
 
 The raw rate is `finishes / attempts`. The app adds a 95% **Wilson score interval**, which behaves better than the usual normal approximation when samples are small or rates are near 0. Techniques with fewer than 20 attempts are flagged as low sample.
 
-## 2. Beta-binomial model with partial pooling (offline analysis)
+## 2. Beta-binomial model with partial pooling 
 
 Raw rates mislead when samples are small. Duck under and bodylock both show 42.9%, but the first rests on 7 attempts and the second on 49. An **empirical-Bayes beta-binomial model** handles that:
 
@@ -37,7 +37,7 @@ The same posteriors give direct comparisons, such as the probability that bodylo
 python scripts/modelo_bayes.py
 ```
 
-These estimates are not shown in the app, which displays the raw rate and its Wilson interval.
+In the app, the takedown chapter shows the modelled rates. Submissions and the Statistics tab show the raw rate and its Wilson interval.
 
 ## 3. Decision graph
 

@@ -90,7 +90,8 @@
      "exitos": 0,
      "intentos": 9
     }
-   }
+   },
+   "ja": "Kuchiki taoshi"
   },
   "double_leg": {
    "nombre": "Double leg",
@@ -139,7 +140,8 @@
      "exitos": 0,
      "intentos": 5
     }
-   }
+   },
+   "ja": "Morote gari"
   },
   "deashi_barai": {
    "nombre": "De ashi barai (foot sweep)",
@@ -188,7 +190,8 @@
      "exitos": 0,
      "intentos": 1
     }
-   }
+   },
+   "en": "Advancing foot sweep"
   },
   "kouchi_gari": {
    "nombre": "Kouchi gari",
@@ -237,7 +240,8 @@
      "exitos": 0,
      "intentos": 0
     }
-   }
+   },
+   "en": "Small inner reap"
   },
   "arm_drag": {
    "nombre": "Arm drag",
@@ -335,7 +339,8 @@
      "exitos": 0,
      "intentos": 0
     }
-   }
+   },
+   "en": "Inner thigh throw"
   },
   "bodylock": {
    "nombre": "Bodylock",
@@ -531,7 +536,8 @@
      "exitos": 0,
      "intentos": 0
     }
-   }
+   },
+   "en": "Small outer reap"
   },
   "ankle_pick": {
    "nombre": "Ankle pick",
@@ -580,7 +586,8 @@
      "exitos": 0,
      "intentos": 2
     }
-   }
+   },
+   "ja": "Kibisu gaeshi"
   },
   "knee_tap": {
    "nombre": "Knee tap",
@@ -724,7 +731,8 @@
      "exitos": 0,
      "intentos": 1
     }
-   }
+   },
+   "ja": "Hadaka jime"
   },
   "guillotina": {
    "nombre": "Guillotine",
@@ -774,7 +782,8 @@
      "exitos": 0,
      "intentos": 7
     }
-   }
+   },
+   "ja": "Mae hadaka jime"
   },
   "ankle_lock": {
    "nombre": "Straight ankle lock",
@@ -824,7 +833,8 @@
      "exitos": 0,
      "intentos": 27
     }
-   }
+   },
+   "ja": "Akiresu ken gatame"
   },
   "heel_hook_ext": {
    "nombre": "Outside heel hook",
@@ -974,7 +984,8 @@
      "exitos": 2,
      "intentos": 2
     }
-   }
+   },
+   "ja": "Ude hishigi juji gatame"
   },
   "triangulo": {
    "nombre": "Triangle choke",
@@ -1024,7 +1035,8 @@
      "exitos": 0,
      "intentos": 0
     }
-   }
+   },
+   "ja": "Sankaku jime"
   },
   "toe_hold": {
    "nombre": "Toe hold",
@@ -1124,7 +1136,8 @@
      "exitos": 0,
      "intentos": 2
     }
-   }
+   },
+   "ja": "Kata gatame"
   },
   "kneebar": {
    "nombre": "Kneebar",
@@ -1174,7 +1187,8 @@
      "exitos": 0,
      "intentos": 1
     }
-   }
+   },
+   "ja": "Hiza juji gatame"
   },
   "kimura": {
    "nombre": "Kimura",
@@ -1224,7 +1238,8 @@
      "exitos": 0,
      "intentos": 1
     }
-   }
+   },
+   "ja": "Gyaku ude garami"
   },
   "darce": {
    "nombre": "D'arce choke",
@@ -1729,7 +1744,7 @@
    "id": "lamas23",
    "nombre": "Lamas et al. 2023, No-gi Brazilian jiu-jitsu: A Markovian analysis",
    "urls": [
-    "https://consensus.app/papers/details/w:c296daa3-cea6-4cd0-9179-fd95bf1b3223/"
+    "https://consensus.app/papers/details/w:c296daa3-cea6-4cd0-9179-fd95bf1b3223"
    ],
    "nivel": "confirmado",
    "nota": "Artículo académico sobre ADCC 2019, 93 combates. Se leyó el resumen."
@@ -1801,7 +1816,7 @@
    "id": "ma26",
    "nombre": "Ma et al. 2026, Takedown density in 8,461 UFC bouts",
    "urls": [
-    "https://consensus.app/papers/details/w:20c0158e-c242-4c1d-a5c2-468b3f58aec9/"
+    "https://consensus.app/papers/details/w:20c0158e-c242-4c1d-a5c2-468b3f58aec9"
    ],
    "nivel": "confirmado",
    "nota": "Artículo académico, 1997 a 2025. Se leyó el resumen."
@@ -1819,7 +1834,7 @@
    "id": "andreato13",
    "nombre": "Andreato et al. 2013, Physiological analysis in BJJ competition",
    "urls": [
-    "https://consensus.app/papers/details/w:130c4b6d-d46e-43af-9a5a-6cd7f80ed971/"
+    "https://consensus.app/papers/details/w:130c4b6d-d46e-43af-9a5a-6cd7f80ed971"
    ],
    "nivel": "confirmado",
    "nota": "35 atletas de blanco a marrón, nivel regional. Se leyó el resumen."
@@ -1828,7 +1843,7 @@
    "id": "spanias22",
    "nombre": "Spanias et al. 2022, Position before submission?",
    "urls": [
-    "https://consensus.app/papers/details/w:3e38d682-0bfe-4593-9e1e-090c39cd3a53/"
+    "https://consensus.app/papers/details/w:3e38d682-0bfe-4593-9e1e-090c39cd3a53"
    ],
    "nivel": "confirmado",
    "nota": "52 atletas en torneos No-Gi de sólo sumisión. Se leyó el resumen."
@@ -1837,7 +1852,7 @@
    "id": "correa26",
    "nombre": "Correa et al. 2026, Heel hook legalization in No-Gi",
    "urls": [
-    "https://consensus.app/papers/details/w:bc7e4de2-4301-49ba-b7ef-78d77223c6e6/"
+    "https://consensus.app/papers/details/w:bc7e4de2-4301-49ba-b7ef-78d77223c6e6"
    ],
    "nivel": "confirmado",
    "nota": "185 combates No-Gi masculinos. Se leyó el resumen."
@@ -1846,7 +1861,7 @@
    "id": "piekarski26",
    "nombre": "Piekarski et al. 2026, Knee injury in competitive BJJ",
    "urls": [
-    "https://consensus.app/papers/details/w:283be422-2e3f-4c04-bd48-9386858440e2/"
+    "https://consensus.app/papers/details/w:283be422-2e3f-4c04-bd48-9386858440e2"
    ],
    "nivel": "confirmado",
    "nota": "Competidores IBJJF marrón y negro. Se leyó el resumen."
@@ -1855,7 +1870,7 @@
    "id": "ohar25",
    "nombre": "Ohar et al. 2025, Freestyle wrestling at the 2024 Olympics",
    "urls": [
-    "https://consensus.app/papers/details/w:175bef80-1c62-4549-a986-b4853c44e865/"
+    "https://consensus.app/papers/details/w:175bef80-1c62-4549-a986-b4853c44e865"
    ],
    "nivel": "confirmado",
    "nota": "113 combates de lucha libre olímpica. Se leyó el resumen."
@@ -1965,7 +1980,7 @@
    "id": "stegerhoek25",
    "nombre": "Stegerhoek et al. 2025, Injury prevalence among BJJ practitioners globally",
    "urls": [
-    "https://consensus.app/papers/details/w:8776e336-d4ea-4ae9-b7b0-0c2eeb0b5ee3/"
+    "https://consensus.app/papers/details/w:8776e336-d4ea-4ae9-b7b0-0c2eeb0b5ee3"
    ],
    "nivel": "confirmado",
    "nota": "Encuesta retrospectiva de 12 meses a 881 practicantes de todos los niveles. Se leyó el resumen."
@@ -1974,7 +1989,7 @@
    "id": "moriarty19",
    "nombre": "Moriarty et al. 2019, Injury rate and pattern among BJJ practitioners",
    "urls": [
-    "https://consensus.app/papers/details/w:fef2b9ec-c0c7-4725-81de-b80f52b031ce/"
+    "https://consensus.app/papers/details/w:fef2b9ec-c0c7-4725-81de-b80f52b031ce"
    ],
    "nivel": "confirmado",
    "nota": "Encuesta a 1,287 adultos sobre los últimos 6 meses. Se leyó el resumen."
@@ -1983,7 +1998,7 @@
    "id": "santos24",
    "nombre": "Santos et al. 2024, Epidemiología de las lesiones en practicantes de jiu-jitsu",
    "urls": [
-    "https://consensus.app/papers/details/w:dbad42b2-5d45-402f-b199-633d276b8196/"
+    "https://consensus.app/papers/details/w:dbad42b2-5d45-402f-b199-633d276b8196"
    ],
    "nivel": "confirmado",
    "nota": "Revisión de 7 estudios con 2,847 practicantes, la mayoría principiantes. Se leyó el resumen."
@@ -1992,7 +2007,7 @@
    "id": "bell26",
    "nombre": "Bell et al. 2026, Injuries amongst grappling athletes in the United Kingdom",
    "urls": [
-    "https://consensus.app/papers/details/w:5491a495-8002-43fb-a3ee-5da43cbf10a6/"
+    "https://consensus.app/papers/details/w:5491a495-8002-43fb-a3ee-5da43cbf10a6"
    ],
    "nivel": "confirmado",
    "nota": "Encuesta a 341 atletas de varias disciplinas de agarre. Se leyó el resumen."
@@ -2001,7 +2016,7 @@
    "id": "andreato16",
    "nombre": "Andreato et al. 2016, BJJ combat: time-motion and physiology, a systematic review",
    "urls": [
-    "https://consensus.app/papers/details/w:420bafd9-8d10-4d4f-a7af-10ceda9466e7/"
+    "https://consensus.app/papers/details/w:420bafd9-8d10-4d4f-a7af-10ceda9466e7"
    ],
    "nivel": "confirmado",
    "nota": "Revisión sistemática de combates de jiu-jitsu. No separa No-Gi. Se leyó el resumen."
@@ -2010,7 +2025,7 @@
    "id": "stellpflug_t20",
    "nombre": "Stellpflug et al. 2020, Time to unconsciousness from sportive chokes",
    "urls": [
-    "https://consensus.app/papers/details/w:d48e3914-7709-45be-b756-716e3c8bbf6a/"
+    "https://consensus.app/papers/details/w:d48e3914-7709-45be-b756-716e3c8bbf6a"
    ],
    "nivel": "confirmado",
    "nota": "81 secuencias de video con rivales entrenados que resistían. Se leyó el resumen."
@@ -2019,7 +2034,7 @@
    "id": "stellpflug_s20",
    "nombre": "Stellpflug et al. 2020, The safety of sportive chokes",
    "urls": [
-    "https://consensus.app/papers/details/w:91a372de-7d10-40b3-b65b-3ee1b812039f/"
+    "https://consensus.app/papers/details/w:91a372de-7d10-40b3-b65b-3ee1b812039f"
    ],
    "nivel": "confirmado",
    "nota": "Encuesta anónima a 4,307 personas en foros de deportes de combate. Se leyó el resumen."
@@ -2028,7 +2043,7 @@
    "id": "giardullo26",
    "nombre": "Giardullo et al. 2026, Traditional vs ecological-dynamical training in BJJ",
    "urls": [
-    "https://consensus.app/papers/details/w:e2a986b2-bfc1-41ca-b069-712eff916b94/"
+    "https://consensus.app/papers/details/w:e2a986b2-bfc1-41ca-b069-712eff916b94"
    ],
    "nivel": "confirmado",
    "nota": "60 atletas en dos grupos. Midió fuerza, reacción y malestar percibido, no resultados en combate. Se leyó el resumen."
@@ -2037,7 +2052,7 @@
    "id": "sanchez25",
    "nombre": "Sánchez García 2025, La iniciación a los deportes de combate desde las dinámicas ecológicas",
    "urls": [
-    "https://consensus.app/papers/details/w:eae1023e-f20b-4da1-aca3-4675d70bb6f0/"
+    "https://consensus.app/papers/details/w:eae1023e-f20b-4da1-aca3-4675d70bb6f0"
    ],
    "nivel": "secundario",
    "nota": "Artículo teórico en español con propuestas de juegos modificados. Se leyó el resumen."
@@ -2046,7 +2061,7 @@
    "id": "parry25",
    "nombre": "Parry et al. 2025, The value of opposed and unopposed practice",
    "urls": [
-    "https://consensus.app/papers/details/w:eee76d01-be88-47a2-9650-e7d7fa7ddac9/"
+    "https://consensus.app/papers/details/w:eee76d01-be88-47a2-9650-e7d7fa7ddac9"
    ],
    "nivel": "secundario",
    "nota": "Artículo teórico sobre práctica con y sin oposición. Se leyó el resumen."
@@ -2055,7 +2070,7 @@
    "id": "czyz24",
    "nombre": "Czyż et al. 2024, High contextual interference improves retention in motor learning",
    "urls": [
-    "https://consensus.app/papers/details/w:ad39ff88-4441-42e0-ad19-e035d960c82f/"
+    "https://consensus.app/papers/details/w:ad39ff88-4441-42e0-ad19-e035d960c82f"
    ],
    "nivel": "confirmado",
    "nota": "Meta-análisis de 54 estudios sobre práctica variada. Se leyó el resumen."
@@ -2181,7 +2196,7 @@
    "id": "williams19",
    "nombre": "Williams et al. 2019, Technique utilisation and efficiency at white and blue belts",
    "urls": [
-    "https://consensus.app/papers/details/w:950b453e-186a-4dfd-9919-fb5014a8ceae/"
+    "https://consensus.app/papers/details/w:950b453e-186a-4dfd-9919-fb5014a8ceae"
    ],
    "nivel": "confirmado",
    "nota": "140 combates de torneo de cinturones blancos y azules. No es un estudio No-Gi. Se leyó el resumen."
@@ -2190,7 +2205,7 @@
    "id": "ferreira26",
    "nombre": "Ferreira dos Santos et al. 2026, First scoring-event acquisition and victory",
    "urls": [
-    "https://consensus.app/papers/details/w:77ae7309-64f1-43b2-bc39-0a7cc3ccb73c/"
+    "https://consensus.app/papers/details/w:77ae7309-64f1-43b2-bc39-0a7cc3ccb73c"
    ],
    "nivel": "confirmado",
    "nota": "211 combates femeninos de un Panamericano. No es un estudio No-Gi. Se leyó el resumen."
@@ -2199,7 +2214,7 @@
    "id": "korobeynikov25",
    "nombre": "Korobeynikov et al. 2025, Winners and losers in freestyle wrestling at the 2023 World Championship",
    "urls": [
-    "https://consensus.app/papers/details/w:ea7825d8-7f95-470a-8000-bdfc6f2d41df/"
+    "https://consensus.app/papers/details/w:ea7825d8-7f95-470a-8000-bdfc6f2d41df"
    ],
    "nivel": "confirmado",
    "nota": "703 combates de lucha libre. Se leyó el resumen."

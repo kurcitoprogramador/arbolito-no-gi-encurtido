@@ -6,7 +6,7 @@ import { Cifras, Fuentes } from './Guia'
 import { encadenar } from './camino'
 import { NOMBRE, clipArista, clipNodo, videosDeId } from './anim'
 import derribosJson from '../data/derribos.json'
-import { aristaPorId, aristas, muestraBaja, nodoPorId, pct, stats, tecnicas, type Arista } from './datos'
+import { aristaPorId, aristas, contraccion, muestraBaja, nodoPorId, pct, wilson, stats, tecnicas, type Arista } from './datos'
 
 type Ir = (s: Seleccion) => void
 const d = derribosJson
@@ -14,10 +14,14 @@ const papeles = d.papeles as unknown as Record<string, [string, string]>
 const logrados24 = d.bjjh24 as Record<string, number>
 
 /** Derribos de la tabla, del que más se logra al que menos. */
+const eb = contraccion(stats.orden_derribos.map((k) => ({ x: tecnicas[k].adcc.exitos!, n: tecnicas[k].adcc.intentos! })))
 const filas = stats.orden_derribos
-  .map((k) => ({ k, t: tecnicas[k], a: tecnicas[k].adcc }))
-  .sort((x, y) => y.a.exitos! - x.a.exitos!)
-const maxTasa = Math.max(...filas.map((f) => f.a.tasa!))
+  .map((k) => { const t = tecnicas[k], a = t.adcc; return { k, t, a, ic: wilson(a.exitos!, a.intentos!), aj: eb.ajustada(a.exitos!, a.intentos!) } })
+  .sort((x, y) => y.aj - x.aj)
+const ESCALA = 80
+const p1 = (v: number) => pct(Math.round(v * 10) / 10)
+/** Nombre alterno de una técnica: japonés si el nombre usual es inglés, inglés si es japonés. */
+const alterno = (k?: string | null) => (k ? tecnicas[k]?.ja ?? tecnicas[k]?.en : undefined)
 const total = stats.totales_derribos_adcc
 /** La acción del árbol que muestra cada técnica. */
 const aristaDe = (k: string) => { const l = aristas.filter((a) => a.tecnica === k && a.tipo === 'derribo'); return l.find((a) => ramaDe.has(a.id)) ?? l[0] }
@@ -146,6 +150,11 @@ export default function Derribos({ ir }: { ir: Ir }) {
   }
   const igual = (p: string[]) => !previo.length && est.inicio === mapa.raiz && p.length === camino.length && p.every((x, i) => x === camino[i])
   const tasa = ultima ? tasaDe(ultima.id) : null, tec = ultima?.tecnica ? tecnicas[ultima.tecnica] : undefined
+  const lectura = (() => {
+    const f = (k: string) => filas.find((x) => x.k === k)!, b = f('bodylock'), mr = f('mat_return'), sl = f('single_leg'), du = f('duck_under')
+    const separa = b.ic[0] > sl.ic[1] && mr.ic[0] > sl.ic[1]
+    return `El intervalo del bodylock (${p1(b.ic[0])} a ${p1(b.ic[1])}) y el del mat return (${p1(mr.ic[0])} a ${p1(mr.ic[1])}) ${separa ? 'quedan completos por encima del' : 'se cruzan con el'} del single leg (${p1(sl.ic[0])} a ${p1(sl.ic[1])})${separa ? ': la diferencia no es ruido de muestra' : ''}. El duck under tiene ${du.a.intentos} intentos y su intervalo va de ${p1(du.ic[0])} a ${p1(du.ic[1])}: su ${pct(du.a.tasa!)} baja a ${p1(du.aj)} al ajustar, y todavía no se puede afirmar que sea mejor que el promedio.`
+  })()
   const notaClip = ultima ? clipArista(ultima.id)?.nota : undefined
   const migas = [nodoA.get(todo.length ? ramaDe.get(todo[0])!.de : est.inicio)!.corto, ...todo.map((id) => (ramaDe.has(id) ? nodoA.get(ramaDe.get(id)!.a)!.corto : nodoPorId.get(aristaPorId.get(id)!.target)!.nombre))]
 
@@ -203,6 +212,7 @@ export default function Derribos({ ir }: { ir: Ir }) {
               <p className="text-[13px] text-tenue">Si… {rama.si.charAt(0).toLowerCase() + rama.si.slice(1)}</p>
               <h4 className="flex flex-wrap items-center gap-2 text-xl font-semibold leading-tight">
                 {ultima.nombre}
+                {alterno(ultima.tecnica) && <span className="text-base font-normal text-tenue">{alterno(ultima.tecnica)}</span>}
                 {tasa !== null && tec && <span className="insignia fuerte" title={`${tec.adcc.exitos} de ${tec.adcc.intentos} intentos`}>{pct(tasa)} en ADCC</span>}
               </h4>
               <p className="text-[15px] leading-relaxed">{rama.porque}</p>
@@ -236,7 +246,7 @@ export default function Derribos({ ir }: { ir: Ir }) {
           <h3 className="text-xl font-semibold">{d.barridas.titulo}</h3>
           <p className="mt-2 max-w-[62ch] text-[15px] leading-relaxed">{d.barridas.texto}</p>
           <dl className="mt-4 space-y-3">
-            {d.barridas.lista.map(([n, k, x]) => { const a = tecnicas[k].adcc; return <div key={k}><dt className="font-semibold">{n} <span className="insignia ml-1">{pct(a.tasa!)} · {a.exitos} de {a.intentos}</span></dt><dd className="mt-1 max-w-[60ch] text-sm leading-relaxed text-tenue">{x}</dd></div> })}
+            {d.barridas.lista.map(([n, k, x]) => { const a = tecnicas[k].adcc; return <div key={k}><dt className="font-semibold">{n} <span className="font-normal text-tenue">· {alterno(k)}</span> <span className="insignia ml-1">{pct(a.tasa!)} · {a.exitos} de {a.intentos}</span></dt><dd className="mt-1 max-w-[60ch] text-sm leading-relaxed text-tenue">{x}</dd></div> })}
           </dl>
           <p className="mt-3 max-w-[62ch] text-sm leading-relaxed">{d.barridas.extra}</p>
           <p className="mt-2 max-w-[62ch] text-xs leading-relaxed text-tenue">{d.barridas.nota}</p>
@@ -253,24 +263,27 @@ export default function Derribos({ ir }: { ir: Ir }) {
         <div className="mt-4 overflow-x-auto">
           <table className="tabla-derribos">
             <thead>
-              <tr><th>Derribo</th><th>Tasa de éxito</th><th className="num">Logrados</th><th className="num">Intentos</th><th className="num">Logrados 2024</th><th>Papel en el sistema</th><th></th></tr>
+              <tr><th>Derribo</th><th>Tasa de éxito e intervalo de confianza al 95%</th><th className="num">Tasa ajustada</th><th className="num">Logrados</th><th className="num">Intentos</th><th>Papel en el sistema</th><th></th></tr>
             </thead>
             <tbody>
-              {filas.map(({ k, t, a }) => {
+              {filas.map(({ k, t, a, ic, aj }) => {
                 const ar = aristaDe(k), baja = muestraBaja(a.intentos)
                 return (
                   <tr key={k}>
-                    <th scope="row">{t.nombre}</th>
+                    <th scope="row">{t.nombre}{alterno(k) && <small>{alterno(k)}</small>}</th>
                     <td>
-                      <span className="flex items-center gap-2">
-                        <span className="barra-tasa" aria-hidden><i style={{ width: `${(100 * a.tasa!) / maxTasa}%`, opacity: baja ? 0.45 : 1 }} /></span>
-                        <span className="w-[52px] tabular-nums">{pct(a.tasa!)}</span>
+                      <span className="flex items-center gap-2.5">
+                        <span className="barra-ic" role="img" aria-label={`${p1(a.tasa!)}, intervalo de ${p1(ic[0])} a ${p1(ic[1])}`} title={`Intervalo de confianza al 95%: ${p1(ic[0])} a ${p1(ic[1])}`}>
+                          <i className="rango" style={{ left: `${(100 * ic[0]) / ESCALA}%`, width: `${(100 * (Math.min(ESCALA, ic[1]) - ic[0])) / ESCALA}%` }} />
+                          <i className="punto-tasa" style={{ left: `${(100 * a.tasa!) / ESCALA}%` }} />
+                        </span>
+                        <span className="tabular-nums"><strong className="font-semibold">{pct(a.tasa!)}</strong> <span className="text-tenue">({p1(ic[0])} a {p1(ic[1])})</span></span>
                         {baja && <span className="insignia alerta">Pocos intentos</span>}
                       </span>
                     </td>
+                    <td className="num">{p1(aj)}</td>
                     <td className="num">{a.exitos}</td>
                     <td className="num">{a.intentos}</td>
-                    <td className="num">{logrados24[k] ?? '–'}</td>
                     <td><strong className="font-semibold">{papeles[k][0]}.</strong> <span className="text-tenue">{papeles[k][1]}</span></td>
                     <td>{ar && <button className="boton-mini" onClick={() => ver(ar.id)}>{ramaDe.has(ar.id) ? 'Ver' : 'En el árbol'}</button>}</td>
                   </tr>
@@ -279,7 +292,19 @@ export default function Derribos({ ir }: { ir: Ir }) {
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-xs text-tenue">En total, {total.exitos} derribos logrados en {total.intentos} intentos ({pct(Math.round((1000 * total.exitos) / total.intentos) / 10)}). {total.nota}.</p>
+        <p className="mt-3 max-w-[90ch] text-xs leading-relaxed text-tenue">Escala de la barra: 0% a {ESCALA}%. Prior ajustado del modelo: media {p1(eb.base)} y concentración de {p1(eb.m).replace('%', '')} pseudo-intentos. Tasa conjunta sin modelo: {total.exitos} de {total.intentos}. Conteo aparte de BJJ Heroes, sólo de derribos logrados en las divisiones masculinas de ADCC 2024: {Object.entries(logrados24).map(([k, n]) => `${tecnicas[k].nombre} ${n}`).join(', ')}. {total.nota}.</p>
+      </section>
+
+      <section className="border-t border-linea pt-6">
+        <h3 className="text-xl font-semibold">{d.modelo.titulo}</h3>
+        <p className="mt-2 max-w-[70ch] text-[15px] leading-relaxed">{d.modelo.intro}</p>
+        <dl className="mt-5 grid gap-x-10 gap-y-5 md:grid-cols-2">
+          {d.modelo.puntos.map(([t, x]) => <div key={t}><dt className="font-semibold">{t}</dt><dd className="mt-1 max-w-[58ch] text-sm leading-relaxed text-tenue">{x}</dd></div>)}
+        </dl>
+        <p className="mt-5 max-w-[75ch] text-sm leading-relaxed">
+          <strong className="font-semibold">Qué dice el modelo.</strong> {lectura}
+        </p>
+        <p className="mt-2 max-w-[75ch] text-xs leading-relaxed text-tenue">{d.modelo.limites}</p>
       </section>
 
       <section className="border-t border-linea pt-6">
@@ -313,6 +338,20 @@ export default function Derribos({ ir }: { ir: Ir }) {
           ))}
         </ul>
         <p className="mt-5 max-w-[75ch] text-sm leading-relaxed text-tenue">{d.juegos_nota}</p>
+      </section>
+
+      <section className="border-t border-linea pt-6">
+        <h3 className="text-xl font-semibold">{d.glosario.titulo}</h3>
+        <p className="mt-2 max-w-[70ch] text-sm leading-relaxed text-tenue">{d.glosario.intro}</p>
+        <div className="mt-5 grid gap-x-10 gap-y-7 md:grid-cols-2">
+          {(d.glosario.grupos as unknown as [string, [string, string][]][]).map(([g, l]) => (
+            <div key={g}>
+              <h4 className="text-[13px] font-semibold uppercase tracking-wide text-tenue">{g}</h4>
+              <dl className="mt-2 space-y-2.5">{l.map(([t, x]) => <div key={t}><dt className="font-semibold">{t}</dt><dd className="max-w-[56ch] text-sm leading-relaxed text-tenue">{x}</dd></div>)}</dl>
+            </div>
+          ))}
+        </div>
+        <p className="mt-5 max-w-[75ch] text-xs leading-relaxed text-tenue">{d.glosario.nota}</p>
       </section>
 
       <Fuentes ids={d.fuentes} />

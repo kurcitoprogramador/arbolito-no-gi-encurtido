@@ -36,7 +36,7 @@ export interface GuiaDatos {
   practica: { titulo: string; texto: string }[]; fuentes: string[]
 }
 export interface Tecnica {
-  nombre: string; grupo: string; zona?: string
+  nombre: string; grupo: string; zona?: string; ja?: string; en?: string
   adcc: Evidencia & { tasa: number | null }; ibjjf: Evidencia & { tasa: number | null }
 }
 export interface Fuente { id: string; nombre: string; urls: string[]; nivel: string; nota: string }
@@ -84,4 +84,33 @@ export function intervalo(exitos: number, n: number): [number, number] {
   const c = (p + (z * z) / (2 * n)) / d
   const m = (z * Math.sqrt((p * (1 - p)) / n + (z * z) / (4 * n * n))) / d
   return [Math.max(0, (c - m) * 100), Math.min(100, (c + m) * 100)]
+}
+
+/** Intervalo de confianza de Wilson al 95% para una proporción, en porcentaje. */
+export function wilson(x: number, n: number): [number, number] {
+  const z = 1.96, p = x / n, den = 1 + (z * z) / n, c = (p + (z * z) / (2 * n)) / den, h = (z * Math.sqrt((p * (1 - p)) / n + (z * z) / (4 * n * n))) / den
+  return [100 * Math.max(0, c - h), 100 * Math.min(1, c + h)]
+}
+const lgamma = (x: number): number => {
+  if (x < 7) return lgamma(x + 1) - Math.log(x)
+  return (x - 0.5) * Math.log(x) - x + 0.9189385332046727 + 1 / (12 * x) - 1 / (360 * x ** 3) + 1 / (1260 * x ** 5)
+}
+/**
+ * Modelo beta-binomial con empirical Bayes: k ~ Binomial(n, p), p ~ Beta(mu·kappa, (1−mu)·kappa).
+ * mu y kappa se ajustan por máxima verosimilitud marginal; la tasa ajustada es la media posterior.
+ */
+export function contraccion(lista: { x: number; n: number }[]) {
+  const ll = (mu: number, k: number) => { const a = mu * k, b = (1 - mu) * k; return lista.reduce((s, { x, n }) => s + lgamma(a + x) + lgamma(b + n - x) - lgamma(k + n) - lgamma(a) - lgamma(b) + lgamma(k), 0) }
+  let mu = 0.2, lk = Math.log(10), paso = 1, mejor = ll(mu, Math.exp(lk))
+  while (paso > 1e-5) {
+    let movio = false
+    for (const [dm, dk] of [[paso * 0.2, 0], [-paso * 0.2, 0], [0, paso], [0, -paso]]) {
+      const m2 = mu + dm, k2 = lk + dk
+      if (m2 <= 0.001 || m2 >= 0.999 || k2 > 9) continue
+      const v = ll(m2, Math.exp(k2)); if (v > mejor) { mejor = v; mu = m2; lk = k2; movio = true }
+    }
+    if (!movio) paso /= 2
+  }
+  const m = Math.exp(lk)
+  return { base: 100 * mu, m, ajustada: (x: number, n: number) => (100 * (x + m * mu)) / (n + m) }
 }

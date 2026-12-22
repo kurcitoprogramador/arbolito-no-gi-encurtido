@@ -54,7 +54,7 @@ En el tatami se mezclan nombres en inglés y en japonés, y a veces dos personas
 |---|---|---|
 | Derribo a una pierna | Single leg | *Kuchiki taoshi* (朽木倒), el más parecido |
 | Derribo a dos piernas | Double leg | *Morote gari* (双手刈), el más parecido |
-| Barrida al pie que avanza | Foot sweep | *De ashi barai* (出足払) |
+| Barrida al pie que avanza | Advancing foot sweep | *De ashi barai* (出足払) |
 | Proyección con el muslo por dentro | Inner thigh throw | *Uchi mata* (内股) |
 | Montada | Mount | *Tate shiho gatame* (縦四方固), el más parecido |
 | Control lateral | Side control | *Yoko shiho gatame* (横四方固), el más parecido |

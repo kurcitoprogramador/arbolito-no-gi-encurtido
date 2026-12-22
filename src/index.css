@@ -207,3 +207,8 @@ button.video-mini:hover .video-play { background: #c4302b; }
 .capitulo-rosa .insignia { border-color: #6d5060; color: #f3c6d6; }
 .capitulo-rosa .tabla-derribos .boton-mini, .capitulo-rosa ul .boton-mini { border-color: #6d5060; color: #ffd3e2; }
 .capitulo-rosa .pestanas { border-color: #5c4756; background: #1c151b; }
+
+.barra-ic { position: relative; display: block; flex: none; width: 190px; height: 14px; border-radius: 7px; background: #2a1f27; }
+.barra-ic .rango { position: absolute; top: 5px; height: 4px; border-radius: 2px; background: #b76a8b; }
+.barra-ic .punto-tasa { position: absolute; top: 1px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #ffd3e2; border: 2px solid #18121a; }
+.tabla-derribos tbody th small { display: block; margin-top: 1px; font-size: 12px; font-weight: 400; color: var(--color-tenue); }

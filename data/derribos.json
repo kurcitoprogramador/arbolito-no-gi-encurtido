@@ -1,6 +1,6 @@
 {
  "titulo": "Derribos",
- "resumen": "Todo empieza de pie. Este capítulo es un árbol: eliges una rama, se enciende el camino y ves el movimiento completo. Si el derribo falla y quedas abajo, el árbol sigue con los barridos para volver arriba.",
+ "resumen": "Todo empieza de pie. Este capítulo es un árbol de decisiones: cada rama es una técnica con su condición de entrada, su tasa de éxito en competencia y la animación del movimiento. Si el takedown falla y quedas abajo, el árbol sigue con los sweeps para volver arriba.",
  "lectura": "Las cifras son de competidores de élite en los mundiales ADCC. No existen conteos de derribos de cinturones blancos en No-Gi. Sirven para decidir qué entrenar primero, no para predecir cuánto le va a salir a Kurt.",
  "cifras": [
   {
@@ -44,7 +44,7 @@
    "fuente": "korobeynikov25"
   }
  ],
- "tabla_nota": "Tasa de éxito: derribos logrados entre intentos, Mundial ADCC 2022 y 2024 (conteo de The Grappling Conjecture). La última columna es otro conteo independiente, sólo de derribos logrados en 2024. El papel en el sistema es criterio propio.",
+ "tabla_nota": "Cada fila es un derribo contado en el Mundial ADCC 2022 y 2024 por The Grappling Conjecture. Están ordenados por tasa ajustada, que corrige las tasas hechas con pocos intentos. La línea fina es el intervalo de confianza al 95%: cuanto más larga, menos se puede confiar en la cifra. Son competidores de élite. El papel en el sistema es criterio propio.",
  "papeles": {
   "single_leg": [
    "Rama de piernas",
@@ -112,8 +112,8 @@
  },
  "sistema": {
   "titulo": "El sistema de derribos de Kurt",
-  "idea": "La base es el underhook: tu brazo por debajo de su axila. De ahí cierras las manos en su cintura y lo llevas al piso, o pasas a su espalda. Desde el collar tie salen las barridas de pie, y la pierna y la cabeza son ramas para cuando la base no aparece.",
-  "porque": "Elegí esta base porque los derribos que más terminan salen del control del torso, no del tiro a las piernas.",
+  "idea": "La base es el underhook: tu brazo por debajo de su axila, con control de su hombro y de su cadera. Desde ahí cierras el bodylock y derribas, o pasas a su espalda con un duck under y terminas con mat return. Desde el collar tie salen las ashi waza (barridas y siegas de pie), y el single leg y el snapdown quedan como ramas para cuando la base no aparece.",
+  "porque": "Elegí esta base porque los takedowns con mayor tasa de finalización salen del control del torso (upper body), no del tiro a las piernas (leg attack).",
   "cierre": [
    "En ADCC un derribo que termina fuera de su guardia vale 4 puntos y uno que cae dentro vale 2. Termina pasando.",
    "La primera mitad del combate no tiene puntos: es el momento de probar el sistema sin miedo.",
@@ -839,22 +839,22 @@
  ],
  "barridas": {
   "titulo": "Barridas de pie: el momento de cada una",
-  "texto": "Las barridas al pie rinden poco como ataque aislado en ADCC, pero casi no te exponen: si fallan sigues de pie y con tu agarre. Sirven para abrir lo demás, porque cada vez que levanta o retira el pie queda mal parado para defender la pierna o la cintura.",
+  "texto": "Las ashi waza rinden poco como ataque aislado en ADCC, pero casi no te exponen: si fallan sigues de pie y con tu agarre. Funcionan en tres tiempos: kuzushi (lo sacas de balance con las manos), tsukuri (colocas tu pie) y kake (barres o siegas). Sin kuzushi, levanta el pie y se recupera.",
   "lista": [
    [
     "De ashi barai",
     "deashi_barai",
-    "Al pie que está por apoyar o que recién se levanta. Planta de tu pie contra su tobillo y manos hacia el lado contrario."
+    "Barai: al pie que avanza y todavía no carga peso. Planta de tu pie contra su tobillo, y tus manos llevan su torso al lado contrario."
    ],
    [
     "Kouchi gari",
     "kouchi_gari",
-    "Al talón por dentro, cuando carga el peso en el pie adelantado. La mano de la nuca empuja hacia atrás al mismo tiempo."
+    "Gari: al talón por dentro, cuando ya cargó el peso en el pie adelantado. La mano del collar tie empuja hacia atrás al mismo tiempo."
    ],
    [
     "Kosoto gari",
     "kosoto_gari",
-    "Al pie por fuera, cuando te hace whizzer y se recarga en ti."
+    "Gari: al talón por fuera, cuando te hace whizzer y recarga su peso en ti."
    ]
   ],
   "extra": "Osoto gari y ouchi gari también están en el árbol, con capturas reales de movimiento, pero las fuentes de ADCC no las cuentan por separado.",
@@ -880,5 +880,196 @@
     "El wrestle-up te devuelve al high single leg y el árbol vuelve a empezar."
    ]
   ]
+ },
+ "modelo": {
+  "titulo": "Cómo leer las cifras: el modelo estadístico",
+  "intro": "Una tasa sola te puede engañar: 3 de 7 y 21 de 49 dan el mismo 42.9%, pero no valen lo mismo. Por eso cada cifra se lee de tres formas, calculadas aquí mismo con los conteos de ADCC.",
+  "puntos": [
+   [
+    "Proporción binomial",
+    "Lo más simple: cada intento sale o no sale. La tasa de éxito es logrados entre intentos, y es lo que reportan las fuentes."
+   ],
+   [
+    "Confidence interval (intervalo de confianza)",
+    "El rango donde es razonable que esté la tasa real, con el método de Wilson al 95%. Depende del sample size (tamaño de muestra): con 7 intentos el rango ocupa más de media escala; con 382, apenas unos puntos."
+   ],
+   [
+    "Shrinkage (contracción) con empirical Bayes",
+    "Un modelo beta-binomial jala cada tasa hacia la media de todos los derribos. Mientras menos intentos tiene una técnica, más la jala. Así, una técnica con 3 de 7 no le gana de pura suerte a una con 21 de 49. La media (mu) y su peso en pseudo-intentos (kappa) se ajustan por máxima verosimilitud marginal."
+   ],
+   [
+    "Selection bias (sesgo de selección)",
+    "Lo que el modelo no arregla. Nadie intenta un mat return de la nada: se intenta cuando ya ganaste la espalda. Las tasas altas del bodylock y del mat return ya traen esa ventaja incluida. Por eso el sistema mira el camino completo: agarre, entrada y remate."
+   ]
+  ],
+  "limites": "Ojo: son datos de élite en dos torneos, contados a mano por un aficionado, y los intentos de un mismo atleta no son independientes, así que la incertidumbre real es mayor. No hay conteos de cinturones blancos en No-Gi. El modelo sirve para ordenar qué entrenar primero, no para predecir cuánto le va a salir a Kurt."
+ },
+ "glosario": {
+  "titulo": "Glosario técnico",
+  "intro": "Los términos del árbol, en inglés o en japonés como se dicen en la academia, y qué significa cada uno.",
+  "grupos": [
+   [
+    "Principios del derribo (judo)",
+    [
+     [
+      "Kuzushi",
+      "Desequilibrio. Llevar su peso fuera de la base antes de atacar. Sin kuzushi no hay barrida."
+     ],
+     [
+      "Tsukuri",
+      "Entrada. Colocar tu cuerpo en la posición desde la que la técnica funciona."
+     ],
+     [
+      "Kake",
+      "Ejecución. El instante de la siega, el barrido o el levantamiento."
+     ],
+     [
+      "Ashi waza",
+      "Técnicas de pierna de pie: barridas y siegas. Incluye de ashi barai, kouchi gari, kosoto gari, osoto gari y ouchi gari."
+     ],
+     [
+      "Barai (harai) y gari",
+      "Barai es barrer un pie que no carga peso, por momento exacto. Gari es segar una pierna que sí carga peso, con desequilibrio hacia ese apoyo."
+     ]
+    ]
+   ],
+   [
+    "Barridas y siegas",
+    [
+     [
+      "De ashi barai · Advancing foot sweep",
+      "Barrida al pie que avanza, justo antes de que apoye."
+     ],
+     [
+      "Kouchi gari · Small inner reap",
+      "Siega pequeña por dentro, al talón del pie adelantado."
+     ],
+     [
+      "Kosoto gari · Small outer reap",
+      "Siega pequeña por fuera, al talón del pie que carga el peso."
+     ],
+     [
+      "Osoto gari · Big outer reap",
+      "Siega grande por fuera, a toda la pierna, con su peso sobre ese talón."
+     ],
+     [
+      "Ouchi gari · Big inner reap (inside trip)",
+      "Siega grande por dentro: enganchas su pierna entre las suyas y empujas."
+     ],
+     [
+      "Uchi mata · Inner thigh throw",
+      "Proyección levantando con tu muslo por dentro de sus piernas."
+     ]
+    ]
+   ],
+   [
+    "Agarres y controles (wrestling)",
+    [
+     [
+      "Collar tie",
+      "Mano en su nuca, antebrazo contra su clavícula. Controla postura y dirección."
+     ],
+     [
+      "Underhook",
+      "Brazo por debajo de su axila. Controla su hombro y abre su cintura y su espalda."
+     ],
+     [
+      "Overhook · Whizzer",
+      "Brazo por encima del suyo, apretando hacia abajo. Es la defensa clásica contra el underhook y el single leg."
+     ],
+     [
+      "Pummel",
+      "Nadar con los brazos por dentro de los suyos para ganar el underhook."
+     ],
+     [
+      "2-on-1 · Russian tie",
+      "Dos manos controlando un brazo suyo."
+     ],
+     [
+      "Front headlock",
+      "Control de su cabeza y un brazo desde el frente, con él agachado."
+     ],
+     [
+      "Bodylock",
+      "Manos cerradas alrededor de su cintura, cadera pegada a la suya."
+     ]
+    ]
+   ],
+   [
+    "Entradas y remates",
+    [
+     [
+      "Level change",
+      "Bajar tu cadera doblando las rodillas antes de entrar, con la espalda recta."
+     ],
+     [
+      "Penetration step",
+      "Paso profundo entre sus pies para llegar a sus piernas."
+     ],
+     [
+      "Single leg · Kuchiki taoshi",
+      "Derribo controlando una pierna. High single leg es la variante de pie, con la pierna atrapada a la altura de la rodilla."
+     ],
+     [
+      "Double leg · Morote gari",
+      "Derribo controlando las dos piernas."
+     ],
+     [
+      "Ankle pick · Kibisu gaeshi",
+      "Derribo jalando su talón mientras empujas su cabeza sobre ese pie."
+     ],
+     [
+      "Snapdown",
+      "Jalón seco de su cabeza hacia abajo para llegar al front headlock."
+     ],
+     [
+      "Duck under",
+      "Pasar la cabeza por debajo de su brazo para salir a su espalda."
+     ],
+     [
+      "Arm drag",
+      "Jalar su brazo cruzado frente a ti para pasar detrás."
+     ],
+     [
+      "Mat return",
+      "Llevar al piso a quien está de pie contigo en su espalda."
+     ],
+     [
+      "Go-behind",
+      "Girar detrás de él desde el front headlock."
+     ],
+     [
+      "Sprawl",
+      "Su defensa al tiro: piernas atrás y cadera sobre tu cabeza y tus hombros."
+     ]
+    ]
+   ],
+   [
+    "Desde abajo",
+    [
+     [
+      "Sweep",
+      "Invertir la posición desde la guardia y quedar arriba. En ADCC vale 2 puntos."
+     ],
+     [
+      "Wrestle-up",
+      "Ponerte de pie desde la guardia hacia un derribo, casi siempre un single leg."
+     ],
+     [
+      "Technical stand-up",
+      "Forma de pararse con una mano en el piso y la otra protegiendo, sin dar la espalda."
+     ],
+     [
+      "Single leg X (SLX)",
+      "Guardia abierta que controla una pierna suya entre las tuyas. Es una forma de ashi garami, en el sentido moderno del término."
+     ],
+     [
+      "Ashi garami",
+      "Enredo de piernas alrededor de una pierna suya. Desde ahí sale el straight ankle lock (akiresu ken gatame)."
+     ]
+    ]
+   ]
+  ],
+  "nota": "Se usa el nombre japonés sólo donde hay uno establecido en judo. Mat return, duck under, arm drag, snapdown y bodylock no tienen uno, y no se inventó."
  }
 }

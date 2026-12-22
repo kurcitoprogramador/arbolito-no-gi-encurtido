@@ -13,7 +13,7 @@ No-Gi grappling mixes wrestling, judo and jiu-jitsu, so one technique often has 
 | Single leg takedown | *Kuchiki taoshi* | 朽木倒 | Derribo agarrando una pierna | Closest equivalent |
 | Double leg takedown | *Morote gari* | 双手刈 | Derribo agarrando las dos piernas | Closest equivalent |
 | Ankle pick | *Kibisu gaeshi* | 踵返 | Derribo tirando del talón | Closest equivalent |
-| Foot sweep | *De ashi barai* | 出足払 | Barrida al pie que avanza | Same technique |
+| Advancing foot sweep | *De ashi barai* | 出足払 | Barrida al pie que avanza | Same technique |
 | Small inner reap | *Kouchi gari* | 小内刈 | Siega interior pequeña, al talón | Same technique |
 | Big inner reap | *Ouchi gari* | 大内刈 | Siega interior grande | Same technique |
 | Small outer reap | *Kosoto gari* | 小外刈 | Siega exterior pequeña | Same technique |

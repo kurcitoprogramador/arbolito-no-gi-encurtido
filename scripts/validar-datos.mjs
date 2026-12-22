@@ -59,6 +59,7 @@ for (const f of [...sis.juegos.fuentes, ...sis.cuerpo.cifras.map((c) => c.fuente
   for (const m of mapas) { if (!an.has(m.raiz)) falla(`Árbol de derribos: raíz desconocida ${m.raiz}`)
     for (const r of m.ramas) { const e = ea.get(r.arista); if (!e || an.get(r.de)?.nodo !== e.source || an.get(r.a)?.nodo !== e.target) falla(`Árbol de derribos: la rama ${r.arista} no une ${r.de} con ${r.a}`) } }
   for (const [, k] of der.barridas.lista) if (!stats.tecnicas[k]) falla(`Derribos: barrida desconocida ${k}`) }
+if (/utm_source/.test(JSON.stringify(stats.fuentes))) falla('Fuentes: quedan enlaces con utm_source')
 for (const k of stats.orden_derribos) if (!der.papeles[k]) falla(`Derribos: falta el papel de ${k}`)
 for (const k of Object.keys(der.bjjh24)) if (!stats.tecnicas[k]) falla(`Derribos: técnica desconocida ${k}`)
 for (const f of [...der.fuentes, ...der.cifras.map((c) => c.fuente)]) if (!fuentes.has(f)) falla(`Derribos: fuente desconocida ${f}`)

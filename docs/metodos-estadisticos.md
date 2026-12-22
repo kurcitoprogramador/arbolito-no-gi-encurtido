@@ -41,7 +41,7 @@ Con eso también se comparan técnicas de frente: que el bodylock termine más q
 python scripts/modelo_bayes.py
 ```
 
-Este modelo todavía no sale en la app. Ahí ves la tasa simple y su rango.
+En la app lo ves en el capítulo de derribos. Las sumisiones y la pestaña Estadísticas muestran la tasa simple y su rango.
 
 ## 3. El árbol
 

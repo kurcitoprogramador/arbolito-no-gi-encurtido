@@ -27,7 +27,7 @@ Techniques are listed with their English name and, where an established one exis
 | Phase | Examples |
 |---|---|
 | **Standing** (*tachi-waza*, 立技) | Single leg (*kuchiki taoshi*), double leg (*morote gari*), inner thigh throw (*uchi mata*) |
-| **Foot sweeps** (*ashi-waza*, 足技) | Foot sweep (*de ashi barai*), small inner reap (*kouchi gari*), small outer reap (*kosoto gari*) |
+| **Foot sweeps** (*ashi-waza*, 足技) | Advancing foot sweep (*de ashi barai*), small inner reap (*kouchi gari*), small outer reap (*kosoto gari*) |
 | **Ground** (*ne-waza*, 寝技) | Side control (*yoko shiho gatame*), mount (*tate shiho gatame*), turtle (*kame*) |
 | **Chokes** (*shime-waza*, 絞技) | Rear naked choke (*hadaka jime*), guillotine (*mae hadaka jime*), triangle (*sankaku jime*) |
 | **Joint locks** (*kansetsu-waza*, 関節技) | Armbar (*juji gatame*), kimura (*gyaku ude garami*), straight ankle lock (*akiresu ken gatame*) |
