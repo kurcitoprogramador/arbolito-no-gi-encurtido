@@ -32,6 +32,26 @@ Soy Kurt y este es el árbol con el que entreno. En los muñecos, el claro soy y
 - **Mi llave favorita:** el *straight ankle lock*, que tiene su propia pestaña.
 - **Si me frenan:** para eso están las otras ramas.
 
+## Rolas encurtidas
+
+Técnicas sacadas de sparring, con flechas y seguimiento del cuerpo. El verde hace la técnica y el rosado es el rival. Toca cualquiera para verla en grande y en cámara lenta.
+
+<table>
+<tr>
+<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#02-duck-under-mat-return"><img src="docs/img/rolas/02-duck-under-mat-return.webp" alt="Duck under + Mat return, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Duck under + Mat return</b></td>
+<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#06-rotacion-espalda"><img src="docs/img/rolas/06-rotacion-espalda.webp" alt="Rolling back take, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Rolling back take</b></td>
+<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#07-single-leg"><img src="docs/img/rolas/07-single-leg.webp" alt="Single leg, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Single leg</b></td>
+</tr>
+<tr>
+<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#08-barrido-por-dentro"><img src="docs/img/rolas/08-barrido-por-dentro.webp" alt="Barrido por dentro, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Barrido por dentro</b></td>
+<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#09-rodada"><img src="docs/img/rolas/09-rodada.webp" alt="Barrel roll, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Barrel roll</b></td>
+<td align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#12-gancho"><img src="docs/img/rolas/12-gancho.webp" alt="Inside trip, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Inside trip</b></td>
+</tr>
+<tr>
+<td align="center" colspan="3"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#13-final"><img src="docs/img/rolas/13-final.webp" alt="Sacrifice throw, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Sacrifice throw</b></td>
+</tr>
+</table>
+
 ## Lo que puedes hacer
 
 ### Seguir una jugada de principio a fin
