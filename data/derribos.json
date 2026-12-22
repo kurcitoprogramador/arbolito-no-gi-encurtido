@@ -1049,7 +1049,7 @@
     [
      [
       "Sweep",
-      "Invertir la posición desde la guardia y quedar arriba. En ADCC vale 2 puntos."
+      "Invertir la posición desde la guardia y quedar arriba. En ADCC vale 2 puntos si terminas dentro de su guardia o media guardia, y 4 si terminas fuera (clean sweep), manteniendo 3 segundos."
      ],
      [
       "Wrestle-up",
