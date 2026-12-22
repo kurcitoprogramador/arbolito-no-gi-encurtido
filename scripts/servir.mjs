@@ -34,7 +34,7 @@ async function arrancar(puerto, intentos) {
   })
   servidor.listen(puerto, '127.0.0.1', () => {
     const url = `http://127.0.0.1:${puerto}/`
-    console.log(`Arbol tactico No-Gi abierto en ${url}`)
+    console.log(`Arbolito No-Gi Encurtido abierto en ${url}`)
     console.log('Deja esta ventana abierta mientras estudias. Para terminar, cierrala.')
     navegador(url)
   })

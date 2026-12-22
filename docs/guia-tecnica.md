@@ -4,7 +4,7 @@ App para estudiar grappling No-Gi como un árbol de decisiones, pensada para cin
 
 ## Usarla
 
-En la web: **https://kurcitoprogramador.github.io/bjj/**. No hay que instalar nada y los videos se reproducen dentro de la app.
+En la web: **https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/**. No hay que instalar nada y los videos se reproducen dentro de la app.
 
 En una PC con Windows, sin la web: descarga el proyecto, ejecuta `npm install` y `npm run build`, y abre **`Abrir BJJ.cmd`** con doble clic. Se abre la app en tu navegador y los videos de YouTube se reproducen dentro de la app, en el minuto exacto. Queda una ventana minimizada que sirve la app en `http://127.0.0.1:4173`, sólo para esta PC; ciérrala al terminar. Necesita Node instalado.
 

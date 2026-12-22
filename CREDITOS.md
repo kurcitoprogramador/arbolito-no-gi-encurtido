@@ -42,4 +42,4 @@ Los videos enlazados pertenecen a sus canales. `data/videos.json` guarda sólo s
 
 ## Bibliotecas
 
-Los avisos de licencia de las bibliotecas incluidas en la app publicada están en [licencias-de-terceros.txt](https://kurcitoprogramador.github.io/bjj/licencias-de-terceros.txt).
+Los avisos de licencia de las bibliotecas incluidas en la app publicada están en [licencias-de-terceros.txt](https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/licencias-de-terceros.txt).

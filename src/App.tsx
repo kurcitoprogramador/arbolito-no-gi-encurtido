@@ -57,7 +57,7 @@ export default function App() {
   return (
     <div className="flex h-full flex-col">
       <header className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-linea bg-panel px-4 py-2.5">
-        <h1 className="text-xl font-semibold">Árbol táctico No-Gi</h1>
+        <h1 className="text-xl font-semibold">Arbolito No-Gi Encurtido</h1>
         <nav className="flex max-w-full gap-1 overflow-x-auto" aria-label="Vistas">
           {VISTAS.map(([v, n]) => (
             <button key={v} className="filtro" aria-pressed={vista === v} onClick={() => setVista(v)}>{n}</button>

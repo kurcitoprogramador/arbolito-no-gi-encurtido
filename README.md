@@ -1,12 +1,14 @@
 <div align="center">
 
-# Árbol táctico No-Gi
+<img src="docs/img/banner.svg" alt="Arbolito No-Gi Encurtido: un árbol de decisiones dentro de un frasco de encurtidos" width="100%">
 
-**¿Y ahora qué hago? Un mapa para responder eso en pleno sparring, con 3D, videos y números de ADCC.**
+# Arbolito No-Gi Encurtido
 
-[**Abrir la app**](https://kurcitoprogramador.github.io/bjj/) &nbsp;·&nbsp; [El modelo, explicado](docs/metodos-estadisticos.md) &nbsp;·&nbsp; [Glosario](docs/glossary.md) &nbsp;·&nbsp; [English](README.en.md)
+**¿Y ahoraa?** Árbol de decisiones para grappling No-Gi, con 3D, videos, nombres en inglés y japonés, y lo que sea; y números de ADCC y todo lo que encontré para demostrar que estoy haciendo un máster :DDDD
 
-<a href="https://kurcitoprogramador.github.io/bjj/"><img src="docs/img/derribos.png" alt="Capítulo de derribos: la ruta al bodylock encendida en el árbol, junto a su animación 3D" width="100%"></a>
+[**Abrir la app**](https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/) &nbsp;·&nbsp; [El modelo, explicado](docs/metodos-estadisticos.md) &nbsp;·&nbsp; [Glosario](docs/glossary.md) &nbsp;·&nbsp; [English](README.en.md)
+
+<a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/"><img src="docs/img/derribos.png" alt="Capítulo de derribos: la ruta al bodylock encendida en el árbol, junto a su animación 3D" width="100%"></a>
 
 </div>
 
@@ -21,6 +23,14 @@ Está pensada para cinturón blanco, sigue las reglas ADCC y se abre en el naveg
 | Posiciones | Acciones | Videos con apuntes | Fuentes |
 |:---:|:---:|:---:|:---:|
 | 29 | 124 | 73 | 61 |
+
+## Mi juego, en corto
+
+Soy Kurt y este es el árbol con el que entreno. En los muñecos, el claro soy yo y el rojo es el rival.
+
+- **De pie:** busco el *underhook*, cierro el *bodylock* y derribo. Si se abre su espalda, *duck under* y *mat return*.
+- **Mi llave favorita:** el *straight ankle lock*, que tiene su propia pestaña.
+- **Si me frenan:** para eso están las otras ramas.
 
 ## Lo que puedes hacer
 
@@ -77,13 +87,13 @@ Para no caer en eso hay un modelo bayesiano, un *beta-binomial model*. La idea e
 
 | Derribo | Intentos | Lo que se vio (*raw rate*) | Lo que estima el modelo (*posterior mean*) | Rango probable (*95% credible interval*) |
 |---|---:|---:|---:|---:|
-| Mat return | 42 | 59.5% | **52.3%** | 38.8% to 65.5% |
-| Bodylock | 49 | 42.9% | **39.4%** | 27.4% to 52.0% |
-| Duck under | 7 | 42.9% | **30.9%** | 12.2% to 53.7% |
-| Double leg | 183 | 24.0% | **24.0%** | 18.2% to 30.2% |
-| Uchi mata | 54 | 22.2% | **22.3%** | 13.1% to 33.2% |
-| Single leg | 382 | 14.9% | **15.1%** | 11.8% to 18.8% |
-| De ashi barai (foot sweep) | 81 | 7.4% | **9.2%** | 4.2% to 15.8% |
+| Mat return | 42 | 59.5% | **52.3%** | 38.8% a 65.5% |
+| Bodylock | 49 | 42.9% | **39.4%** | 27.4% a 52.0% |
+| Duck under | 7 | 42.9% | **30.9%** | 12.2% a 53.7% |
+| Double leg | 183 | 24.0% | **24.0%** | 18.2% a 30.2% |
+| Uchi mata | 54 | 22.2% | **22.3%** | 13.1% a 33.2% |
+| Single leg | 382 | 14.9% | **15.1%** | 11.8% a 18.8% |
+| De ashi barai (foot sweep) | 81 | 7.4% | **9.2%** | 4.2% a 15.8% |
 
 Lo que se saca de ahí:
 
@@ -97,8 +107,8 @@ Ojo: son números de gente de élite. No te dicen cuánto te va a salir a ti el 
 Necesitas una versión reciente de [Node.js](https://nodejs.org) (la probé con la 24).
 
 ```bash
-git clone https://github.com/kurcitoprogramador/bjj.git
-cd bjj
+git clone https://github.com/kurcitoprogramador/arbolito-no-gi-encurtido.git
+cd arbolito-no-gi-encurtido
 npm install
 npm run dev
 ```

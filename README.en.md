@@ -1,12 +1,16 @@
 <div align="center">
 
-# No-Gi Decision Tree
+<img src="docs/img/banner.svg" alt="Arbolito No-Gi Encurtido: a decision tree inside a pickle jar" width="100%">
+
+# Arbolito No-Gi Encurtido
+
+*"Little pickled No-Gi tree"*
 
 **An interactive decision graph for No-Gi grappling, with 3D motion, video study and statistics from ADCC competition.**
 
-[**Open the app**](https://kurcitoprogramador.github.io/bjj/) &nbsp;·&nbsp; [Statistical methods](docs/statistical-methods.md) &nbsp;·&nbsp; [Technique glossary](docs/glossary.md) &nbsp;·&nbsp; [Español](README.md)
+[**Open the app**](https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/) &nbsp;·&nbsp; [Statistical methods](docs/statistical-methods.md) &nbsp;·&nbsp; [Technique glossary](docs/glossary.md) &nbsp;·&nbsp; [Español](README.md)
 
-<a href="https://kurcitoprogramador.github.io/bjj/"><img src="docs/img/derribos.png" alt="Takedown chapter: the bodylock route highlighted on the tree, next to its 3D animation" width="100%"></a>
+<a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/"><img src="docs/img/derribos.png" alt="Takedown chapter: the bodylock route highlighted on the tree, next to its 3D animation" width="100%"></a>
 
 </div>
 
@@ -78,8 +82,8 @@ These figures describe elite competitors and do not predict a beginner's results
 Requires a recent version of [Node.js](https://nodejs.org) (tested with 24).
 
 ```bash
-git clone https://github.com/kurcitoprogramador/bjj.git
-cd bjj
+git clone https://github.com/kurcitoprogramador/arbolito-no-gi-encurtido.git
+cd arbolito-no-gi-encurtido
 npm install
 npm run dev
 ```
