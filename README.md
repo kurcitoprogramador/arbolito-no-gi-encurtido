@@ -121,7 +121,10 @@ acá puedes mover a tu antojo: La [guía técnica](docs/guia-tecnica.md) cuenta 
 
 ## Antes de probar esto con alguien
 
-La app ayuda a estudiar, pero no reemplaza a tu profesor, porque los profes son lo mejor, soy todo lo que soy gracias a ellos y a mi mami, aunque, hay un montón de taraos, de todos se aprende. Entrena con supervisión que si no te rompes (como sho), mete las llaves despacio y suelta apenas tu compañero dé tap, no seas imbécil. Las de pierna, con más cuidado todavía:esas no avisan.
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/img/antes-de-probar-celular.webp">
+  <img src="docs/img/antes-de-probar.webp" alt="La app ayuda a estudiar, pero no reemplaza a tu profesor, porque los profes son lo mejor, soy todo lo que soy gracias a ellos y a mi mami, aunque, hay un montón de taraos, de todos se aprende. Entrena con supervisión que si no te rompes (como sho), mete las llaves despacio y suelta apenas tu compañero dé tap, no seas imbécil. Las de pierna, con más cuidado todavía:esas no avisan." width="100%">
+</picture>
 
 ## Licencia
 
