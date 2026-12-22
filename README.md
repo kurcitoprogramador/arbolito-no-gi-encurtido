@@ -83,7 +83,9 @@ Mira esto: en ADCC, el duck under salió el 42.9% de las veces. Igualito que el 
 
 Para no caer en eso hay un modelo bayesiano, un *beta-binomial model*. La idea es simple: si una técnica tiene pocos intentos, no le crees del todo a su porcentaje y lo acercas al promedio de los demás derribos. Si tiene muchos, casi no lo tocas.
 
-<img src="docs/img/modelo-bayes.svg" alt="Tasas de derribo: valor observado, media del modelo e intervalo de credibilidad del 95%" width="100%">
+<img src="docs/img/modelo-bayes-es.svg" alt="Tasas de derribo: valor observado, media del modelo e intervalo de credibilidad del 95%" width="100%">
+
+El gráfico trae todos los derribos con datos. La tabla, una selección.
 
 | Derribo | Intentos | Lo que se vio (*raw rate*) | Lo que estima el modelo (*posterior mean*) | Rango probable (*95% credible interval*) |
 |---|---:|---:|---:|---:|

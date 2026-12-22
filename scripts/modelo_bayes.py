@@ -101,27 +101,36 @@ Posterior probability that technique A has a higher underlying success rate than
 |---|---|---:|
 {comp}""", encoding='utf8', newline='\n')
 
-# Forest plot
-X0, W, Y0, H = 250, 620, 118, 34
-x = lambda v: X0 + W * v / 0.8
-o = []
-t = lambda px, py, s, c='#c3c2b7', z=14, a='start', w=400: o.append(f'<text x="{px:.1f}" y="{py:.1f}" fill="{c}" font-size="{z}" text-anchor="{a}" font-weight="{w}">{s}</text>')
-alto = Y0 + H * len(T) + 62
-t(28, 38, 'Takedown success in ADCC, raw and modelled', '#ffffff', 20, w=600)
-t(28, 62, 'Worlds 2022 and 2024. Small samples are pulled towards the group mean.')
-for px, lleno, s in ((250, True, 'Posterior mean and 95% credible interval'), (580, False, 'Raw rate')):
-    o.append(f'<circle cx="{px}" cy="87" r="5" fill="{"#3987e5" if lleno else "#1a1a19"}" stroke="{"#3987e5" if lleno else "#c3c2b7"}" stroke-width="2"/>'); t(px + 13, 92, s, z=13)
-fin = Y0 + H * len(T)
-for v in (0, .2, .4, .6, .8):
-    o.append(f'<line x1="{x(v):.1f}" y1="{Y0 - 8}" x2="{x(v):.1f}" y2="{fin}" stroke="#383835"/>'); t(x(v), fin + 22, f'{v:.0%}', z=13, a='middle')
-o.append(f'<line x1="{x(der[0]):.1f}" y1="{Y0 - 8}" x2="{x(der[0]):.1f}" y2="{fin}" stroke="#c3c2b7" stroke-dasharray="4 4"/>')
-t(x(der[0]), fin + 44, f'Prior mean {pc(der[0])}', z=13, a='middle')
-for i, (k, r) in enumerate(T.items()):
-    y = Y0 + H * i + H / 2
-    t(X0 - 16, y + 5, k.replace(' (foot sweep)', ''), '#ffffff', a='end')
-    o.append(f'<line x1="{x(r["ci"][0]):.1f}" y1="{y}" x2="{x(r["ci"][1]):.1f}" y2="{y}" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>')
-    o.append(f'<circle cx="{x(r["media"]):.1f}" cy="{y}" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>')
-    o.append(f'<circle cx="{x(r["cruda"]):.1f}" cy="{y}" r="4.5" fill="none" stroke="#c3c2b7" stroke-width="2"/>')
-    t(X0 + W + 24, y + 5, f'{r["media"]:.0%}', '#ffffff', w=600); t(X0 + W + 68, y + 5, f'n = {r["n"]}', z=13)
-(RAIZ / 'docs/img/modelo-bayes.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {alto}" width="1000" height="{alto}" role="img" aria-label="Forest plot of ADCC takedown success rates, raw and modelled" font-family="system-ui, -apple-system, Segoe UI, sans-serif"><rect width="1000" height="{alto}" rx="12" fill="#1a1a19"/>' + ''.join(o) + '</svg>\n', encoding='utf8', newline='\n')
+# Forest plot, one per language
+def grafico(archivo, L):
+    X0, W, Y0, H = 250, 620, 118, 34
+    x = lambda v: X0 + W * v / 0.8
+    o = []
+    t = lambda px, py, s, c='#c3c2b7', z=14, a='start', w=400: o.append(f'<text x="{px:.1f}" y="{py:.1f}" fill="{c}" font-size="{z}" text-anchor="{a}" font-weight="{w}">{s}</text>')
+    alto = Y0 + H * len(T) + 62
+    t(28, 38, L['titulo'], '#ffffff', 20, w=600)
+    t(28, 62, L['sub'])
+    for px, lleno, s in ((250, True, L['media']), (580, False, L['cruda'])):
+        o.append(f'<circle cx="{px}" cy="87" r="5" fill="{"#3987e5" if lleno else "#1a1a19"}" stroke="{"#3987e5" if lleno else "#c3c2b7"}" stroke-width="2"/>'); t(px + 13, 92, s, z=13)
+    fin = Y0 + H * len(T)
+    for v in (0, .2, .4, .6, .8):
+        o.append(f'<line x1="{x(v):.1f}" y1="{Y0 - 8}" x2="{x(v):.1f}" y2="{fin}" stroke="#383835"/>'); t(x(v), fin + 22, f'{v:.0%}', z=13, a='middle')
+    o.append(f'<line x1="{x(der[0]):.1f}" y1="{Y0 - 8}" x2="{x(der[0]):.1f}" y2="{fin}" stroke="#c3c2b7" stroke-dasharray="4 4"/>')
+    t(x(der[0]), fin + 44, f'{L["prior"]} {pc(der[0])}', z=13, a='middle')
+    for i, (k, r) in enumerate(T.items()):
+        y = Y0 + H * i + H / 2
+        t(X0 - 16, y + 5, k.replace(' (foot sweep)', ''), '#ffffff', a='end')
+        o.append(f'<line x1="{x(r["ci"][0]):.1f}" y1="{y}" x2="{x(r["ci"][1]):.1f}" y2="{y}" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>')
+        o.append(f'<circle cx="{x(r["media"]):.1f}" cy="{y}" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>')
+        o.append(f'<circle cx="{x(r["cruda"]):.1f}" cy="{y}" r="4.5" fill="none" stroke="#c3c2b7" stroke-width="2"/>')
+        t(X0 + W + 24, y + 5, f'{r["media"]:.0%}', '#ffffff', w=600); t(X0 + W + 68, y + 5, f'n = {r["n"]}', z=13)
+    (RAIZ / 'docs/img' / archivo).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {alto}" width="1000" height="{alto}" role="img" aria-label="{L['aria']}" font-family="system-ui, -apple-system, Segoe UI, sans-serif"><rect width="1000" height="{alto}" rx="12" fill="#1a1a19"/>' + ''.join(o) + '</svg>\n', encoding='utf8', newline='\n')
+
+
+grafico('modelo-bayes.svg', dict(titulo='Takedown success in ADCC, raw and modelled', sub='Worlds 2022 and 2024. Small samples are pulled towards the group mean.',
+                                 media='Posterior mean and 95% credible interval', cruda='Raw rate', prior='Prior mean',
+                                 aria='Forest plot of ADCC takedown success rates, raw and modelled'))
+grafico('modelo-bayes-es.svg', dict(titulo='Derribos en ADCC: lo que se vio y lo que estima el modelo', sub='Mundiales 2022 y 2024. Con pocos intentos, el modelo acerca la tasa al promedio del grupo.',
+                                    media='Estimación del modelo e intervalo del 95%', cruda='Lo que se vio', prior='Promedio del grupo',
+                                    aria='Derribos en ADCC: tasa observada y estimación del modelo con su intervalo del 95%'))
 print('prior', der[:2], sub[:2])
