@@ -54,9 +54,9 @@ Cuántas veces se intentó cada técnica en ADCC y cuántas salió, siempre con 
 
 ### Estudiar con video por si te gustan mucho los tiktoks, y estás fatal de dopamina.
 
-Cada video trae apuntes en español por minuto. Tocas uno y salta justo a esa parte.
+Cada video trae apuntes en español por minuto (lo que pasa es que mi inglés tabajito). Tocas uno y salta justo a esa parte.
 
-## Cómo se llama cada cosa
+## Cómo sonar como un pro
 
 En el tatami se mezclan nombres en inglés y en japonés, y a veces dos personas hablan de lo mismo sin saberlo. Aquí van los principales:
 
