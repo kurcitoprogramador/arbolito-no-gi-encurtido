@@ -34,19 +34,9 @@ Soy Kurt y este es el árbol con el que entreno. En los muñecos, el claro soy y
 
 ## Rolas encurtidas
 
-Técnicas sacadas de sparring, con flechas y seguimiento del cuerpo. El verde hace la técnica y el rosado es el rival. Toca cualquiera para verla en grande y en cámara lenta.
+Técnicas sacadas de sparring, repartidas por esta página, con flechas y seguimiento del cuerpo. El verde hace la técnica y el rosado es el rival. Toca cualquiera para verla en grande y en cámara lenta.
 
-<table>
-<tr>
-<td align="center" colspan="2"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#02-duck-under-mat-return"><img src="docs/img/rolas/02-duck-under-mat-return.webp" alt="Duck under + Mat return, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Duck under + Mat return</b></td>
-<td align="center" colspan="2"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#06-rotacion-espalda"><img src="docs/img/rolas/06-rotacion-espalda.webp" alt="Rolling back take, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Rolling back take</b></td>
-<td align="center" colspan="2"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#07-single-leg"><img src="docs/img/rolas/07-single-leg.webp" alt="Single leg, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Single leg</b></td>
-</tr>
-<tr>
-<td align="center" colspan="3"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#08-barrido-por-dentro"><img src="docs/img/rolas/08-barrido-por-dentro.webp" alt="Barrido por dentro, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Barrido por dentro</b></td>
-<td align="center" colspan="3"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#12-gancho-y-derribo"><img src="docs/img/rolas/12-gancho-y-derribo.webp" alt="Inside trip + Sacrifice throw, con flechas y seguimiento del cuerpo" width="270"></a><br><b>Inside trip + Sacrifice throw</b></td>
-</tr>
-</table>
+<p align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#02-duck-under-mat-return"><img src="docs/img/rolas/02-duck-under-mat-return.webp" alt="Duck under + Mat return, con flechas y seguimiento del cuerpo" width="440"></a><br><b>Duck under + Mat return</b></p>
 
 ## Lo que puedes hacer
 
@@ -72,6 +62,8 @@ Cuántas veces se intentó cada técnica en ADCC y cuántas salió, siempre con 
 
 Cada video trae apuntes en español por minuto (lo que pasa es que mi inglés tabajito). Tocas uno y salta justo a esa parte.
 
+<p align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#06-rotacion-espalda"><img src="docs/img/rolas/06-rotacion-espalda.webp" alt="Rolling back take, con flechas y seguimiento del cuerpo" width="440"></a><br><b>Rolling back take</b></p>
+
 ## Cómo sonar como un pro
 
 En el tatami se mezclan nombres en inglés y en japonés, y a veces dos personas hablan de lo mismo sin saberlo. Aquí van los principales:
@@ -92,6 +84,8 @@ En el tatami se mezclan nombres en inglés y en japonés, y a veces dos personas
 | Llave recta de tobillo | Straight ankle lock | *Akiresu ken gatame* (アキレス腱固め) |
 
 Y para ubicarte rápido: *tachi-waza* (立技) es lo que pasa de pie, *ne-waza* (寝技) lo que pasa en el suelo, *ashi-waza* (足技) las técnicas con los pies, *shime-waza* (絞技) las estrangulaciones y *kansetsu-waza* (関節技) las llaves. La lista completa está en el [glosario](docs/glossary.md).
+
+<p align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#07-single-leg"><img src="docs/img/rolas/07-single-leg.webp" alt="Single leg, con flechas y seguimiento del cuerpo" width="440"></a><br><b>Single leg</b></p>
 
 ## Los números, sin que te engañen, que estoy estudiando para esto, tómame en serio.
 
@@ -121,6 +115,8 @@ Lo que se saca de ahí:
 
 Ojo: son números de gente de élite. No te dicen cuánto te va a salir a ti el martes en la academia. Si quieres ver cómo funciona por dentro, está [explicado aquí](docs/metodos-estadisticos.md). hay que ser bastante inteligentes la verdad, ngl, pero, si yo pude...
 
+<p align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#08-barrido-por-dentro"><img src="docs/img/rolas/08-barrido-por-dentro.webp" alt="Barrido por dentro, con flechas y seguimiento del cuerpo" width="440"></a><br><b>Barrido por dentro</b></p>
+
 ## Si quieres correrla tú mismo:
 
 Necesitas una versión reciente de [Node.js](https://nodejs.org) (la probé con la 24).
@@ -134,6 +130,8 @@ npm run dev
 ```
 
 acá puedes mover a tu antojo: La [guía técnica](docs/guia-tecnica.md) cuenta cómo está armada y cómo agregar posiciones, videos o fotos. usando React, TypeScript, three.js, React Flow, Recharts, Tailwind CSS y Vite. pero tú puedes meter lo que quieras la verdad.
+
+<p align="center"><a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/#12-gancho-y-derribo"><img src="docs/img/rolas/12-gancho-y-derribo.webp" alt="Inside trip + Sacrifice throw, con flechas y seguimiento del cuerpo" width="440"></a><br><b>Inside trip + Sacrifice throw</b></p>
 
 ## Antes de probar esto con alguien
 
