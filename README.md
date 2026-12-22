@@ -79,7 +79,7 @@ Y para ubicarte rápido: *tachi-waza* (立技) es lo que pasa de pie, *ne-waza* 
 
 ## Los números, sin que te engañen, que estoy estudiando para esto, tómame en serio.
 
-Mira esto: en ADCC, el duck under salió el 42.9% de las veces. Igualito que el bodylock. ¿Son igual de buenos? No tan rápido: el duck under se intentó 7 veces y el bodylock, 49. Con 7 intentos, un poco de suerte te cambia todo.
+Mira esto: en ADCC, el duck under salió el 42.9% de las veces. Igualito que el bodylock. Son igual de buenos? No tan rápido: el duck under se intentó 7 veces y el bodylock, 49. Con 7 intentos, un poco de suerte te cambia todo.ojito.
 
 Para no caer en eso hay un modelo bayesiano, un *beta-binomial model*. La idea es simple: si una técnica tiene pocos intentos, no le crees del todo a su porcentaje y lo acercas al promedio de los demás derribos. Si tiene muchos, casi no lo tocas.
 
@@ -103,11 +103,12 @@ Lo que se saca de ahí:
 - **El duck under promete, pero falta verlo más.** El modelo lo baja a 30.9% y deja un rango enorme.
 - **Las combinaciones cuentan.** El capítulo de derribos tiene una sección de *renraku waza* (連絡技): amenazas con una técnica y rematas con otra según cómo reaccione. Esas son criterio propio, no salen de conteos.
 
-Ojo: son números de gente de élite. No te dicen cuánto te va a salir a ti el martes en la academia. Si quieres ver cómo funciona por dentro, está [explicado aquí](docs/metodos-estadisticos.md).
+Ojo: son números de gente de élite. No te dicen cuánto te va a salir a ti el martes en la academia. Si quieres ver cómo funciona por dentro, está [explicado aquí](docs/metodos-estadisticos.md). hay que ser bastante inteligentes la verdad, ngl, pero, si yo pude...
 
 ## Si quieres correrla tú mismo:
 
 Necesitas una versión reciente de [Node.js](https://nodejs.org) (la probé con la 24).
+o me contactas y te guío
 
 ```bash
 git clone https://github.com/kurcitoprogramador/arbolito-no-gi-encurtido.git
@@ -120,7 +121,7 @@ acá puedes mover a tu antojo: La [guía técnica](docs/guia-tecnica.md) cuenta 
 
 ## Antes de probar esto con alguien
 
-La app ayuda a estudiar, pero no reemplaza a tu profesor. Entrena con supervisión, mete las llaves despacio y suelta apenas tu compañero dé tap. Las de pierna, con más cuidado todavía: a veces no duele hasta que ya es tarde.
+La app ayuda a estudiar, pero no reemplaza a tu profesor, porque los profes son lo mejor, soy todo lo que soy gracias a ellos y a mi mami, aunque, hay un montón de taraos, de todos se aprende. Entrena con supervisión que si no te rompes (como sho), mete las llaves despacio y suelta apenas tu compañero dé tap, no seas imbécil. Las de pierna, con más cuidado todavía:esas no avisan.
 
 ## Licencia
 
