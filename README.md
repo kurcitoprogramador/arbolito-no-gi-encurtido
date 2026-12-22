@@ -1,64 +1,81 @@
 <div align="center">
 
-# No-Gi Decision Tree
+# Árbol táctico No-Gi
 
-**An interactive decision graph for No-Gi grappling, with 3D motion, video study and statistics from ADCC competition.**
+**¿Y ahora qué hago? Un mapa para responder eso en pleno sparring, con 3D, videos y números de ADCC.**
 
-[**Open the app**](https://kurcitoprogramador.github.io/bjj/) &nbsp;·&nbsp; [Statistical methods](docs/statistical-methods.md) &nbsp;·&nbsp; [Technique glossary](docs/glossary.md) &nbsp;·&nbsp; [Español](README.es.md)
+[**Abrir la app**](https://kurcitoprogramador.github.io/bjj/) &nbsp;·&nbsp; [El modelo, explicado](docs/metodos-estadisticos.md) &nbsp;·&nbsp; [Glosario](docs/glossary.md) &nbsp;·&nbsp; [English](README.en.md)
 
-<a href="https://kurcitoprogramador.github.io/bjj/"><img src="docs/img/derribos.png" alt="Takedown chapter: the bodylock route highlighted on the tree, next to its 3D animation" width="100%"></a>
+<a href="https://kurcitoprogramador.github.io/bjj/"><img src="docs/img/derribos.png" alt="Capítulo de derribos: la ruta al bodylock encendida en el árbol, junto a su animación 3D" width="100%"></a>
 
 </div>
 
-## Overview
+## De qué va esto
 
-Grappling is a sequence of decisions under resistance. This project models it as a **directed graph**: each node is a position, each edge is an action, and the opponent's reactions are edges too. Choose a position and you see the available attacks, the likely counters and where each one leads.
+Seguro te ha pasado: aprendes una técnica en clase, la intentas en el sparring, el otro reacciona distinto y te quedas en blanco. Esta app es para ese momento.
 
-It is built for white belts, uses the ADCC ruleset as its reference and runs in the browser. The interface is in Spanish, with technique names in English.
+Es un árbol. Eliges dónde estás, ves qué puedes hacer, cómo te suele responder el rival y a dónde llegas. En inglés técnico eso se llama *decision graph*: cada posición es un punto y cada acción es una flecha que te lleva a otro.
 
-| Positions | Actions | Annotated videos | Sources |
+Está pensada para cinturón blanco, sigue las reglas ADCC y se abre en el navegador. No instalas nada.
+
+| Posiciones | Acciones | Videos con apuntes | Fuentes |
 |:---:|:---:|:---:|:---:|
 | 29 | 124 | 73 | 61 |
 
-## What it covers
+## Lo que puedes hacer
 
-Techniques are listed with their English name and, where an established one exists, their Japanese name. The full list is in the [glossary](docs/glossary.md).
+### Seguir una jugada de principio a fin
 
-| Phase | Examples |
-|---|---|
-| **Standing** (*tachi-waza*, 立技) | Single leg (*kuchiki taoshi*), double leg (*morote gari*), inner thigh throw (*uchi mata*) |
-| **Foot sweeps** (*ashi-waza*, 足技) | Foot sweep (*de ashi barai*), small inner reap (*kouchi gari*), small outer reap (*kosoto gari*) |
-| **Ground** (*ne-waza*, 寝技) | Side control (*yoko shiho gatame*), mount (*tate shiho gatame*), turtle (*kame*) |
-| **Chokes** (*shime-waza*, 絞技) | Rear naked choke (*hadaka jime*), guillotine (*mae hadaka jime*), triangle (*sankaku jime*) |
-| **Joint locks** (*kansetsu-waza*, 関節技) | Armbar (*juji gatame*), kimura (*gyaku ude garami*), straight ankle lock (*akiresu ken gatame*) |
+Elige una sumisión y mira el camino completo, desde que están de pie, en una sola animación 3D. Puedes girar la cámara, acercarte y ponerla en cámara lenta para ver bien los agarres.
 
-## Features
+<img src="docs/img/arbol.png" alt="Árbol centrado en ashi garami, con el visor 3D y la explicación" width="100%">
 
-### Decision graph with 3D motion
+### Ponerte a prueba
 
-Follow a route from standing to submission and watch it as one continuous animation. The viewer has free camera, slow motion and frame scrubbing.
+El test te muestra un movimiento y te pregunta cómo se llama o qué harías ahí. Lo que ya sabes te lo pregunta cada vez menos; lo que fallas vuelve pronto. Eso es *spaced repetition*, repaso espaciado. También se fija en qué técnicas confundes entre sí y te las vuelve a poner juntas.
 
-<img src="docs/img/arbol.png" alt="Decision graph centred on ashi garami, with the 3D viewer and the explanation" width="100%">
+<img src="docs/img/test.png" alt="Pregunta del test con una animación 3D y cuatro alternativas" width="100%">
 
-### Adaptive test
+### Ver qué funciona de verdad
 
-Questions on technique names, positions and what to do next, scheduled with spaced repetition. The test records which answers you confuse and brings those pairs back. Progress stays in your browser.
+Cuántas veces se intentó cada técnica en ADCC y cuántas salió, siempre con su fuente. También están IBJJF No-Gi y UFC para comparar.
 
-<img src="docs/img/test.png" alt="Test question with a 3D animation and four options" width="100%">
+<img src="docs/img/estadisticas.png" alt="Gráficos de derribos con mejor tasa de éxito y más intentados en ADCC" width="100%">
 
-### Competition statistics
+### Estudiar con video
 
-Success rates per technique with sample size, source and Wilson interval. ADCC is the reference; IBJJF No-Gi and UFC are shown for comparison.
+Cada video trae apuntes en español por minuto. Tocas uno y salta justo a esa parte.
 
-<img src="docs/img/estadisticas.png" alt="Bar charts of ADCC takedown success rates and attempts" width="100%">
+## Cómo se llama cada cosa
 
-## Statistical model
+En el tatami se mezclan nombres en inglés y en japonés, y a veces dos personas hablan de lo mismo sin saberlo. Aquí van los principales:
 
-Raw percentages mislead when a technique was tried only a few times. An empirical-Bayes **beta-binomial model** corrects this through *partial pooling*: each technique keeps its own evidence, and small samples are pulled towards the group average.
+| En español | En inglés | En japonés |
+|---|---|---|
+| Derribo a una pierna | Single leg | *Kuchiki taoshi* (朽木倒), el más parecido |
+| Derribo a dos piernas | Double leg | *Morote gari* (双手刈), el más parecido |
+| Barrida al pie que avanza | Foot sweep | *De ashi barai* (出足払) |
+| Proyección con el muslo por dentro | Inner thigh throw | *Uchi mata* (内股) |
+| Montada | Mount | *Tate shiho gatame* (縦四方固), el más parecido |
+| Control lateral | Side control | *Yoko shiho gatame* (横四方固), el más parecido |
+| Mataleón | Rear naked choke | *Hadaka jime* (裸絞) |
+| Guillotina | Guillotine | *Mae hadaka jime* (前裸絞) |
+| Triángulo | Triangle choke | *Sankaku jime* (三角絞) |
+| Llave recta de codo | Armbar | *Ude hishigi juji gatame* (腕挫十字固) |
+| Kimura | Kimura | *Gyaku ude garami* (逆腕緘) |
+| Llave recta de tobillo | Straight ankle lock | *Akiresu ken gatame* (アキレス腱固め) |
 
-<img src="docs/img/modelo-bayes.svg" alt="Forest plot of takedown success rates: raw rate, posterior mean and 95% credible interval" width="100%">
+Y para ubicarte rápido: *tachi-waza* (立技) es lo que pasa de pie, *ne-waza* (寝技) lo que pasa en el suelo, *ashi-waza* (足技) las técnicas con los pies, *shime-waza* (絞技) las estrangulaciones y *kansetsu-waza* (関節技) las llaves. La lista completa está en el [glosario](docs/glossary.md).
 
-| Takedown | Attempts | Raw rate | Modelled rate | 95% credible interval |
+## Los números, sin que te engañen
+
+Mira esto: en ADCC, el duck under salió el 42.9% de las veces. Igualito que el bodylock. ¿Son igual de buenos? No tan rápido: el duck under se intentó 7 veces y el bodylock, 49. Con 7 intentos, un poco de suerte te cambia todo.
+
+Para no caer en eso hay un modelo bayesiano, un *beta-binomial model*. La idea es simple: si una técnica tiene pocos intentos, no le crees del todo a su porcentaje y lo acercas al promedio de los demás derribos. Si tiene muchos, casi no lo tocas.
+
+<img src="docs/img/modelo-bayes.svg" alt="Tasas de derribo: valor observado, media del modelo e intervalo de credibilidad del 95%" width="100%">
+
+| Derribo | Intentos | Lo que se vio (*raw rate*) | Lo que estima el modelo (*posterior mean*) | Rango probable (*95% credible interval*) |
 |---|---:|---:|---:|---:|
 | Mat return | 42 | 59.5% | **52.3%** | 38.8% to 65.5% |
 | Bodylock | 49 | 42.9% | **39.4%** | 27.4% to 52.0% |
@@ -68,14 +85,16 @@ Raw percentages mislead when a technique was tried only a few times. An empirica
 | Single leg | 382 | 14.9% | **15.1%** | 11.8% to 18.8% |
 | De ashi barai (foot sweep) | 81 | 7.4% | **9.2%** | 4.2% to 15.8% |
 
-- **Bodylock beats single leg** in finishing rate with probability above 0.999, although single leg is attempted almost eight times as often.
-- **Duck under looks as good as bodylock** in raw terms. With 7 attempts, the model lowers it to 30.9% and leaves a wide interval.
+Lo que se saca de ahí:
 
-These figures describe elite competitors and do not predict a beginner's results. Assumptions, limitations and code: [statistical methods](docs/statistical-methods.md) and [full output](docs/modelo-bayes.md).
+- **El bodylock termina más que el single leg**, y el modelo está casi seguro: más de 99.9% de probabilidad. Lo curioso es que el single leg se intenta casi ocho veces más.
+- **El duck under promete, pero falta verlo más.** El modelo lo baja a 30.9% y deja un rango enorme.
 
-## Run it locally
+Ojo: son números de gente de élite. No te dicen cuánto te va a salir a ti el martes en la academia. Si quieres ver cómo funciona por dentro, está [explicado aquí](docs/metodos-estadisticos.md).
 
-Requires a recent version of [Node.js](https://nodejs.org) (tested with 24).
+## Si quieres correrla en tu compu
+
+Necesitas una versión reciente de [Node.js](https://nodejs.org) (la probé con la 24).
 
 ```bash
 git clone https://github.com/kurcitoprogramador/bjj.git
@@ -84,16 +103,16 @@ npm install
 npm run dev
 ```
 
-`npm run build` validates the data and produces a single self-contained HTML file. The model needs only Python: `python scripts/modelo_bayes.py`. Architecture and data format are in the [technical guide](docs/guia-tecnica.md) (Spanish).
+¿Quieres meterle mano? La [guía técnica](docs/guia-tecnica.md) cuenta cómo está armada y cómo agregar posiciones, videos o fotos. Usa React, TypeScript, three.js, React Flow, Recharts, Tailwind CSS y Vite.
 
-**Stack:** React, TypeScript, three.js, React Flow, Recharts, Tailwind CSS, Vite.
+## Antes de probar esto con alguien
 
-## Safety
+La app ayuda a estudiar, pero no reemplaza a tu profesor. Entrena con supervisión, mete las llaves despacio y suelta apenas tu compañero dé tap. Las de pierna, con más cuidado todavía: a veces no duele hasta que ya es tarde.
 
-This is a study aid, not a substitute for a coach. Practise under supervision, apply joint locks slowly and release as soon as your partner taps.
+## Licencia
 
-## License
+El código y los textos propios van con [licencia MIT](LICENSE): úsalos, cámbialos y compártelos, sólo conserva el aviso de autoría.
 
-Original code and text are under the [MIT License](LICENSE). Third-party material keeps its own terms: photographs from Wikimedia Commons (public domain, CC BY and CC BY-SA) are credited in [CREDITOS.md](CREDITOS.md), motion data derives from [GrappleMap](https://github.com/Eelis/GrappleMap) (public domain), and videos belong to their channels and play through YouTube.
+Lo que es de otros sigue siendo de otros. Las fotos son de Wikimedia Commons, las animaciones salen de [GrappleMap](https://github.com/Eelis/GrappleMap) y los videos son de sus canales. Los detalles están en [CREDITOS.md](CREDITOS.md).
 
-Independent project, not affiliated with ADCC, IBJJF, UFC or any linked channel.
+Proyecto independiente, sin relación con ADCC, IBJJF, UFC ni los canales enlazados.
