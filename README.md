@@ -8,6 +8,8 @@
 
 [**Abrir la app**](https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/) &nbsp;·&nbsp; [El modelo, explicado](docs/metodos-estadisticos.md) &nbsp;·&nbsp; [Glosario](docs/glossary.md) &nbsp;·&nbsp; [English](README.en.md)
 
+<a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/rolas/presentacion.mp4"><img src="docs/img/presentacion.webp" alt="Video de 15 segundos: el árbol, las técnicas en 3D, los números de ADCC, la práctica de nombres y las rolas con seguimiento" width="100%"></a>
+
 <a href="https://kurcitoprogramador.github.io/arbolito-no-gi-encurtido/"><img src="docs/img/derribos.png" alt="Capítulo de derribos: la ruta al bodylock encendida en el árbol, junto a su animación 3D" width="100%"></a>
 
 </div>
