@@ -67,4 +67,4 @@ Seis mejoras, con datos, tipos y build revisados en cada paso.
 - Las cifras se comparan con los datos en `npm run datos`; `npm run docs:sync` las corrige.
 - El notebook leía las tasas desde `edges.json`, así que se habría roto. Ahora hereda igual que la app.
 - La carpeta local estaba atrasada respecto al repo publicado. Se trajeron de ahí el README, la licencia, los créditos, los documentos, `index.html` y `scripts/modelo_bayes.py`.
-- Las capturas de pantalla del README son anteriores a estos cambios y no muestran Mi Tatami ni el Plan A.
+- Capturas del README renovadas, con dos nuevas: Mi Tatami y Plan A, hechas con datos de ejemplo.

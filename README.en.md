@@ -56,6 +56,8 @@ Questions on technique names, positions and what to do next, scheduled with spac
 
 Log successes and failures from your own sparring and compare them with elite ADCC rates; a weak prior worth four attempts keeps small samples honest. Mark the positions and actions of your game plan and the graph lists the opponent reactions you have no answer for yet.
 
+<img src="docs/img/plan-a.png" alt="Plan A mode: the game plan highlighted on the graph and the list of unanswered opponent reactions" width="100%">
+
 ### Competition statistics
 
 Success rates per technique with sample size, source and Wilson interval. ADCC is the reference; IBJJF No-Gi and UFC are shown for comparison.

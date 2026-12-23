@@ -118,6 +118,8 @@ El capítulo también trae combinaciones, la tabla con intervalo y tasa ajustada
 
 En cada acción tuya hay un panel **Mi Tatami**. Después de rodar tocas **+ Éxito** o **+ Fallo / Frenado** y, si quieres, dejas una nota corta. Si te equivocaste, deshaces el último.
 
+<p align="center"><img src="docs/img/tatami.png" alt="Panel Mi Tatami con 3 de 5 intentos anotados, comparado con la élite de ADCC" width="440"><br>Con intentos de ejemplo, no son los míos</p>
+
 Con eso la app compara **Élite ADCC vs. Mi Tatami**: cuántas te salieron de cuántas intentaste (k/n), cuánto estima el modelo que te sale de verdad y su rango. Con dos o tres intentos no te va a decir que eres un crack ni que no sirves: parte del dato de ADCC y se va moviendo hacia lo tuyo conforme anotas. Los números de por dentro están [más abajo](#el-modelo-por-dentro).
 
 ### Mi Plan A
@@ -125,6 +127,8 @@ Con eso la app compara **Élite ADCC vs. Mi Tatami**: cuántas te salieron de cu
 Marca con **+ Plan A** las posiciones y acciones que son tu juego. En el árbol, el botón **Mi Plan A** apaga lo demás y deja encendido tu plan junto con lo que el rival puede hacerte desde ahí.
 
 Lo útil es la lista de **sin respuesta**: reacciones del rival que te dejan en una posición donde tu plan no tiene nada marcado. O sea, justo donde te vas a quedar en blanco. Cada una trae hasta tres respuestas del árbol para agregarlas con un toque.
+
+<img src="docs/img/plan-a.png" alt="Modo Mi Plan A: el plan encendido en el árbol y la lista de reacciones del rival sin respuesta" width="100%">
 
 ### testearte
 
