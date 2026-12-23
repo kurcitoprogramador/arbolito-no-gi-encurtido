@@ -1,3 +1,8 @@
 node_modules
 dist
 BJJ-Arbol-Tactico.html
+
+# Avance personal: test, bitácora de tatami y Plan A
+data/usuario_estado.json
+data/usuario_estado.json.tmp
+arbolito-progreso-*.json

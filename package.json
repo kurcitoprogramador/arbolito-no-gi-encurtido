@@ -6,6 +6,10 @@
   "scripts": {
     "dev": "vite",
     "datos": "node scripts/validar-datos.mjs",
+    "animaciones": "node scripts/generar-animaciones.ts",
+    "videos:check": "node scripts/check-videos.mjs",
+    "docs:check": "node scripts/metricas-docs.mjs",
+    "docs:sync": "node scripts/metricas-docs.mjs --corregir",
     "build": "node scripts/validar-datos.mjs && tsc --noEmit && vite build && node scripts/copiar-entregable.mjs",
     "preview": "vite preview"
   },

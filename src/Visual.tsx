@@ -3,6 +3,7 @@ import Escena3D, { COLOR_RIVAL, COLOR_TU } from './Escena3D'
 import Foto, { fotoDe } from './Foto'
 import Videos from './Video'
 import { clipArista, clipNodo, videosDeId, type Clip, NOMBRE } from './anim'
+import { origenDe } from './origen'
 import { aristaPorId, nodoPorId } from './datos'
 
 const Leyenda = () => (
@@ -43,7 +44,7 @@ export default function Visual({ id, visualRef, alto, sinVideo = false }: { id: 
             <span className="flex flex-wrap items-center justify-between gap-2"><Leyenda /><span>Arrastra para girar la cámara</span></span>
             <span className="block">
               {directo
-                ? <>Movimiento de referencia de <a className="enlace" href="https://github.com/Eelis/GrappleMap" target="_blank" rel="noreferrer">GrappleMap</a> (dominio público): {clip.src.join(', ')}. {clip.nota ?? 'Puede ser una variante distinta a la descrita.'}</>
+                ? <>{origenDe(clip) === 'procedural' ? 'Pose de partida' : 'Movimiento de referencia'} de <a className="enlace" href="https://github.com/Eelis/GrappleMap" target="_blank" rel="noreferrer">GrappleMap</a> (dominio público): {clip.src.join(', ')}. {clip.nota ?? 'Puede ser una variante distinta a la descrita.'}</>
                 : <>GrappleMap no trae esta transición exacta. Ves la posición de partida y la de llegada, sin recorrido inventado. El video muestra la técnica completa.</>}
             </span>
           </figcaption>

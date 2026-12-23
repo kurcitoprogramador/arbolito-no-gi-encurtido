@@ -1,6 +1,6 @@
 # Fuentes y metodología
 
-Revisión: 21 de diciembre de 2026. Los datos están en `data/stats_summary.json`; las aristas del grafo copian de ahí sus tasas.
+Revisión: 21 de diciembre de 2026. Los datos están en `data/stats_summary.json`; las acciones del grafo toman de ahí sus tasas al cargar, sin copiarlas.
 
 ## Lo esencial
 

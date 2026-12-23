@@ -173,8 +173,9 @@ export default function Test({ ir }: { ir: (s: Seleccion) => void }) {
       if (!elegida && i >= 0 && opciones[i]) { e.preventDefault(); responder(opciones[i]) }
       else if (elegida && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); siguiente() }
     }
-    window.addEventListener('keydown', tecla)
-    return () => window.removeEventListener('keydown', tecla)
+    // En captura: después de responder, Espacio pasa de pregunta y no llega al visor 3D
+    window.addEventListener('keydown', tecla, true)
+    return () => window.removeEventListener('keydown', tecla, true)
   }, [pestana, elegida, opciones, responder, siguiente])
 
   const cabecera = (
@@ -390,7 +391,7 @@ function Progreso({ pool, practicar, reiniciar }: { pool: Pregunta[]; practicar:
       </div>
 
       <div className="flex flex-wrap items-center justify-between gap-3 text-xs leading-snug text-tenue">
-        <p className="max-w-2xl">Cómo decide el test: cada pregunta vive en una caja. Si aciertas rápido sube y tarda más en volver (1, 3, 7, 16 y 35 días). Si fallas baja dos cajas, vuelve en la misma sesión y la alternativa que elegiste se guarda para ponértela otra vez junto a la correcta.{persistente ? ' El avance se guarda en este navegador.' : ' En esta ventana el navegador no deja guardar el avance.'}</p>
+        <p className="max-w-2xl">Cómo decide el test: cada pregunta vive en una caja. Si aciertas rápido sube y tarda más en volver (1, 3, 7, 16 y 35 días). Si fallas baja dos cajas, vuelve en la misma sesión y la alternativa que elegiste se guarda para ponértela otra vez junto a la correcta.{persistente ? ' El avance se guarda solo; con Abrir BJJ.cmd queda en un archivo de tu PC.' : ' En esta ventana el navegador no deja guardar el avance.'}</p>
         <button className="filtro" onClick={() => { if (window.confirm('¿Borrar todo tu avance del test? No se puede deshacer.')) reiniciar() }}>Borrar mi avance</button>
       </div>
     </div>

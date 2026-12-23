@@ -20,9 +20,9 @@ Grappling is a sequence of decisions under resistance. This project models it as
 
 It is built for white belts, uses the ADCC ruleset as its reference and runs in the browser. The interface is in Spanish, with technique names in English.
 
-| Positions | Actions | Annotated videos | Sources |
-|:---:|:---:|:---:|:---:|
-| 29 | 124 | 73 | 61 |
+| Positions | Actions | Annotated videos | Photos | Sources |
+|:---:|:---:|:---:|:---:|:---:|
+| <!-- m:nodos -->29<!-- /m --> | <!-- m:acciones -->124<!-- /m --> | <!-- m:videos -->73<!-- /m --> | <!-- m:fotos -->23<!-- /m --> | <!-- m:fuentes -->61<!-- /m --> |
 
 ## What it covers
 
@@ -40,15 +40,21 @@ Techniques are listed with their English name and, where an established one exis
 
 ### Decision graph with 3D motion
 
-Follow a route from standing to submission and watch it as one continuous animation. The viewer has free camera, slow motion and frame scrubbing.
+Follow a route from standing to submission and watch it as one continuous animation. The viewer has free camera, slow motion, frame scrubbing and keyboard shortcuts, and its timeline shows which parts are captured motion and which are blends.
+
+Of the <!-- m:animaciones -->124<!-- /m --> animated actions, <!-- m:reales -->103<!-- /m --> are recorded GrappleMap motion, <!-- m:interpoladas -->15<!-- /m --> are interpolated between two real positions, <!-- m:adaptadas -->3<!-- /m --> were adapted by hand and <!-- m:procedurales -->3<!-- /m --> are procedural (belly-down ankle lock, anaconda and americana). Everything that is not recorded motion says so in the app.
 
 <img src="docs/img/arbol.png" alt="Decision graph centred on ashi garami, with the 3D viewer and the explanation" width="100%">
 
 ### Adaptive test
 
-Questions on technique names, positions and what to do next, scheduled with spaced repetition. The test records which answers you confuse and brings those pairs back. Progress stays in your browser.
+Questions on technique names, positions and what to do next, scheduled with spaced repetition. The test records which answers you confuse and brings those pairs back. Progress stays in your browser, or in a local file when the app is opened with `Abrir BJJ.cmd`.
 
 <img src="docs/img/test.png" alt="Test question with a 3D animation and four options" width="100%">
+
+### Training log and Plan A
+
+Log successes and failures from your own sparring and compare them with elite ADCC rates; a weak prior worth four attempts keeps small samples honest. Mark the positions and actions of your game plan and the graph lists the opponent reactions you have no answer for yet.
 
 ### Competition statistics
 
@@ -88,7 +94,7 @@ npm install
 npm run dev
 ```
 
-`npm run build` validates the data and produces a single self-contained HTML file. The model needs only Python: `python scripts/modelo_bayes.py`. Architecture and data format are in the [technical guide](docs/guia-tecnica.md) (Spanish).
+`npm run build` validates the data and produces a single self-contained HTML file. The model needs only Python: `python scripts/modelo_bayes.py`. Architecture and data format are in the [second part of the Spanish README](README.md#2-arquitectura-datos-y-mantenimiento).
 
 **Stack:** React, TypeScript, three.js, React Flow, Recharts, Tailwind CSS, Vite.
 

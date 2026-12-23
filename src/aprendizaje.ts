@@ -1,8 +1,13 @@
 // Memoria del test: repetición espaciada por cajas (Leitner) y registro de confusiones.
 // Se guarda en el navegador; si no hay almacenamiento disponible, vive sólo mientras la página esté abierta.
+// Con la app abierta desde «Abrir BJJ.cmd», src/bitacora.ts la sincroniza además con data/usuario_estado.json.
 
 export interface Ficha { caja: number; vence: number; vistas: number; fallos: number; ultimo: number }
-export interface Memoria { fichas: Record<string, Ficha>; confusiones: Record<string, number> }
+export interface Memoria {
+  fichas: Record<string, Ficha>; confusiones: Record<string, number>
+  /** Cuándo se anotó cada confusión por última vez y cuándo se borró el avance: con eso se mezclan dos copias sin revivir lo borrado. */
+  confT?: Record<string, number>; borrado?: number
+}
 
 const CLAVE = 'bjj-test-v1'
 const DIA = 86_400_000
@@ -14,20 +19,56 @@ export const LENTA_MS = 12_000
 
 let memoria: Memoria | null = null
 export let persistente = true
+const oyentes = new Set<() => void>()
+/** Avisa cada vez que cambia la memoria del test. */
+export const alCambiar = (f: () => void) => { oyentes.add(f); return () => { oyentes.delete(f) } }
+
+const esObjeto = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x)
+const numero = (x: unknown) => (typeof x === 'number' && Number.isFinite(x) && x >= 0 ? x : 0)
+/** Lee una memoria de fuera (navegador, archivo o servidor) y se queda sólo con lo que tiene sentido. */
+export function limpiarMemoria(x: unknown): Memoria {
+  const m = esObjeto(x) ? x : {}, fichas: Memoria['fichas'] = {}, confusiones: Memoria['confusiones'] = {}, confT: Record<string, number> = {}
+  for (const [k, f] of Object.entries(esObjeto(m.fichas) ? m.fichas : {})) if (esObjeto(f)) {
+    fichas[k] = { caja: Math.min(INTERVALOS.length - 1, Math.floor(numero(f.caja))), vence: numero(f.vence), vistas: numero(f.vistas), fallos: numero(f.fallos), ultimo: numero(f.ultimo) }
+  }
+  for (const [k, n] of Object.entries(esObjeto(m.confusiones) ? m.confusiones : {})) if (numero(n)) confusiones[k] = numero(n)
+  for (const [k, t] of Object.entries(esObjeto(m.confT) ? m.confT : {})) if (k in confusiones && numero(t)) confT[k] = numero(t)
+  return { fichas, confusiones, confT, borrado: numero(m.borrado) }
+}
+/** Une dos copias: en cada ficha gana la respuesta más reciente; lo anterior al último borrado no vuelve. */
+export function mezclarMemoria(a: Memoria, b: Memoria): Memoria {
+  const borrado = Math.max(a.borrado ?? 0, b.borrado ?? 0)
+  const r = { fichas: {} as Memoria['fichas'], confusiones: {} as Memoria['confusiones'], confT: {} as Record<string, number>, borrado }
+  for (const m of [a, b]) {
+    for (const [k, f] of Object.entries(m.fichas)) if (!(borrado && f.ultimo <= borrado) && (!r.fichas[k] || f.ultimo > r.fichas[k].ultimo)) r.fichas[k] = f
+    for (const [k, n] of Object.entries(m.confusiones)) {
+      const t = m.confT?.[k] ?? 0
+      if (borrado && t <= borrado) continue
+      r.confusiones[k] = Math.max(n, r.confusiones[k] ?? 0)
+      if (t) r.confT[k] = Math.max(t, r.confT[k] ?? 0)
+    }
+  }
+  return r
+}
+const guardada = (): Memoria => limpiarMemoria(JSON.parse(localStorage.getItem(CLAVE) ?? 'null'))
 
 export function leer(): Memoria {
   if (memoria) return memoria
-  try {
-    const m = JSON.parse(localStorage.getItem(CLAVE) ?? 'null')
-    memoria = m && typeof m === 'object' && m.fichas && m.confusiones ? (m as Memoria) : { fichas: {}, confusiones: {} }
-  } catch { memoria = { fichas: {}, confusiones: {} }; persistente = false }
+  try { memoria = guardada() } catch (e) { memoria = limpiarMemoria(null); persistente = e instanceof SyntaxError }
   return memoria
 }
 function guardar() {
+  // Otra pestaña pudo guardar mientras tanto: se mezcla antes de escribir
+  try { memoria = mezclarMemoria(leer(), guardada()) } catch { /* sin copia que mezclar */ }
   try { localStorage.setItem(CLAVE, JSON.stringify(memoria)) } catch { persistente = false }
+  for (const f of oyentes) f()
 }
+/** Suma lo que venga de otra copia (servidor, archivo importado u otra pestaña). */
+export function incorporar(m: Memoria) { memoria = mezclarMemoria(leer(), m); guardar() }
+/** Lo que otra pestaña ya guardó: se suma sin volver a escribir, para que dos pestañas no se contesten sin fin. */
+export function absorber(m: Memoria) { memoria = mezclarMemoria(leer(), m) }
 export function borrar() {
-  memoria = { fichas: {}, confusiones: {} }
+  memoria = { ...limpiarMemoria(null), borrado: Date.now() }
   guardar()
 }
 
@@ -48,7 +89,8 @@ export function registrar(id: string, clase: string, correcta: string, elegida: 
   if (!ok) {
     f.fallos++; f.caja = Math.max(0, f.caja - 2)
     const k = claveConf(clase, correcta, elegida)
-    m.confusiones[k] = (m.confusiones[k] ?? 0) + 1
+    m.confusiones[k] = (m.confusiones[k] ?? 0) + 1;
+    (m.confT ??= {})[k] = ahora
   } else if (falloEnSesion) f.caja = 1
   else if (ms > LENTA_MS) f.caja = Math.max(1, f.caja)
   else f.caja = Math.min(INTERVALOS.length - 1, nueva ? 2 : f.caja + 1)

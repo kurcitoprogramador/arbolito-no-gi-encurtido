@@ -1,4 +1,5 @@
 import animJson from '../data/anim.json'
+import type { Origen } from './origen'
 import videosJson from '../data/videos.json'
 
 /** f: cuadros clave codificados; yo: cuál de las dos personas eres tú; src: nombres de GrappleMap usados. */
@@ -6,6 +7,8 @@ export interface Clip {
   f: string[]; yo: number; src: string[]; nota?: string
   /** Camino completo: cuadros ya decodificados (2 x 23 x 3, Kurt primero), marcas de cada paso y ancho del recorrido en metros. */
   crudo?: Float32Array[]; marcas?: { t: number; nombre: string; id: string; rival: boolean }[]; ancho?: number
+  /** De dónde sale cada trozo del camino: clip o fundido entre clips. */
+  tramos?: { desde: number; hasta: number; tipo: Origen | 'empalme' }[]
 }
 const anim = animJson as unknown as { nodos: Record<string, Clip>; aristas: Record<string, Clip> }
 

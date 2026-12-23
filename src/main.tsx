@@ -3,9 +3,10 @@ import { createRoot } from 'react-dom/client'
 import '@xyflow/react/dist/style.css'
 import './index.css'
 import App from './App'
+import { iniciar } from './bitacora'
 
-createRoot(document.getElementById('root')!).render(
+void iniciar().finally(() => createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />
   </StrictMode>,
-)
+))

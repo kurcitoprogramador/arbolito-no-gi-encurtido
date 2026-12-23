@@ -5,6 +5,7 @@ import Estadisticas from './Estadisticas'
 import Guia, { Sistemas } from './Guia'
 import Derribos from './Derribos'
 import Test from './Test'
+import { Progreso } from './Tatami'
 import { DIFICULTAD, TIPOS, aristaPorId, cumple, nodos, type Filtros, type Tipo } from './datos'
 
 const INICIO: Seleccion = { clase: 'nodo', id: 'enredo_piernas' }
@@ -63,6 +64,7 @@ export default function App() {
             <button key={v} className="filtro" aria-pressed={vista === v} onClick={() => setVista(v)}>{n}</button>
           ))}
         </nav>
+        <Progreso />
       </header>
 
       {vista === 'arbol' ? (

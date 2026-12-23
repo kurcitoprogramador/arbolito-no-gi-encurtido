@@ -226,3 +226,47 @@ button.video-mini:hover .video-play { background: #c4302b; }
 .respuesta { display: grid; gap: 3px; width: 100%; text-align: left; padding: 10px 14px; border: 1px solid var(--color-linea); border-radius: 10px; background: var(--color-panel); }
 .respuesta:hover { background: var(--color-realce); }
 .respuesta[aria-pressed='true'] { border-color: #f6a8c6; background: #2a1c25; }
+
+/* Mi Tatami y Plan A */
+.tatami-boton { height: 38px; padding: 0 14px; border: 1px solid #6b5565; border-radius: 8px; background: var(--color-realce); font-size: 14px; font-weight: 600; }
+.tatami-boton:hover { border-color: var(--color-foco); }
+.tatami-boton.bien { background: var(--color-foco); border-color: var(--color-foco); color: #1a1016; }
+.boton-mini:disabled { opacity: 0.45; cursor: default; }
+.tatami-fila { display: grid; gap: 4px; }
+.tatami-barra { position: relative; display: block; height: 14px; border-radius: 7px; background: var(--color-realce); overflow: hidden; }
+.tatami-rango { position: absolute; top: 4px; height: 6px; border-radius: 3px; opacity: 0.45; }
+.tatami-media { position: absolute; top: 0; width: 4px; height: 14px; margin-left: -2px; border-radius: 2px; }
+.tatami-punto { position: absolute; top: 3px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--color-texto); box-shadow: 0 0 0 1.5px var(--color-fondo); }
+.tatami-nota { display: block; width: 100%; margin-top: 4px; padding: 7px 9px; border: 1px solid var(--color-linea); border-radius: 7px; background: var(--color-fondo); color: var(--color-texto); font: inherit; font-size: 13px; resize: vertical; }
+.boton-plan { border: 1px dashed #6b5565; border-radius: 5px; padding: 1px 8px; font-size: 11.5px; color: var(--color-tenue); white-space: nowrap; }
+.boton-plan:hover { color: var(--color-texto); border-color: var(--color-foco); }
+.boton-plan[aria-pressed='true'] { border-style: solid; background: var(--color-foco); border-color: var(--color-foco); color: #1a1016; }
+
+/* Línea de tiempo del visor: de dónde sale cada tramo */
+.linea { position: relative; display: block; flex: 1; min-width: 120px; }
+.linea input { display: block; width: 100%; margin: 0; }
+.linea.con-tramos { padding-top: 12px; }
+.linea-pista { position: absolute; top: 0; left: 8px; right: 8px; height: 10px; } /* 8px: medio botón del control */
+.tramo { background: #7b8788; }
+.tramo.adaptado { background: #d9a01f; } .tramo.interpolado { background: #9887ef; } .tramo.procedural { background: #4fb3c8; }
+.tramo.empalme { background: repeating-linear-gradient(115deg, var(--color-foco) 0 2px, #6b5565 2px 5px); }
+.linea-pista .tramo { position: absolute; top: 3px; height: 5px; }
+.linea-pista .corte { position: absolute; top: 0; width: 2px; height: 11px; margin-left: -1px; background: var(--color-texto); }
+.linea-leyenda { display: flex; flex-wrap: wrap; flex-basis: 100%; gap: 3px 14px; font-size: 11.5px; color: var(--color-tenue); }
+.linea-leyenda > span { display: inline-flex; align-items: center; gap: 5px; }
+.linea-leyenda .ahora { color: var(--color-texto); }
+.linea-leyenda .tramo { width: 16px; height: 5px; border-radius: 1px; }
+.linea-leyenda .corte { width: 2px; height: 11px; background: var(--color-texto); }
+.atajos { display: none; flex-basis: 100%; font-size: 11.5px; color: var(--color-tenue); }
+@media (hover: hover) and (pointer: fine) { .atajos { display: block; } }
+
+/* Modo Mi Plan A en el árbol */
+.nodo.red-plan { border-color: var(--color-foco); }
+.nodo.red-callejon { border: 1.5px dashed #ffb199; box-shadow: 0 0 0 3px rgb(255 177 153 / 0.2); }
+.nodo-aviso { color: #ffb199; font-weight: 600; }
+.etiqueta.callejon { background: #3a221d; }
+.panel-plan { margin-top: 8px; width: min(320px, calc(100vw - 48px)); max-height: min(46vh, 420px); overflow-y: auto; padding: 10px 12px; border: 1px solid var(--color-linea); border-radius: 10px; background: rgb(27 22 27 / 0.95); font-size: 12.5px; line-height: 1.4; }
+.panel-plan summary { cursor: pointer; font-size: 13.5px; }
+.panel-plan p { margin: 6px 0 0; }
+.panel-plan ul { display: grid; gap: 9px; margin: 9px 0 0; padding: 0; list-style: none; }
+.panel-plan li { padding-top: 8px; border-top: 1px solid var(--color-linea); }

@@ -1,4 +1,5 @@
 import { clipArista, clipNodo, type Clip } from './anim'
+import { origenDe, type Origen } from './origen'
 import { aristaPorId, aristas, cumple, nodoPorId, type Arista, type Filtros } from './datos'
 
 /** Camino completo: une los movimientos de varias acciones seguidas en una sola animación continua. */
@@ -84,13 +85,17 @@ const cuadrosDe = (a: Arista): Pose[] => {
   return [clipNodo(a.source), clipNodo(a.target)].filter((x): x is Clip => !!x).map((x) => leer(x.f[0], x.yo))
 }
 
+/** Trozo de la línea de tiempo y de dónde sale: un clip (captura, interpolado, adaptado o calculado) o el fundido que une dos clips. */
+export interface Tramo { desde: number; hasta: number; tipo: Origen | 'empalme' }
 export interface Marca { t: number; nombre: string; id: string; rival: boolean }
 
-export function encadenar(pasos: Arista[]): (Clip & { crudo: Float32Array[]; marcas: Marca[] }) | null {
-  const todo: Pose[] = [], marcas: Marca[] = []
+export function encadenar(pasos: Arista[]): (Clip & { crudo: Float32Array[]; marcas: Marca[]; tramos: Tramo[] }) | null {
+  const todo: Pose[] = [], marcas: Marca[] = [], tramos: Tramo[] = []
   for (const a of pasos) {
     let cuadros = cuadrosDe(a)
     if (!cuadros.length) continue
+    const antes = todo.length - 1 // último cuadro del paso anterior
+    let funde = false
     if (todo.length) {
       const fin = todo[todo.length - 1]
       const directo = ajuste(cuadros[0], fin), reflejado = ajuste(espejo(cuadros[0]), fin)
@@ -98,16 +103,21 @@ export function encadenar(pasos: Arista[]): (Clip & { crudo: Float32Array[]; mar
       else cuadros = cuadros.map(directo.mover)
       // Si el empalme es casi idéntico sobra un cuadro; si es distinto, se deja para que una pose funda en la otra
       if (Math.min(directo.error, reflejado.error) < 0.06) cuadros = cuadros.slice(1)
+      else funde = true
     }
     marcas.push({ t: todo.length ? todo.length - 0.5 : 0, nombre: a.nombre, id: a.id, rival: a.actor === 'rival' })
     todo.push(...cuadros)
+    if (funde) tramos.push({ desde: antes, hasta: antes + 1, tipo: 'empalme' })
+    const desde = Math.max(0, funde ? antes + 1 : antes), c = clipArista(a.id)
+    // Sin clip propio sólo se conocen la partida y la llegada: lo de en medio es interpolado
+    if (todo.length - 1 > desde) tramos.push({ desde, hasta: todo.length - 1, tipo: c ? origenDe(c) : 'interpolado' })
   }
   if (todo.length < 2) return null
   // Centra todo el recorrido sobre el tatami
   let x0 = Infinity, x1 = -Infinity, z0 = Infinity, z1 = -Infinity
   for (const q of todo) for (let i = 0; i < N; i++) { x0 = Math.min(x0, q[i * 3]); x1 = Math.max(x1, q[i * 3]); z0 = Math.min(z0, q[i * 3 + 2]); z1 = Math.max(z1, q[i * 3 + 2]) }
   for (const q of todo) for (let i = 0; i < N; i++) { q[i * 3] -= (x0 + x1) / 2; q[i * 3 + 2] -= (z0 + z1) / 2 }
-  return { f: [], yo: 0, src: ['GrappleMap, movimientos unidos uno tras otro'], crudo: todo, marcas, ancho: Math.max(x1 - x0, z1 - z0) } as Clip & { crudo: Float32Array[]; marcas: Marca[] }
+  return { f: [], yo: 0, src: ['GrappleMap, movimientos unidos uno tras otro'], crudo: todo, marcas, tramos, ancho: Math.max(x1 - x0, z1 - z0) }
 }
 
 export const nombreNodo = (id: string) => nodoPorId.get(id)?.nombre ?? id

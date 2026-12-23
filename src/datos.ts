@@ -2,24 +2,25 @@ import nodosJson from '../data/nodes.json'
 import aristasJson from '../data/edges.json'
 import statsJson from '../data/stats_summary.json'
 import sistemasJson from '../data/sistemas.json'
+import { heredar, type AristaCruda, type CamposEvidencia, type Evidencia, type Nivel } from './evidencia'
+
+export type { Evidencia, Nivel }
 
 export type Modalidad = 'nogi'
 export type Tipo = 'derribo' | 'transicion' | 'defensa' | 'sumision'
-export type Nivel = 'confirmado' | 'secundario' | 'estimacion' | 'sin_dato'
 export type Serie = 'adcc' | 'ibjjf_nogi'
 
 export interface Nodo {
   id: string; nombre: string; categoria: string; descripcion: string; clave: string
   modalidad: Modalidad; posicion: { x: number; y: number }; visual_ref: string
 }
-export interface Evidencia {
-  exitos: number | null; intentos: number | null; nivel: Nivel; fuentes: string[]; alcance: string
-}
-export interface Arista {
+/** Una acción ya completa: la tasa y la evidencia se heredan de su técnica (src/evidencia.ts). */
+export interface Arista extends CamposEvidencia {
   id: string; source: string; target: string; nombre: string; tipo: Tipo; dificultad: number
   modalidad: Modalidad; actor: 'tu' | 'rival'; tecnica: string | null; reaccion_oponente: string
-  tasa_exito_adcc: number | null; tasa_exito_ibjjf: number | null
-  evidencia_adcc: Evidencia; evidencia_ibjjf: Evidencia; notas: string; visual_ref: string
+  notas: string; visual_ref: string
+  /** true: la acción trae su propio conteo, distinto al de su técnica. */
+  override_evidencia?: boolean
   /** Escala 1 a 5, criterio editorial. */
   desgaste?: { tu: number; rival: number; motivo: string }
   /** false: queda fuera del filtro de cinturón blanco (heel hook, kneebar, toe hold). */
@@ -43,12 +44,12 @@ export interface Tecnica {
 export interface Fuente { id: string; nombre: string; urls: string[]; nivel: string; nota: string }
 
 export const nodos = nodosJson as Nodo[]
-export const aristas = aristasJson as Arista[]
 export const stats = statsJson
 export const sistemas = sistemasJson
 export const guias = { ankle_lock: sistemasJson.ankle_lock, single_alto: sistemasJson.single_alto } as unknown as Record<string, GuiaDatos>
 export const tecnicas = statsJson.tecnicas as unknown as Record<string, Tecnica>
 export const fuentes = statsJson.fuentes as Fuente[]
+export const aristas = (aristasJson as (AristaCruda & Omit<Arista, keyof CamposEvidencia>)[]).map((a): Arista => heredar(a, tecnicas))
 
 export const nodoPorId = new Map(nodos.map((n) => [n.id, n]))
 export const aristaPorId = new Map(aristas.map((a) => [a.id, a]))
@@ -124,4 +125,48 @@ export function probMayor([a1, b1]: [number, number], [a2, b2]: [number, number]
     total += fa * (cdfB + fb / 2); cdfB += fb; norma += fa
   }
   return total / (norma * cdfB)
+}
+
+/** Fracción continua de la función beta incompleta (Lentz). */
+function fraccionBeta(x: number, a: number, b: number) {
+  const min = 1e-300, fijo = (v: number) => (Math.abs(v) < min ? min : v)
+  let c = 1, d = 1 / fijo(1 - ((a + b) * x) / (a + 1)), h = d
+  for (let m = 1; m <= 300; m++) {
+    const m2 = 2 * m
+    let t = (m * (b - m) * x) / ((a + m2 - 1) * (a + m2))
+    d = 1 / fijo(1 + t * d); c = fijo(1 + t / c); h *= d * c
+    t = (-(a + m) * (a + b + m) * x) / ((a + m2) * (a + m2 + 1))
+    d = 1 / fijo(1 + t * d); c = fijo(1 + t / c)
+    const paso = d * c; h *= paso
+    if (Math.abs(paso - 1) < 1e-12) break
+  }
+  return h
+}
+/** Probabilidad de que una Beta(a, b) quede por debajo de x. */
+export function betaAcumulada(x: number, a: number, b: number): number {
+  if (x <= 0) return 0
+  if (x >= 1) return 1
+  const f = Math.exp(lgamma(a + b) - lgamma(a) - lgamma(b) + a * Math.log(x) + b * Math.log(1 - x))
+  return x < (a + 1) / (a + b + 2) ? (f * fraccionBeta(x, a, b)) / a : 1 - (f * fraccionBeta(1 - x, b, a)) / b
+}
+/** Cuantil de una Beta(a, b), por bisección. */
+export function betaCuantil(p: number, a: number, b: number): number {
+  let lo = 0, hi = 1
+  for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; if (betaAcumulada(m, a, b) < p) lo = m; else hi = m }
+  return (lo + hi) / 2
+}
+/** Peso del prior de la bitácora: lo que ya se sabe de la técnica vale como 4 intentos propios. */
+export const N0 = 4
+/**
+ * Tasa personal: k ~ Binomial(n, p), con prior p ~ Beta(m0·n0, (1 − m0)·n0) y n0 = 4.
+ * m0 es la tasa ajustada de ADCC de la técnica; sin dato, m0 = 0.5, que es Beta(2, 2).
+ * Posterior: Beta(m0·n0 + k, (1 − m0)·n0 + n − k). Con n = 4 intentos propios, tus datos y el prior pesan igual.
+ */
+export function tasaPersonal(k: number, n: number, elite: number | null) {
+  const m0 = elite === null ? 0.5 : elite / 100, a = m0 * N0 + k, b = (1 - m0) * N0 + n - k
+  return {
+    prior: 100 * m0, media: (100 * a) / (a + b), pesoPropio: n / (n + N0),
+    creible: [100 * betaCuantil(0.025, a, b), 100 * betaCuantil(0.975, a, b)] as [number, number],
+    observada: n ? (100 * k) / n : null, wilson: n ? wilson(k, n) : null,
+  }
 }

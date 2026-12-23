@@ -4,8 +4,10 @@ import Escena3D from './Escena3D'
 import { caminoHasta, encadenar } from './camino'
 import { CATEGORIAS, type Seleccion } from './Grafo'
 import Medidor from './Medidor'
+import Tatami, { BotonPlan } from './Tatami'
 import Visual from './Visual'
-import { NOMBRE } from './anim'
+import { clipArista, NOMBRE } from './anim'
+import { origenDe } from './origen'
 import {
   DIFICULTAD, NIVELES, SERIES, TIPOS, aristaPorId, aristas, cumple, fuentePorId, intervalo, muestraBaja, nodoPorId, num, pct,
   type Arista, type Evidencia, type Filtros,
@@ -90,7 +92,7 @@ function CaminoCuerpo({ clip, pasos, completados, ir }: { clip: NonNullable<Retu
       </ol>
       <p className="border-t border-linea px-3 py-2 text-xs leading-snug text-tenue">
         {completados > 0 ? `No tocaste ${completados === 1 ? 'el primer paso' : `los primeros ${completados} pasos`} en el árbol, así que ${completados === 1 ? 'lo completé' : 'los completé'} con el camino más corto. ` : ''}
-        Cada tramo es un movimiento de GrappleMap; entre uno y otro el visor funde las dos posiciones, y ese empalme no es una captura.
+        Cada tramo es un movimiento de GrappleMap{pasos.some((p) => { const c = clipArista(p.id); return c && origenDe(c) !== 'captura' }) ? ', salvo los que llevan aviso en su ficha (interpolados, adaptados o calculados)' : ''}; entre uno y otro el visor funde las dos posiciones, y ese empalme no es una captura.
       </p>
     </>
   )
@@ -129,7 +131,7 @@ function DetalleArista({ a, filtros, ir, ruta }: { a: Arista; filtros: Filtros; 
         <div className="mb-2 flex flex-wrap items-center gap-1.5">
           <span className="insignia gap-1.5"><i className="punto" style={{ background: TIPOS[a.tipo].color }} />{TIPOS[a.tipo].nombre}</span>
           <span className="insignia">{DIFICULTAD[a.dificultad]}</span>
-          {a.actor === 'rival' && <span className="insignia">Acción del rival</span>}
+          {a.actor === 'rival' ? <span className="insignia">Acción del rival</span> : <BotonPlan clave={a.id} />}
         </div>
         <h2 className="text-2xl font-semibold leading-tight">{a.nombre}</h2>
         {alterno(a.tecnica) && <p className="-mt-1 text-sm text-tenue">{alterno(a.tecnica)}</p>}
@@ -159,6 +161,7 @@ function DetalleArista({ a, filtros, ir, ruta }: { a: Arista; filtros: Filtros; 
           </div>
         ) : <p className="text-sm text-tenue">Sin dato público para esta acción. No se muestra una estimación.</p>}
       </Bloque>
+      {a.actor === 'tu' && <Bloque titulo="Mi Tatami"><Tatami key={a.id} a={a} /></Bloque>}
       <Bloque titulo={a.actor === 'rival' ? 'Qué hace el rival' : 'Cómo suele responder el rival'}>
         <p className="text-sm leading-relaxed">{a.reaccion_oponente}</p>
       </Bloque>
@@ -184,7 +187,7 @@ function DetalleNodo({ id, filtros, ir, ruta }: { id: string; filtros: Filtros; 
   return (
     <>
       <header>
-        <div className="mb-2 flex gap-1.5"><span className="insignia">{CATEGORIAS[n.categoria]}</span></div>
+        <div className="mb-2 flex flex-wrap items-center gap-1.5"><span className="insignia">{CATEGORIAS[n.categoria]}</span><BotonPlan clave={`nodo:${n.id}`} /></div>
         <h2 className="text-2xl font-semibold leading-tight">{n.nombre}</h2>
         <p className="mt-2 text-[15px] leading-relaxed">{n.descripcion}</p>
       </header>

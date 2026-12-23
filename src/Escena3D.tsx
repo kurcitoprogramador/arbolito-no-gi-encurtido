@@ -301,9 +301,27 @@ function preferenciaPiel() {
 }
 function guardarPiel(v: boolean) { pielElegida = v; try { localStorage.setItem('bjj-figura', v ? '1' : '0') } catch { /* sin almacenamiento */ } }
 
+// Atajos de teclado: actúan sobre un solo visor, el último que tocaste o el primero que se ve en pantalla
+const visores: HTMLElement[] = []
+let preferido: HTMLElement | null = null
+const seVe = (el: HTMLElement) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 40 && r.top < window.innerHeight - 40 }
+/** Sólo girar la cámara sirve en una posición fija; los demás atajos buscan un visor con movimiento. */
+const visorActivo = (girar: boolean) => { const sirve = (el: HTMLElement) => seVe(el) && (girar || el.dataset.animado === 'si'); return preferido && sirve(preferido) ? preferido : visores.find(sirve) }
+/** Lo que se escribe o se elige con el teclado no es un atajo. */
+function escribiendo(e: KeyboardEvent, visor: HTMLElement) {
+  const t = e.target instanceof Element ? e.target : null
+  if (!t) return false
+  if (t.closest('textarea, select, [contenteditable], input:not([type="range"])')) return true
+  if (t.matches('input[type="range"]') && !visor.contains(t)) return true
+  // Espacio ya sirve para pulsar botones y elegir en el mapa
+  return e.key === ' ' && !!t.closest('button, a, summary, [role="button"], .react-flow__node, .react-flow__edge')
+}
+
+const TRAMOS = { captura: 'captura de GrappleMap', adaptado: 'captura adaptada a mano', interpolado: 'interpolado entre dos posiciones', procedural: 'calculado sobre una pose real', empalme: 'fundido entre dos pasos' } as const
+
 export default function Escena3D({ clip, alto = 320 }: { clip: Clip; alto?: number }) {
-  const caja = useRef<HTMLDivElement>(null)
-  const estado = useRef({ t: 0, corre: true, velocidad: 1, espera: PAUSA_INICIO, fin: 0, piel: preferenciaPiel(), reiniciar: () => {}, acercar: (_f: number) => {} })
+  const caja = useRef<HTMLDivElement>(null), marco = useRef<HTMLDivElement>(null)
+  const estado = useRef({ t: 0, corre: true, velocidad: 1, espera: PAUSA_INICIO, fin: 0, piel: preferenciaPiel(), giro: 0, reiniciar: () => {}, girar: () => {}, acercar: (_f: number) => {} })
   const quieto = useRef(typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches)
   const [corre, setCorre] = useState(!quieto.current)
   const [lento, setLento] = useState(false)
@@ -314,6 +332,8 @@ export default function Escena3D({ clip, alto = 320 }: { clip: Clip; alto?: numb
   const marcas = clip.marcas
   const paso = marcas ? Math.max(0, marcas.reduce((u, m, i) => (m.t <= pos + 1e-3 ? i : u), 0)) : 0
   const animado = total > 1
+  const tramo = clip.tramos?.find((x) => pos >= x.desde - 1e-3 && pos <= x.hasta + 1e-3 && (x.tipo === 'empalme' || pos < x.hasta || x.hasta === total - 1))
+  const clases = [...new Set(clip.tramos?.map((x) => x.tipo))]
 
   useEffect(() => { estado.current.corre = corre }, [corre])
   useEffect(() => { estado.current.velocidad = lento ? 0.4 : 1 }, [lento])
@@ -416,6 +436,8 @@ export default function Escena3D({ clip, alto = 320 }: { clip: Clip; alto?: numb
     }
     medir()
     estado.current.reiniciar = () => { controles.autoRotate = false; encuadrar() }
+    // Media vuelta alrededor de los dos, corta y suave
+    estado.current.girar = () => { controles.autoRotate = false; tocado = true; estado.current.giro = Math.PI }
     estado.current.acercar = (f: number) => {
       controles.autoRotate = false; tocado = true
       const hacia = camara.position.clone().sub(controles.target); const dist = Math.min(14, Math.max(0.9, hacia.length() * f))
@@ -423,9 +445,9 @@ export default function Escena3D({ clip, alto = 320 }: { clip: Clip; alto?: numb
     }
     const observador = new ResizeObserver(medir); observador.observe(el)
 
-    const actual = new Float32Array(150), cabeza = new Vector3()
+    const actual = new Float32Array(150), cabeza = new Vector3(), brazo = new Vector3(), ARRIBA = new Vector3(0, 1, 0)
     const e = estado.current
-    e.t = 0; e.espera = PAUSA_INICIO; e.fin = 0
+    e.t = 0; e.espera = PAUSA_INICIO; e.fin = 0; e.giro = 0
     let previo = performance.now(), cuadro = 0, ultimoAviso = -1
     const pintar = (ahora: number) => {
       cuadro = requestAnimationFrame(pintar)
@@ -449,6 +471,11 @@ export default function Escena3D({ clip, alto = 320 }: { clip: Clip; alto?: numb
         salto.subVectors(foco, controles.target).multiplyScalar(Math.min(1, dt * 3.2))
         controles.target.add(salto); camara.position.add(salto)
       }
+      if (e.giro > 0) {
+        const paso = quieto.current ? e.giro : Math.min(e.giro, dt * Math.PI / 0.35); e.giro -= paso
+        brazo.subVectors(camara.position, controles.target).applyAxisAngle(ARRIBA, paso)
+        camara.position.addVectors(controles.target, brazo)
+      }
       controles.update()
       renderer.render(escena, camara)
       const aviso = Math.round(e.t * 20)
@@ -469,33 +496,69 @@ export default function Escena3D({ clip, alto = 320 }: { clip: Clip; alto?: numb
     }
   }, [clip, total, animado])
 
+  const alternar = () => { const e = estado.current; if (!corre && e.t >= total - 1) { e.t = 0; e.espera = 0; e.fin = 0 } setCorre(!corre) }
+  const mover = (v: number) => { const e = estado.current, t = Math.min(total - 1, Math.max(0, v)); e.t = t; e.espera = 0; e.fin = 0; setPos(t); setCorre(false) }
+  // El instante exacto vive en «estado»; el de React va redondeado
+  const cuadroA = (d: number) => { const t = estado.current.t; mover(d > 0 ? Math.floor(t + 1e-3) + 1 : Math.ceil(t - 1e-3) - 1) }
+  const irPaso = (i: number) => { if (marcas) mover(marcas[Math.min(marcas.length - 1, Math.max(0, i))].t + (i > 0 ? 0.5 : 0)) }
+  const atajo = useRef<(e: KeyboardEvent) => void>(() => {})
+  atajo.current = (e) => {
+    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey ) return
+    const k = e.key.toLowerCase()
+    if (visorActivo(k === 'r') !== marco.current || escribiendo(e, marco.current!)) return
+    if (k === 'r') { if (!e.repeat) estado.current.girar() }
+    else if (k === ' ') { if (!e.repeat) alternar() }
+    else if (k === 's') { if (!e.repeat) setLento(!lento) }
+    else if (k === 'arrowleft' || k === 'arrowright') { const d = k === 'arrowright' ? 1 : -1; if (e.shiftKey && marcas) irPaso(paso + d); else cuadroA(d) }
+    else return
+    e.preventDefault()
+  }
+  useEffect(() => {
+    const el = marco.current
+    if (!el) return
+    const tecla = (e: KeyboardEvent) => atajo.current(e), tocar = () => { preferido = el }
+    visores.push(el); window.addEventListener('keydown', tecla); el.addEventListener('pointerdown', tocar); el.addEventListener('focusin', tocar)
+    return () => { visores.splice(visores.indexOf(el), 1); if (preferido === el) preferido = null; window.removeEventListener('keydown', tecla); el.removeEventListener('pointerdown', tocar); el.removeEventListener('focusin', tocar) }
+  }, [fallo])
+
   if (fallo) return <p className="p-6 text-center text-sm text-tenue">Este navegador no pudo abrir la vista 3D.</p>
 
-  const mover = (v: number) => { const e = estado.current; e.t = v; e.espera = 0; e.fin = 0; setPos(v); setCorre(false) }
   return (
-    <div>
+    <div ref={marco} data-animado={animado ? 'si' : 'no'}>
       <div ref={caja} className="escena3d" style={{ height: alto }} role="img"
         aria-label={`Animación en 3D de dos personas. Movimiento de referencia: ${clip.src.join(', ')}. Arrastra para girar la cámara.`} />
       {marcas && (
         <div className="border-t border-linea px-3 py-2">
           <p className="mb-1.5 text-sm"><span className="text-tenue">Paso {paso + 1} de {marcas.length}:</span> <b>{marcas[paso].nombre}</b>{marcas[paso].rival ? <span className="text-tenue"> (lo hace el rival)</span> : null}</p>
           <ol className="pasos" aria-label="Pasos del camino">
-            {marcas.map((m, i) => <li key={m.id + i}><button aria-current={i === paso} title={m.nombre} onClick={() => mover(Math.min(total - 1, m.t + 0.5))}>{i + 1}</button></li>)}
+            {marcas.map((m, i) => <li key={m.id + i}><button aria-current={i === paso} title={m.nombre} onClick={() => irPaso(i)}>{i + 1}</button></li>)}
           </ol>
         </div>
       )}
       <div className="flex flex-wrap items-center gap-2 border-t border-linea px-3 py-2">
         {animado && <>
-          <button className="boton-mini" onClick={() => { const e = estado.current; if (!corre && e.t >= total - 1) { e.t = 0; e.espera = 0; e.fin = 0 } setCorre(!corre) }}>{corre ? 'Pausar' : 'Reproducir'}</button>
-          <input type="range" className="min-w-[90px] flex-1" min={0} max={total - 1} step={0.01} value={pos} aria-label="Avance de la animación"
-            onChange={(ev) => mover(Number(ev.target.value))} />
-          <button className="boton-mini !min-w-0" aria-pressed={lento} onClick={() => setLento(!lento)}>Lento</button>
+          <button className="boton-mini" title="Espacio" onClick={alternar}>{corre ? 'Pausar' : 'Reproducir'}</button>
+          <span className={`linea ${clip.tramos ? 'con-tramos' : ''}`}>
+            {clip.tramos && <span className="linea-pista" aria-hidden="true">
+              {clip.tramos.map((x) => <i key={x.desde} className={`tramo ${x.tipo}`} style={{ left: `${(x.desde / (total - 1)) * 100}%`, width: `${((x.hasta - x.desde) / (total - 1)) * 100}%` }} />)}
+              {marcas?.slice(1).map((m) => <i key={m.id + m.t} className="corte" style={{ left: `${(m.t / (total - 1)) * 100}%` }} />)}
+            </span>}
+            <input type="range" min={0} max={total - 1} step={0.01} value={pos} aria-label="Avance de la animación" aria-valuetext={`Cuadro ${Math.round(pos) + 1} de ${total}${tramo ? `, ${TRAMOS[tramo.tipo]}` : ''}`} title="Flechas: cuadro anterior o siguiente"
+              onChange={(ev) => mover(Number(ev.target.value))} />
+          </span>
+          <button className="boton-mini !min-w-0" aria-pressed={lento} title="Cámara lenta (S)" onClick={() => setLento(!lento)}>Lento</button>
         </>}
         <button className="boton-mini !min-w-0" aria-pressed={piel} title="Muestra los cuerpos con anatomía, ropa, manos, pies y cara" onClick={() => setPiel(!piel)}>Piel</button>
         <button className="boton-mini !min-w-0" aria-label="Acercar la cámara" title="Acercar" onClick={() => estado.current.acercar(0.8)}>+</button>
         <button className="boton-mini !min-w-0" aria-label="Alejar la cámara" title="Alejar" onClick={() => estado.current.acercar(1.25)}>−</button>
         <button className="boton-mini !min-w-0" onClick={() => estado.current.reiniciar()}>Centrar</button>
+        <button className="boton-mini !min-w-0" title="Mira desde el otro lado (R)" onClick={() => estado.current.girar()}>Girar 180°</button>
         {!animado && <span className="text-xs text-tenue">Posición fija</span>}
+        {clip.tramos && <span className="linea-leyenda">
+          {clases.map((k) => <span key={k} className={tramo?.tipo === k ? 'ahora' : ''}><i className={`tramo ${k}`} />{TRAMOS[k][0].toUpperCase() + TRAMOS[k].slice(1)}</span>)}
+          {marcas && marcas.length > 1 && <span><i className="corte" />Cambio de paso</span>}
+        </span>}
+        {animado && <span className="atajos">Espacio: pausa · ← →: cuadro{marcas ? ' · Shift + ← →: paso' : ''} · S: lento · R: girar</span>}
       </div>
     </div>
   )

@@ -8,7 +8,13 @@ function grupo(claves: string[]) {
     .sort((x, y) => y.aj - x.aj)
   return { eb, filas, de: (k: string) => filas.find((f) => f.k === k)! }
 }
-export const MODELOS = { derribo: grupo(stats.orden_derribos), sumision: grupo(stats.orden_sumisiones) }
+const deGrupo = (g: string) => Object.keys(tecnicas).filter((k) => tecnicas[k].grupo === g && tecnicas[k].adcc.intentos)
+export const MODELOS = { derribo: grupo(stats.orden_derribos), sumision: grupo(stats.orden_sumisiones), barrido: grupo(deGrupo('barrido')), pase: grupo(deGrupo('pase')) }
+/** Tasa ajustada de una técnica en ADCC (media posterior de su grupo) con su intervalo de Wilson; null si no hay dato. */
+export function eliteDe(k: string | null) {
+  const f = k ? Object.values(MODELOS).flatMap((m) => m.filas).find((x) => x.k === k) : undefined
+  return f ? { ajustada: f.aj, ic: f.ic, k: f.a.exitos!, n: f.a.intentos! } : null
+}
 type Grupo = keyof typeof MODELOS
 export const alterno = (k?: string | null) => (k ? tecnicas[k]?.ja ?? tecnicas[k]?.en : undefined)
 export const corto = (nombre: string) => nombre.replace(/ \(.*\)$/, '')
