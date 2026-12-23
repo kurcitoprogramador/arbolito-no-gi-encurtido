@@ -8,7 +8,7 @@ Clips cortos de sparring No-Gi, con flechas en el momento clave y el seguimiento
 |---|---|
 | Duck under + Mat return | Pasa a la espalda y lo devuelve a la lona |
 | Rolling back take | Rotación para tomar la espalda |
-| Single leg | Entrada a una pierna contra la pared |
+| Single leg | De la pelea de manos a una pierna contra la pared |
 | Barrido por dentro | *Ouchi-gari* desde el agarre, contra la pared |
 | Half guard pass + Arm triangle | Pasa la media guardia, cambia de lado y termina en *kata-gatame* |
 | Inside trip + Sacrifice throw | Falla el gancho, no suelta el agarre y lo derriba |
